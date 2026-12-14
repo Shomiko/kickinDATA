@@ -1,0 +1,51 @@
+# Daily harvest: fetch metadata from the official GitHub API, the Official MCP Registry API, the public-apis list and
+# the APIs.guru directory, then publish it in data/. Full on Mondays (UTC), incremental on other days.
+# Any failure commits nothing; the previous harvest stays published.
+name: harvest
+
+on:
+  schedule:
+    - cron: "0 3 * * *" # daily 03:00 UTC
+  workflow_dispatch:
+    inputs:
+      full:
+        description: "Read the whole Registry (full harvest)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: harvest
+  cancel-in-progress: false
+
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: test
+        run: npm test
+      - name: harvest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FULL: ${{ inputs.full }}
+        run: |
+          if [ "$FULL" = "true" ]; then node scripts/harvest.ts --full; else node scripts/harvest.ts; fi
+      - name: check the output parses
+        run: node -e 'const h=JSON.parse(require("fs").readFileSync("data/harvest.json","utf8")); if(h.format!==1||!h.fetched_at) process.exit(1)'
+      - name: commit
+        run: |
+          if [ -z "$(git status --porcelain data)" ]; then echo "nothing changed"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "data: harvest $(date -u +%F)"
+          git push origin HEAD:main

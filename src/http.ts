@@ -1,0 +1,56 @@
+// 导入用的网络请求：只走 GitHub 官方 API（REST 搜索 + GraphQL）和官方 MCP Registry API（/v0.1）。
+// fetch 由调用方注入，测试里换成假的，不联网。失败时退避重试；持续失败就抛错（任务变红、不提交）。
+// Network calls for the import: only the official GitHub API (REST search + GraphQL) and the Official MCP Registry API.
+// fetch is injected, so tests use a fake one and never touch the network. Retries with backoff; persistent failure throws.
+// 不读任何文件内容（README、SKILL.md 等），只读元数据 / Never reads file contents, metadata only.
+
+export type FetchFn = (url: string, init?: RequestInit) => Promise<Response>;
+
+export interface Http {
+  fetch: FetchFn;
+  /** GitHub 令牌（Actions 的 GITHUB_TOKEN）/ GitHub token */
+  token?: string;
+  sleep: (ms: number) => Promise<void>;
+  /** 每次请求最多重试几次 / retries per request */
+  retries?: number;
+}
+
+export const githubApi = "https://api.github.com";
+export const registryApi = "https://registry.modelcontextprotocol.io/v0.1";
+const userAgent = "kickinponDATA-harvest (+https://github.com/Shomiko/kickinponDATA)";
+
+export class HttpError extends Error {
+  readonly status: number;
+  constructor(status: number, url: string) {
+    super(`${status}: ${url}`);
+    this.status = status;
+  }
+}
+
+function retryable(response: Response): boolean {
+  if (response.status === 429 || response.status >= 500) return true;
+  // GitHub 的次级限流用 403 + retry-after 或 remaining=0 表示 / GitHub secondary rate limits use 403
+  return response.status === 403 && (response.headers.get("retry-after") !== null || response.headers.get("x-ratelimit-remaining") === "0");
+}
+
+/** 请求 JSON；429、5xx、限流 403 和网络错误按 2、4、8、16 秒退避重试 / GET or POST JSON with backoff */
+export async function requestJson(http: Http, url: string, init: RequestInit = {}): Promise<unknown> {
+  const retries = http.retries ?? 4;
+  const headers: Record<string, string> = { "user-agent": userAgent, accept: "application/json", ...(init.headers as Record<string, string> | undefined) };
+  if (http.token && url.startsWith(githubApi)) headers.authorization = `Bearer ${http.token}`;
+  let lastError: Error = new Error(`no attempt: ${url}`);
+  for (let attempt = 0; attempt <= retries; attempt += 1) {
+    if (attempt > 0) await http.sleep(1000 * 2 ** attempt);
+    let response: Response;
+    try {
+      response = await http.fetch(url, { ...init, headers });
+    } catch (error) {
+      lastError = error as Error;
+      continue;
+    }
+    if (response.ok) return response.json();
+    lastError = new HttpError(response.status, url);
+    if (!retryable(response)) break;
+  }
+  throw lastError;
+}
