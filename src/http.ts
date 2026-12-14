@@ -17,7 +17,7 @@ export interface Http {
 
 export const githubApi = "https://api.github.com";
 export const registryApi = "https://registry.modelcontextprotocol.io/v0.1";
-const userAgent = "kickinponDATA-harvest (+https://github.com/Shomiko/kickinponDATA)";
+const userAgent = "kickinDATA-harvest (+https://github.com/Shomiko/kickinDATA)";
 
 export class HttpError extends Error {
   readonly status: number;
@@ -48,7 +48,16 @@ export async function requestJson(http: Http, url: string, init: RequestInit = {
       lastError = error as Error;
       continue;
     }
-    if (response.ok) return response.json();
+    if (response.ok) {
+      // 偶尔返回 200 但正文被截断（GitHub GraphQL 超时）：按可重试的错误处理 / a truncated 200 body is retried
+      const text = await response.text();
+      try {
+        return JSON.parse(text);
+      } catch {
+        lastError = new Error(`invalid JSON (${text.length} bytes): ${url}`);
+        continue;
+      }
+    }
     lastError = new HttpError(response.status, url);
     if (!retryable(response)) break;
   }

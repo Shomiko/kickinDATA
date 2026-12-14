@@ -1,4 +1,4 @@
-# kickinponDATA
+# kickinDATA
 
 An open, daily-refreshed metadata index of components that AI coding agents can use: MCP servers, agent skills, plugins, subagents, hooks, slash commands, rule files, CLIs and public APIs. It is the raw data behind [Kickinpon](https://kickinpon.com/), published so anyone can read, reuse or check it.
 
@@ -52,4 +52,4 @@ Kickinpon reads `data/harvest.json` daily and applies its own listing rules. Whe
 
 ## 中文说明
 
-kickinponDATA 是 [Kickinpon](https://kickinpon.com/) 的公开数据：每天从官方接口抓取 agent 可用组件（MCP 服务、技能、插件、子代理、钩子、斜杠命令、规则文件、CLI、公开 API）的元数据，发布在 `data/`。只有事实，没有任何文件全文，不排序、不评判。每天 UTC 03:00 自动运行（周一全量，其余增量）；Kickinpon 每天读取 `data/harvest.json`，再按自己的收录规则整理。代码采用 MIT 许可证。
+kickinDATA 是 [Kickinpon](https://kickinpon.com/) 的公开数据：每天从官方接口抓取 agent 可用组件（MCP 服务、技能、插件、子代理、钩子、斜杠命令、规则文件、CLI、公开 API）的元数据，发布在 `data/`。只有事实，没有任何文件全文，不排序、不评判。每天 UTC 03:00 自动运行（周一全量，其余增量）；Kickinpon 每天读取 `data/harvest.json`，再按自己的收录规则整理。代码采用 MIT 许可证。
