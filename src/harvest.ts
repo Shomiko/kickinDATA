@@ -17,6 +17,8 @@ export interface Harvest {
   fetched_at: string;
   mode: "full" | "incremental";
   since: string | null;
+  /** all = every repo's facts fetched now; new = only repos not in the previous harvest, the rest carried over */
+  refresh: "all" | "new";
   search_hits: { topic: string; repo: string }[];
   registry: RegistryServer[];
   repos: Record<string, RepoFacts | null>;
@@ -43,6 +45,11 @@ export interface HarvestInput {
   knownRegistryNames: ReadonlySet<string>;
   /** null = read the whole Registry; otherwise only servers updated since then */
   since: string | null;
+  /** all = fetch facts for every repo; new = only for repos missing from prevRepos (the rest are carried over) */
+  refresh?: "all" | "new";
+  prevRepos?: Readonly<Record<string, RepoFacts | null>>;
+  /** The previous full Registry list (data/registry/); updated servers replace their old entries */
+  prevRegistry?: readonly RegistryServer[];
   log?: (line: string) => void;
 }
 
@@ -92,6 +99,8 @@ export function pruneRegistry(
 
 export interface HarvestOutput {
   harvest: Harvest;
+  /** Every Registry server (latest version, e-mails replaced), sorted by name: published in data/registry/ */
+  registryAll: RegistryServer[];
   /** Repos and Registry names to remember for the next runs */
   knownRepos: string[];
   knownRegistryNames: string[];
@@ -115,8 +124,13 @@ export async function runHarvest(input: HarvestInput): Promise<HarvestOutput> {
   const full = new Set<string>([...config.curatedRepos.map((r) => r.toLowerCase()), ...input.knownRepos, ...searchHits.map((h) => h.repo.toLowerCase())]);
   const light = await fetchRepoStars(http, registryRepos(registry).filter((r) => !full.has(r)));
   for (const [key, v] of light) if (v !== null && v.stars >= config.minStars) full.add(key);
-  const repos = Object.fromEntries(await fetchRepoFacts(http, [...full].sort()));
-  say(`GitHub repos with full facts → ${Object.keys(repos).length}`);
+  const refresh = input.refresh ?? "all";
+  const prevRepos = input.prevRepos ?? {};
+  const toFetch = refresh === "all" ? [...full] : [...full].filter((r) => !(r in prevRepos));
+  const fetched = await fetchRepoFacts(http, toFetch.sort());
+  const repos: Record<string, RepoFacts | null> = {};
+  for (const key of [...full].sort()) repos[key] = fetched.has(key) ? (fetched.get(key) ?? null) : (prevRepos[key] ?? null);
+  say(`GitHub repos with full facts → ${Object.keys(repos).length} (fetched now: ${toFetch.length})`);
 
   const curated: Harvest["curated_registry"] = {};
   for (const name of config.curatedRegistryNames) {
@@ -143,16 +157,22 @@ export async function runHarvest(input: HarvestInput): Promise<HarvestOutput> {
   }
   say(`Registry servers published → ${published.length}`);
 
+  // The full Registry list: a full read replaces it; an incremental read updates servers by name
+  const byName = new Map<string, RegistryServer>(mode === "full" ? [] : (input.prevRegistry ?? []).map((s) => [s.name, s]));
+  for (const s of registry) byName.set(s.name, scrub(s));
+  const registryAll = [...byName.values()].sort((a, b) => (a.name < b.name ? -1 : a.name > b.name ? 1 : 0));
+
   const harvest: Harvest = {
     format: harvestFormat,
     fetched_at: input.now,
     mode,
     since: input.since,
+    refresh,
     search_hits: searchHits,
     registry: published.sort((a, b) => (a.name < b.name ? -1 : a.name > b.name ? 1 : 0)),
     repos,
     curated_registry: curated,
     ...(apis ? { apis } : {}),
   };
-  return { harvest, knownRepos: [...known].sort(), knownRegistryNames: [...knownNames].sort() };
+  return { harvest, registryAll, knownRepos: [...known].sort(), knownRegistryNames: [...knownNames].sort() };
 }

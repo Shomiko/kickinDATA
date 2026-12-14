@@ -130,3 +130,53 @@ test("withoutEmails is idempotent", () => {
   const once = withoutEmails({ a: ["x@y.io", { b: "c@d.org" }] });
   assert.deepEqual(withoutEmails(once), once);
 });
+
+test("new-only run: facts fetched only for repos missing from the previous harvest; the rest carried over", async () => {
+  const w = world();
+  const first = await run(w);
+  const before = first.harvest.repos["acme/mcp-a"];
+  const mcp = w.repos["acme/mcp-a"];
+  if (mcp) mcp.stars = 5000;
+  w.repos["acme/fresh"] = { stars: 600, topics: ["mcp-server"] };
+  const api = fakeApi(w);
+  const second = await runHarvest({
+    http: api.http,
+    now: "2026-12-15T09:00:00.000Z",
+    config,
+    knownRepos: new Set(first.knownRepos),
+    knownRegistryNames: new Set(first.knownRegistryNames),
+    since: "2026-12-13T03:00:00.000Z",
+    refresh: "new",
+    prevRepos: first.harvest.repos,
+    prevRegistry: first.registryAll,
+  });
+  assert.equal(second.harvest.refresh, "new");
+  assert.deepEqual(second.harvest.repos["acme/mcp-a"], before, "carried over, not refetched");
+  assert.equal(second.harvest.repos["acme/fresh"]?.stars, 600, "new repo fetched");
+  assert.ok(second.knownRepos.includes("acme/fresh"));
+});
+
+test("the full Registry list: a full read replaces it, an incremental read updates servers by name", async () => {
+  const w = world();
+  const first = await run(w);
+  assert.equal(first.registryAll.length, w.registry.length, "every server, whatever its stars");
+  for (const s of w.registry) s.updatedAt = "2026-06-01T00:00:00Z";
+  const low = w.registry.find((s) => s.name === "io.github.reg/low");
+  if (low) {
+    low.version = "9.9.9";
+    low.updatedAt = "2026-12-14T00:00:00Z";
+  }
+  const second = await runHarvest({
+    http: fakeApi(w).http,
+    now: "2026-12-15T00:00:00.000Z",
+    config,
+    knownRepos: new Set(first.knownRepos),
+    knownRegistryNames: new Set(first.knownRegistryNames),
+    since: "2026-12-13T00:00:00.000Z",
+    prevRepos: first.harvest.repos,
+    prevRegistry: first.registryAll,
+  });
+  assert.equal(second.registryAll.length, first.registryAll.length);
+  assert.equal(second.registryAll.find((s) => s.name === "io.github.reg/low")?.version, "9.9.9");
+  assert.equal(JSON.stringify(second.registryAll).includes("a.b@example.com"), false);
+});

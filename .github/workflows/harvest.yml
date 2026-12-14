@@ -1,17 +1,18 @@
-# Daily harvest: fetch metadata from the official GitHub API, the Official MCP Registry API, the public-apis list and
-# the APIs.guru directory, then publish it in data/. Full on Mondays (UTC), incremental on other days.
+# Harvest every 6 hours: fetch metadata from the official GitHub API, the Official MCP Registry API, the public-apis
+# list and the APIs.guru directory, then publish it in data/. Mondays 00:00 UTC full, every other run new-only.
 # Any failure commits nothing; the previous harvest stays published.
 name: harvest
 
 on:
   schedule:
-    - cron: "0 3 * * *" # daily 03:00 UTC
+    - cron: "0 0,6,12,18 * * *" # every 6 hours (UTC)
   workflow_dispatch:
     inputs:
-      full:
-        description: "Read the whole Registry (full harvest)"
-        type: boolean
-        default: false
+      kind:
+        description: "full (whole Registry, all facts), refresh (all facts, recent Registry) or new (new repos only)"
+        type: choice
+        options: [new, refresh, full]
+        default: new
 
 permissions:
   contents: write
@@ -23,7 +24,7 @@ concurrency:
 jobs:
   harvest:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
         with:
@@ -36,9 +37,9 @@ jobs:
       - name: harvest
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          FULL: ${{ inputs.full }}
+          KIND: ${{ inputs.kind }}
         run: |
-          if [ "$FULL" = "true" ]; then node scripts/harvest.ts --full; else node scripts/harvest.ts; fi
+          if [ -n "$KIND" ]; then node scripts/harvest.ts "--$KIND"; else node scripts/harvest.ts; fi
       - name: check the output parses
         run: node -e 'const h=JSON.parse(require("fs").readFileSync("data/harvest.json","utf8")); if(h.format!==1||!h.fetched_at) process.exit(1)'
       - name: commit
@@ -47,5 +48,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
-          git commit -m "data: harvest $(date -u +%F)"
+          git commit -m "data: harvest $(date -u +'%F %H:%M')"
+          git pull --rebase origin main
           git push origin HEAD:main

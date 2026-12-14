@@ -116,8 +116,8 @@ export interface RepoFacts {
 }
 
 const repoBatch = 50;
-/** INC-25：每个仓库读前 30 个主题（GitHub 允许最多 20 个，留余量）/ topics read per repo (GitHub allows 20) */
-const maxTopics = 30;
+/** 每个仓库最多 20 个主题（GitHub 的上限）/ GitHub allows at most 20 topics per repo */
+const maxTopics = 20;
 /** 只查星标的轻量查询每次 100 个 / light star-only queries take 100 repos each */
 const lightBatch = 100;
 const ownerRe = /^[A-Za-z0-9-]+$/;
