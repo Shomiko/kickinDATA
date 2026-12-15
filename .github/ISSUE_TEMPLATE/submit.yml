@@ -1,0 +1,34 @@
+name: Submit a component
+description: Add your MCP server, skill, plugin, subagent, hook, prompt, doc or CLI to kickinDATA, a source of Kickinpon.
+title: "Submit: "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        kickinDATA stores only the repository name, the type and this issue's number. No e-mail address is collected.
+        When Kickinpon lists the component, a comment with the link is added to this issue and GitHub notifies you.
+        One automated check closes submissions that could break GitHub's terms (`config/ban-risk.json`), are not a public GitHub repository, or are already submitted.
+  - type: input
+    id: repo
+    attributes:
+      label: Repository
+      description: owner/repo or https://github.com/owner/repo (public)
+      placeholder: owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options:
+        - mcp_server
+        - skill
+        - plugin
+        - subagent
+        - hook
+        - prompt
+        - doc
+        - cli
+    validations:
+      required: true

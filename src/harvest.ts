@@ -9,8 +9,10 @@ import type { GuruList, PublicApiRow } from "./apis.ts";
 import type { Http } from "./http.ts";
 import { fetchRepoFacts, fetchRepoStars, githubRepoOf, listRegistry, registryServerFacts, searchTopic } from "./sources.ts";
 import type { RegistryServer, RepoFacts } from "./sources.ts";
+import type { Submission } from "./submission.ts";
 
-export const harvestFormat = 1;
+/** 2: adds `submissions` (author submissions, PB-34) */
+export const harvestFormat = 2;
 
 export interface Harvest {
   format: number;
@@ -24,6 +26,8 @@ export interface Harvest {
   repos: Record<string, RepoFacts | null>;
   curated_registry: Record<string, { server: RegistryServer; first_published_at: string }>;
   apis?: { public_apis: PublicApiRow[]; apis_guru: GuruList };
+  /** Accepted author submissions (data/submissions.json); their repos always have full facts */
+  submissions: Submission[];
 }
 
 export interface HarvestConfig {
@@ -50,6 +54,8 @@ export interface HarvestInput {
   prevRepos?: Readonly<Record<string, RepoFacts | null>>;
   /** The previous full Registry list (data/registry/); updated servers replace their old entries */
   prevRegistry?: readonly RegistryServer[];
+  /** Accepted author submissions; their repos are fetched in full */
+  submissions?: readonly Submission[];
   log?: (line: string) => void;
 }
 
@@ -123,7 +129,7 @@ export async function runHarvest(input: HarvestInput): Promise<HarvestOutput> {
   say(mode === "full" ? `Registry → ${registry.length}` : `Registry (updated since ${input.since}) → ${registry.length}`);
 
   // Full facts: curated, known and search-hit repos; Registry repos get a cheap star check first
-  const full = new Set<string>([...config.curatedRepos.map((r) => r.toLowerCase()), ...input.knownRepos, ...searchHits.map((h) => h.repo.toLowerCase())]);
+  const full = new Set<string>([...config.curatedRepos.map((r) => r.toLowerCase()), ...input.knownRepos, ...searchHits.map((h) => h.repo.toLowerCase()), ...(input.submissions ?? []).map((s) => s.repo.toLowerCase())]);
   const light = await fetchRepoStars(http, registryRepos(registry).filter((r) => !full.has(r)));
   for (const [key, v] of light) if (v !== null && v.stars >= config.minStars) full.add(key);
   const refresh = input.refresh ?? "all";
@@ -175,6 +181,7 @@ export async function runHarvest(input: HarvestInput): Promise<HarvestOutput> {
     repos,
     curated_registry: curated,
     ...(apis ? { apis } : {}),
+    submissions: [...(input.submissions ?? [])].sort((a, b) => a.issue - b.issue),
   };
   return { harvest, registryAll, knownRepos: [...known].sort(), knownRegistryNames: [...knownNames].sort() };
 }
