@@ -69,7 +69,7 @@ const run = (w: World, opts: { since?: string | null; knownRepos?: string[]; kno
 
 test("full harvest: search hits, full facts for curated/known/hits/Registry repos over the threshold", async () => {
   const { harvest, knownRepos, knownRegistryNames } = await run(world());
-  assert.equal(harvest.format, 1);
+  assert.equal(harvest.format, 2);
   assert.equal(harvest.mode, "full");
   assert.deepEqual(harvest.search_hits, [
     { topic: "mcp-server", repo: "acme/mcp-a" },
@@ -179,4 +179,21 @@ test("the full Registry list: a full read replaces it, an incremental read updat
   assert.equal(second.registryAll.length, first.registryAll.length);
   assert.equal(second.registryAll.find((s) => s.name === "io.github.reg/low")?.version, "9.9.9");
   assert.equal(JSON.stringify(second.registryAll).includes("a.b@example.com"), false);
+});
+
+test("O2: accepted submissions are in the harvest and their repos have full facts, whatever their stars", async () => {
+  const w = world();
+  w.repos["tiny/tool"] = { stars: 3, description: "Write to me: me@example.com" };
+  const { harvest } = await runHarvest({
+    http: fakeApi(w).http,
+    now: "2026-12-15T03:00:00.000Z",
+    config,
+    knownRepos: new Set(),
+    knownRegistryNames: new Set(),
+    since: null,
+    submissions: [{ repo: "tiny/tool", type: "skill", issue: 4, by_owner: true, submitted_at: "2026-12-15T01:00:00.000Z" }],
+  });
+  assert.deepEqual(harvest.submissions.map((s) => [s.repo, s.issue]), [["tiny/tool", 4]]);
+  assert.equal(harvest.repos["tiny/tool"]?.stars, 3);
+  assert.equal(harvest.repos["tiny/tool"]?.description, "Write to me: [email]");
 });

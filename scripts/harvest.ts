@@ -12,6 +12,7 @@ import { setTimeout as sleep } from "node:timers/promises";
 import { runHarvest } from "../src/harvest.ts";
 import type { Harvest, HarvestConfig } from "../src/harvest.ts";
 import type { RegistryServer } from "../src/sources.ts";
+import type { Submission } from "../src/submission.ts";
 
 const token = process.env.GITHUB_TOKEN;
 if (!token) {
@@ -76,6 +77,7 @@ const out = await runHarvest({
   refresh: kind === "new" ? "new" : "all",
   prevRepos: prev?.repos ?? {},
   prevRegistry,
+  submissions: JSON.parse((await readText("data/submissions.json")) ?? "[]") as Submission[],
   log: (line) => console.log(line),
 });
 
