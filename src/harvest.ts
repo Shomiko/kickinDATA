@@ -65,7 +65,9 @@ export function withoutEmails<T>(value: T): T {
   return value;
 }
 
-const scrub = (s: RegistryServer): RegistryServer => ({ ...s, packages: withoutEmails(s.packages), remotes: withoutEmails(s.remotes) });
+/** Every field but the name and repository link (a git@ link would look like an address) */
+const scrub = (s: RegistryServer): RegistryServer => ({ ...withoutEmails(s), name: s.name, repository_url: s.repository_url });
+const scrubFacts = (f: RepoFacts | null): RepoFacts | null => (f === null ? null : { ...f, description: withoutEmails(f.description) });
 
 /** GitHub repos of active latest Registry servers (lower-case) */
 export function registryRepos(registry: readonly RegistryServer[]): string[] {
@@ -129,7 +131,7 @@ export async function runHarvest(input: HarvestInput): Promise<HarvestOutput> {
   const toFetch = refresh === "all" ? [...full] : [...full].filter((r) => !(r in prevRepos));
   const fetched = await fetchRepoFacts(http, toFetch.sort());
   const repos: Record<string, RepoFacts | null> = {};
-  for (const key of [...full].sort()) repos[key] = fetched.has(key) ? (fetched.get(key) ?? null) : (prevRepos[key] ?? null);
+  for (const key of [...full].sort()) repos[key] = scrubFacts(fetched.has(key) ? (fetched.get(key) ?? null) : (prevRepos[key] ?? null));
   say(`GitHub repos with full facts → ${Object.keys(repos).length} (fetched now: ${toFetch.length})`);
 
   const curated: Harvest["curated_registry"] = {};
