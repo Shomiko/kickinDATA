@@ -59,8 +59,8 @@ No dependencies. `npm test` runs offline tests against fake APIs.
 - Always-fetched curated repos and Registry names: `config/curated.json`
 - A repo or Registry name that must stay refreshed: add a line to `data/known-repos.txt` or `data/known-registry-names.txt`
 
-Kickinpon reads `data/harvest.json` daily and applies its own listing rules. When the shape of the file changes, `harvestFormat` changes in both projects.
+Items here are not listed on Kickinpon automatically: they are tidied and reviewed first, and only then listed. When the shape of `data/harvest.json` changes, `harvestFormat` changes.
 
 ## 中文说明
 
-kickinDATA 是 [Kickinpon](https://kickinpon.com/) 的来源之一：每 6 小时从官方接口抓取 agent 可用组件（MCP 服务、技能、插件、子代理、钩子、斜杠命令、规则文件、CLI、公开 API）的元数据，发布在 `data/`。只有事实，没有任何文件全文，不排序、不评判。每天 UTC 0、6、12、18 点自动运行（周一 0 点全量刷新，其余只加新条目）；GitHub 收 100 星以上，官方 MCP Registry 全部收录（`data/registry/`）；Kickinpon 每天读取 `data/harvest.json`，再按自己的收录规则整理。作者可以用 Issue 表单（Submit a component）提交自己的公开 GitHub 仓库，不收邮箱；被 Kickinpon 收录后会在 issue 下留言，GitHub 自动通知作者。自动检查只关闭可能违反 GitHub 条款的提交（`config/ban-risk.json`）、不是公开 GitHub 仓库的提交和重复提交。代码采用 MIT 许可证。
+kickinDATA 是 [Kickinpon](https://kickinpon.com/) 的来源之一：每 6 小时从官方接口抓取 agent 可用组件（MCP 服务、技能、插件、子代理、钩子、斜杠命令、规则文件、CLI、公开 API）的元数据，发布在 `data/`。只有事实，没有任何文件全文，不排序、不评判。每天 UTC 0、6、12、18 点自动运行（周一 0 点全量刷新，其余只加新条目）；GitHub 收 100 星以上，官方 MCP Registry 全部收录（`data/registry/`）；这里的条目不会自动进入 Kickinpon：先经过整理和审查，之后才收录。作者可以用 Issue 表单（Submit a component）提交自己的公开 GitHub 仓库，不收邮箱；被 Kickinpon 收录后会在 issue 下留言，GitHub 自动通知作者。自动检查只关闭可能违反 GitHub 条款的提交（`config/ban-risk.json`）、不是公开 GitHub 仓库的提交和重复提交。代码采用 MIT 许可证。
