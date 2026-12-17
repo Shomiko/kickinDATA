@@ -6,9 +6,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        kickinDATA stores only the repository name, the type and this issue's number. No e-mail address is collected.
+        For an accepted submission kickinDATA stores five fields in `data/submissions.json`: the repository name, the type, this issue's number, whether the issue author's login is the repository owner's login (`by_owner`), and the time of the check (`submitted_at`). The issue text is not stored. No e-mail address is collected.
         When Kickinpon lists the component, a comment with the link is added to this issue and GitHub notifies you.
-        One automated check closes submissions that could break GitHub's terms (`config/ban-risk.json`), are not a public GitHub repository, or are already submitted.
+        One automated check closes a submission, with a comment that names the rule id, when: the issue title or text, or the repository's name, description or topics, contain a term from `config/ban-risk.json` (content that could break GitHub's terms); the Repository field is not `owner/repo` or a `github.com` link (`not-a-github-repo`); the Type is not one of the listed types (`unknown-type`); GitHub's API does not return the repository, or reports it as private or disabled (`not-public`); or the repository is already in `data/submissions.json` from another issue (`duplicate`).
   - type: input
     id: repo
     attributes:

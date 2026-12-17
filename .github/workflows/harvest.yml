@@ -1,5 +1,6 @@
 # Harvest every 6 hours: fetch metadata from the official GitHub API, the Official MCP Registry API, the public-apis
 # list and the APIs.guru directory, then publish it in data/. Mondays 00:00 UTC full, every other run new-only.
+# After the harvest the e-mail address check (O3) runs on the new files in data/, before the commit.
 # Any failure commits nothing; the previous harvest stays published.
 name: harvest
 
@@ -42,6 +43,10 @@ jobs:
           if [ -n "$KIND" ]; then node scripts/harvest.ts "--$KIND"; else node scripts/harvest.ts; fi
       - name: check the output parses
         run: node -e 'const h=JSON.parse(require("fs").readFileSync("data/harvest.json","utf8")); if(h.format!==2||!h.fetched_at) process.exit(1)'
+      # The O3 test of tests/submission.test.ts, run again on the files this harvest just wrote; a match fails the job
+      # before the commit step, so nothing is committed.
+      - name: check the new data for e-mail addresses (O3)
+        run: npm run check:data
       - name: commit
         run: |
           if [ -z "$(git status --porcelain data)" ]; then echo "nothing changed"; exit 0; fi

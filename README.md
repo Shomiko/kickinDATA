@@ -6,7 +6,17 @@ An open metadata index, refreshed every 6 hours, of components that AI coding ag
 
 Open an issue with the **Submit a component** form: a public GitHub repository and its type (`mcp_server`, `skill`, `plugin`, `subagent`, `hook`, `prompt`, `doc`, `cli`). Anyone can submit; whether the issue author owns the repository is recorded as a fact. No e-mail address is collected. When Kickinpon lists the component, a comment with its link is added to the issue and GitHub notifies you.
 
-One automated check closes a submission, with the rule id, when its text or the repository's name, description or topics contain a term from `config/ban-risk.json` (content that could break GitHub's terms), when it is not a public GitHub repository, or when the repository was already submitted. Nothing else is checked or graded.
+One automated check (`src/submission.ts`) runs on every submission issue when it is opened, edited or reopened. It closes the issue with a comment that names the rule id in these cases:
+
+| Rule id | When |
+| --- | --- |
+| a rule id from `config/ban-risk.json` | The issue title or text, or the repository's name, description or topics, contain a term from `config/ban-risk.json` (content that could break GitHub's terms) |
+| `not-a-github-repo` | The Repository field is not `owner/repo` or a `github.com` link |
+| `unknown-type` | The Type field is not one of the types listed above |
+| `not-public` | GitHub's API does not return the repository, or reports it as private or disabled |
+| `duplicate` | The repository is already in `data/submissions.json` from another issue |
+
+The check applies no other rule and assigns no grade. An accepted submission is stored in `data/submissions.json` with five fields: `repo`, `type`, `issue` (the issue number), `by_owner` (whether the issue author's login is the repository owner's login) and `submitted_at` (the time of the check). The issue text is not stored. When an edited issue is no longer accepted, its entry is removed from `data/submissions.json`.
 
 ## Data
 
@@ -18,8 +28,8 @@ One automated check closes a submission, with the rule id, when its text or the 
 | --- | --- |
 | `data/harvest.json` | The latest harvest (format below) |
 | `data/registry/registry-NNN.json` | Every server in the Official MCP Registry (latest version), 5,000 per file, sorted by name, e-mail addresses replaced by `[email]` |
-| `data/submissions.json` | Accepted submissions: repo, type, issue number, `by_owner`, time |
-| `data/known-repos.txt` | Every GitHub repo any harvest has fetched in full; they are refreshed every run |
+| `data/submissions.json` | Accepted submissions: `repo`, `type`, `issue`, `by_owner`, `submitted_at` |
+| `data/known-repos.txt` | Every GitHub repo any harvest has fetched in full. They are in `repos` of every harvest; their facts are fetched again on `full` and `refresh` runs and carried over from the previous harvest on `new` runs |
 | `data/known-registry-names.txt` | Every Official MCP Registry server name any harvest has published |
 
 `harvest.json` fields:
@@ -45,22 +55,22 @@ Not affiliated with GitHub, the Official MCP Registry, public-apis or APIs.guru.
 
 ## How it runs
 
-`.github/workflows/harvest.yml` runs every 6 hours (00:00, 06:00, 12:00, 18:00 UTC): `npm test`, then `node scripts/harvest.ts`, then commits `data/`. The Monday 00:00 run is full (whole Registry, every repo's facts refreshed); the other runs add new items only. A failed run commits nothing and the previous harvest stays. Run it yourself with Node 22.18+ and a GitHub token:
+`.github/workflows/harvest.yml` runs every 6 hours (00:00, 06:00, 12:00, 18:00 UTC): `npm test`, then `node scripts/harvest.ts`, then a check that `data/harvest.json` parses, then `npm run check:data` (the e-mail address test, on the files the harvest just wrote), then it commits `data/`. The Monday 00:00 run is `full`: the whole Registry is read and every repo's facts are fetched again. The other scheduled runs are `new`: every topic is searched, the Registry is read for servers updated since two days before the previous harvest, facts are fetched only for repos that are not in the previous harvest, and the facts of the other repos are carried over unchanged until the next `full` or `refresh` run. A manual `refresh` run fetches every repo's facts again and reads the Registry like a `new` run. Without a previous harvest a run is always `full`. A failed step commits nothing and the previous harvest stays. Run it yourself with Node 22.18+ and a GitHub token:
 
 ```sh
 GITHUB_TOKEN=<token> node scripts/harvest.ts [--full|--refresh|--new]
 ```
 
-No dependencies. `npm test` runs offline tests against fake APIs.
+No dependencies. `npm test` runs offline tests against fake APIs. `npm run check:data` runs only the test that looks for e-mail addresses in the files under `data/`.
 
 ## Changing what is harvested
 
 - Topics and the star threshold: `config/topics.json`
 - Always-fetched curated repos and Registry names: `config/curated.json`
-- A repo or Registry name that must stay refreshed: add a line to `data/known-repos.txt` or `data/known-registry-names.txt`
+- A repo or Registry name that must stay in every harvest: add a line to `data/known-repos.txt` or `data/known-registry-names.txt`
 
 Items here are not listed on Kickinpon automatically: they are tidied and reviewed first, and only then listed. When the shape of `data/harvest.json` changes, `harvestFormat` changes.
 
 ## 中文说明
 
-kickinDATA 是 [Kickinpon](https://kickinpon.com/) 的来源之一：每 6 小时从官方接口抓取 agent 可用组件（MCP 服务、技能、插件、子代理、钩子、斜杠命令、规则文件、CLI、公开 API）的元数据，发布在 `data/`。只有事实，没有任何文件全文，不排序、不评判。每天 UTC 0、6、12、18 点自动运行（周一 0 点全量刷新，其余只加新条目）；GitHub 收 100 星以上，官方 MCP Registry 全部收录（`data/registry/`）；这里的条目不会自动进入 Kickinpon：先经过整理和审查，之后才收录。作者可以用 Issue 表单（Submit a component）提交自己的公开 GitHub 仓库，不收邮箱；被 Kickinpon 收录后会在 issue 下留言，GitHub 自动通知作者。自动检查只关闭可能违反 GitHub 条款的提交（`config/ban-risk.json`）、不是公开 GitHub 仓库的提交和重复提交。代码采用 MIT 许可证。
+kickinDATA 是 [Kickinpon](https://kickinpon.com/) 的来源之一：每 6 小时从官方接口抓取 agent 可用组件（MCP 服务、技能、插件、子代理、钩子、斜杠命令、规则文件、CLI、公开 API）的元数据，发布在 `data/`。只有事实，没有任何文件全文，不排序、不评判。每天 UTC 0、6、12、18 点自动运行（周一 0 点全量刷新；其余只抓新仓库的事实，已有仓库的事实沿用上一次的结果）；GitHub 收 100 星以上，官方 MCP Registry 全部收录（`data/registry/`）；这里的条目不会自动进入 Kickinpon：先经过整理和审查，之后才收录。作者可以用 Issue 表单（Submit a component）提交自己的公开 GitHub 仓库，不收邮箱；被 Kickinpon 收录后会在 issue 下留言，GitHub 自动通知作者。自动检查在这几种情况下关闭提交：命中 `config/ban-risk.json` 里的词（可能违反 GitHub 条款的内容）、仓库一栏不是 GitHub 仓库（`not-a-github-repo`）、类型不在列表里（`unknown-type`）、仓库不存在或不公开（`not-public`）、重复提交（`duplicate`）。通过的提交保存五个字段：`repo`、`type`、`issue`、`by_owner`、`submitted_at`。代码采用 MIT 许可证。

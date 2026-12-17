@@ -1,6 +1,8 @@
 // Author submissions: a GitHub issue (form .github/ISSUE_TEMPLATE/submit.yml) names a public GitHub repo and its type.
-// One automated check, and only for what could get this repository or account banned under GitHub's terms:
-// ban-risk terms (config/ban-risk.json), not a public GitHub repo, or already submitted. No levels, no fact review.
+// One automated check. Risk: ban-risk terms (config/ban-risk.json; what could get this repository or account banned
+// under GitHub's terms). Format and duplicates: the Repository field is not a GitHub repo (not-a-github-repo), the Type
+// is not in the list (unknown-type), the repo is missing, private or disabled (not-public), or it is already submitted
+// (duplicate). No levels, no fact review.
 // Accepted submissions are stored in data/submissions.json: repo, type, issue number, whether the issue author owns the
 // repo, and the time. Never the issue text, never e-mail addresses.
 import { githubApi, HttpError, requestJson } from "./http.ts";
@@ -151,6 +153,6 @@ export function verdictComment(v: Verdict): string {
   }
   return [
     `Not accepted (rule \`${v.rule}\`): ${v.detail}.`,
-    "The automated check removes only submissions that could break GitHub's terms, or that are not a public GitHub repository or are already submitted. Rules: `config/ban-risk.json` and `src/submission.ts`. You can open a new issue.",
+    "The automated check closes a submission when it contains a term from `config/ban-risk.json` (content that could break GitHub's terms), when the Repository field is not a GitHub repository, when the Type is not in the list, when the repository is not public, or when it is already submitted. Rules: `config/ban-risk.json` and `src/submission.ts`. You can open a new issue.",
   ].join("\n\n");
 }

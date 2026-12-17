@@ -1,8 +1,9 @@
-// 导入用的网络请求：只走 GitHub 官方 API（REST 搜索 + GraphQL）和官方 MCP Registry API（/v0.1）。
-// fetch 由调用方注入，测试里换成假的，不联网。失败时退避重试；持续失败就抛错（任务变红、不提交）。
-// Network calls for the import: only the official GitHub API (REST search + GraphQL) and the Official MCP Registry API.
+// Network calls for the harvest: the official GitHub API (REST search, GraphQL, and one REST contents request), the
+// Official MCP Registry API and the APIs.guru list.
 // fetch is injected, so tests use a fake one and never touch the network. Retries with backoff; persistent failure throws.
-// 不读任何文件内容（README、SKILL.md 等），只读元数据 / Never reads file contents, metadata only.
+// One file is read: the README of public-apis/public-apis, through the GitHub contents API (src/apis.ts); only the
+// rows of its category tables are published, not the README text. No other file contents (READMEs, SKILL.md and so
+// on) are requested; everything else is metadata.
 
 export type FetchFn = (url: string, init?: RequestInit) => Promise<Response>;
 

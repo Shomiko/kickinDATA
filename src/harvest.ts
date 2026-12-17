@@ -1,8 +1,10 @@
-// One harvest: everything Kickinpon's import needs, fetched from official APIs and published as data/harvest.json.
-// Metadata only (names, links, stars, licences, the source's own one-line description, Registry install info with
-// e-mail addresses replaced by [email]). Never file contents.
+// One harvest: source metadata fetched from official APIs and published as data/harvest.json.
+// Metadata (names, links, stars, licences, the source's own one-line description, Registry install info with e-mail
+// addresses replaced by [email]) and the rows of the public-apis README's category tables (src/apis.ts: the one file
+// that is read). No file text is published.
 //
-// The import rules (which items Kickinpon lists, hides or skips) are not here: Kickinpon applies them to this file.
+// Nothing here decides what Kickinpon lists, and Kickinpon does not read this repository automatically (README,
+// "Changing what is harvested").
 // The shape is the contract with Kickinpon's src/import/harvest.ts; bump `harvestFormat` in both when it changes.
 import { fetchApiSources } from "./apis.ts";
 import type { GuruList, PublicApiRow } from "./apis.ts";
@@ -43,7 +45,7 @@ export interface HarvestInput {
   http: Http;
   now: string;
   config: HarvestConfig;
-  /** Repos fetched in full every run (everything ever listed; lower-case owner/repo) */
+  /** Repos that get full facts in every harvest: fetched now when refresh is all, carried over from prevRepos when it is new (everything ever listed; lower-case owner/repo) */
   knownRepos: ReadonlySet<string>;
   /** Registry names always kept in the published list (everything ever listed) */
   knownRegistryNames: ReadonlySet<string>;
