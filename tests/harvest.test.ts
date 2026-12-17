@@ -117,13 +117,39 @@ test("incremental: the Registry is read for servers updated since the given time
   assert.deepEqual(harvest.registry.map((s) => s.name), ["io.github.reg/big"]);
 });
 
-test("no file contents: the code reads only official API endpoints, never raw files", async () => {
+// The code does read one file: the public-apis README, through the GitHub contents API (src/apis.ts). This test checks
+// the source text: no raw.githubusercontent.com address and no other /contents/ path. The next test checks the requests.
+test("source text: no raw-file host, and the only /contents/ path is the public-apis README", async () => {
   for (const dir of ["src", "scripts"]) {
     for (const f of await readdir(dir)) {
       const text = await readFile(`${dir}/${f}`, "utf8");
       assert.equal(/raw\.githubusercontent\.com|\/contents\/(?!README\.md`)/.test(text), false, `${dir}/${f}`);
     }
   }
+});
+
+test("requests: one file is read (the public-apis README); its table rows are published, its text is not", async () => {
+  const w = world();
+  w.publicApisReadme = `${readme}\n## Notes\n\nfree text outside the tables\n`;
+  const api = fakeApi(w);
+  const { harvest } = await runHarvest({ http: api.http, now: "2026-12-15T03:00:00.000Z", config, knownRepos: new Set(["old/item"]), knownRegistryNames: new Set(["io.github.old/deleted"]), since: null });
+  const paths = api.calls.map((c) => {
+    const u = new URL(c);
+    return `${u.origin}${u.pathname}`;
+  });
+  const fileReads = paths.filter((p) => p.includes("/contents/") || p.includes("raw.githubusercontent.com"));
+  assert.deepEqual(fileReads, ["https://api.github.com/repos/public-apis/public-apis/contents/README.md"]);
+  const allowed = [
+    /^https:\/\/api\.github\.com\/search\/repositories$/,
+    /^https:\/\/api\.github\.com\/graphql$/,
+    /^https:\/\/api\.github\.com\/repos\/public-apis\/public-apis\/contents\/README\.md$/,
+    /^https:\/\/registry\.modelcontextprotocol\.io\/v0\.1\/servers(\/[^/]+\/versions(\/latest)?)?$/,
+    /^https:\/\/api\.apis\.guru\/v2\/list\.json$/,
+  ];
+  for (const p of paths) assert.ok(allowed.some((re) => re.test(p)), p);
+  assert.deepEqual(harvest.apis?.public_apis.map((r) => Object.keys(r).sort()), [["auth", "category", "cors", "description", "https", "name", "url"]]);
+  const text = JSON.stringify(harvest);
+  for (const absent of ["# Public APIs", "## Index", "free text outside the tables"]) assert.equal(text.includes(absent), false, absent);
 });
 
 test("withoutEmails is idempotent", () => {

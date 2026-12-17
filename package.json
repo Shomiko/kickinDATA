@@ -10,6 +10,7 @@
   },
   "scripts": {
     "harvest": "node scripts/harvest.ts",
-    "test": "node --test \"tests/**/*.test.ts\""
+    "test": "node --test \"tests/**/*.test.ts\"",
+    "check:data": "node --test --test-name-pattern=\"^O3: no e-mail addresses anywhere under data/$\" tests/submission.test.ts"
   }
 }
