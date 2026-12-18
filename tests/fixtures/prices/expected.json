@@ -1,0 +1,306 @@
+{
+  "format": "kickindata-prices/1",
+  "note": "Prices copied from open-licensed public tables, each record with its source link and commit. The tables are community-maintained second-hand data and can differ from the vendor's own page. Nothing is filtered, ranked or compared.",
+  "sources": [
+    {
+      "name": "litellm",
+      "title": "LiteLLM model price table",
+      "repo": "BerriAI/litellm",
+      "path": "model_prices_and_context_window.json",
+      "license": "MIT",
+      "license_url": "https://github.com/BerriAI/litellm/blob/main/LICENSE",
+      "license_checked_on": "2026-12-18",
+      "currency": "USD",
+      "currency_basis": "Field names are *_cost_per_<unit>; the table states prices in US dollars.",
+      "commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "fetched_at": "2026-12-18T00:00:00Z",
+      "stats": {
+        "entries": 7,
+        "priced": 4,
+        "no_price": 2,
+        "not_a_model": 1
+      }
+    },
+    {
+      "name": "models.dev",
+      "title": "models.dev model catalog",
+      "repo": "anomalyco/models.dev",
+      "path": "providers",
+      "license": "MIT",
+      "license_url": "https://github.com/anomalyco/models.dev/blob/dev/LICENSE",
+      "license_checked_on": "2026-12-18",
+      "currency": "USD",
+      "currency_basis": "AGENTS.md, section 'Cost (always USD)': token prices are USD per million tokens; web search is USD per 1,000 searches; other units are named by a 'unit' field.",
+      "commit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "fetched_at": "2026-12-18T00:00:00Z",
+      "stats": {
+        "entries": 5,
+        "priced": 4,
+        "no_price": 1,
+        "not_a_model": 0
+      }
+    }
+  ],
+  "records": [
+    {
+      "source": "litellm",
+      "key": "acme-free",
+      "vendor": "acme",
+      "model": "acme-free",
+      "prices": [
+        {
+          "item": "input_cost_per_token",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "token"
+        },
+        {
+          "item": "output_cost_per_token",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "token"
+        }
+      ],
+      "url": "https://github.com/BerriAI/litellm/blob/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/model_prices_and_context_window.json",
+      "commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "fetched_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "source": "litellm",
+      "key": "acme-image",
+      "vendor": "acme",
+      "model": "acme-image",
+      "prices": [
+        {
+          "item": "output_cost_per_image",
+          "amount": 0.04,
+          "currency": "USD",
+          "unit": "image"
+        }
+      ],
+      "url": "https://github.com/BerriAI/litellm/blob/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/model_prices_and_context_window.json",
+      "commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "fetched_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "source": "litellm",
+      "key": "acme-large",
+      "vendor": "acme",
+      "model": "acme-large",
+      "prices": [
+        {
+          "item": "input_cost_per_token",
+          "amount": 0.000003,
+          "currency": "USD",
+          "unit": "token"
+        },
+        {
+          "item": "output_cost_per_token",
+          "amount": 0.000015,
+          "currency": "USD",
+          "unit": "token"
+        },
+        {
+          "item": "cache_read_input_token_cost",
+          "amount": 3e-7,
+          "currency": "USD",
+          "unit": "token"
+        },
+        {
+          "item": "input_cost_per_token_above_200k_tokens",
+          "amount": 0.000006,
+          "currency": "USD",
+          "unit": "token_above_200k_tokens"
+        },
+        {
+          "item": "search_context_cost_per_query.search_context_size_low",
+          "amount": 0.01,
+          "currency": "USD",
+          "unit": "query"
+        },
+        {
+          "item": "search_context_cost_per_query.search_context_size_high",
+          "amount": 0.02,
+          "currency": "USD",
+          "unit": "query"
+        }
+      ],
+      "url": "https://github.com/BerriAI/litellm/blob/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/model_prices_and_context_window.json",
+      "commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "fetched_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "source": "litellm",
+      "key": "budget/acme-large",
+      "vendor": "budget",
+      "model": "budget/acme-large",
+      "prices": [
+        {
+          "item": "input_cost_per_token",
+          "amount": 0.0000025,
+          "currency": "USD",
+          "unit": "token"
+        },
+        {
+          "item": "output_cost_per_token",
+          "amount": 0.000012,
+          "currency": "USD",
+          "unit": "token"
+        }
+      ],
+      "url": "https://github.com/BerriAI/litellm/blob/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/model_prices_and_context_window.json",
+      "commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "fetched_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "source": "models.dev",
+      "key": "acme/models/acme-draft@default",
+      "vendor": "Acme AI",
+      "model": "acme-draft@default",
+      "prices": [
+        {
+          "item": "text.input",
+          "amount": 1,
+          "currency": "USD",
+          "unit": "1M tokens"
+        },
+        {
+          "item": "text.output",
+          "amount": 2,
+          "currency": "USD",
+          "unit": "1M tokens"
+        }
+      ],
+      "url": "https://github.com/anomalyco/models.dev/blob/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/providers/acme/models/acme-draft%40default.toml",
+      "commit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "fetched_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "source": "models.dev",
+      "key": "acme/models/acme-large",
+      "vendor": "Acme AI",
+      "model": "acme-large",
+      "prices": [
+        {
+          "item": "text.input",
+          "amount": 3.5,
+          "currency": "USD",
+          "unit": "1M tokens"
+        },
+        {
+          "item": "text.input.cache.read",
+          "amount": 0.3,
+          "currency": "USD",
+          "unit": "1M tokens"
+        },
+        {
+          "item": "text.input.cache.write.5m",
+          "amount": 3.75,
+          "currency": "USD",
+          "unit": "1M tokens"
+        },
+        {
+          "item": "text.input.cache.write.1h",
+          "amount": 6,
+          "currency": "USD",
+          "unit": "1M tokens"
+        },
+        {
+          "item": "text.input",
+          "amount": 6,
+          "currency": "USD",
+          "unit": "1M tokens",
+          "when": {
+            "context": {
+              "gt": 200000
+            }
+          }
+        },
+        {
+          "item": "text.input.cache.read",
+          "amount": 0.6,
+          "currency": "USD",
+          "unit": "1M tokens",
+          "when": {
+            "context": {
+              "gt": 200000
+            }
+          }
+        },
+        {
+          "item": "text.output",
+          "amount": 15,
+          "currency": "USD",
+          "unit": "1M tokens"
+        },
+        {
+          "item": "text.output.reasoning",
+          "amount": 15,
+          "currency": "USD",
+          "unit": "1M tokens"
+        },
+        {
+          "item": "web_search",
+          "amount": 10,
+          "currency": "USD",
+          "unit": "1K searches"
+        }
+      ],
+      "url": "https://github.com/anomalyco/models.dev/blob/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/providers/acme/models/acme-large.toml",
+      "commit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "fetched_at": "2026-12-18T00:00:00Z",
+      "multipliers": [
+        {
+          "when": {
+            "batch": {
+              "equals": true
+            }
+          },
+          "factor": {
+            "text": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "source": "models.dev",
+      "key": "acme/models/vision/acme-video",
+      "vendor": "Acme AI",
+      "model": "vision/acme-video",
+      "prices": [
+        {
+          "item": "video.output",
+          "amount": 0.05,
+          "currency": "USD",
+          "unit": "second"
+        }
+      ],
+      "url": "https://github.com/anomalyco/models.dev/blob/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/providers/acme/models/vision/acme-video.toml",
+      "commit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "fetched_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "source": "models.dev",
+      "key": "budget/models/open-small",
+      "vendor": "Budget Cloud",
+      "model": "open-small",
+      "prices": [
+        {
+          "item": "input",
+          "amount": 0.15,
+          "currency": "USD",
+          "unit": "1M tokens"
+        },
+        {
+          "item": "output",
+          "amount": 0.8,
+          "currency": "USD",
+          "unit": "1M tokens"
+        }
+      ],
+      "url": "https://github.com/anomalyco/models.dev/blob/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb/providers/budget/models/open-small.toml",
+      "commit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "fetched_at": "2026-12-18T00:00:00Z"
+    }
+  ]
+}

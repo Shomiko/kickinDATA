@@ -1,0 +1,37 @@
+{
+  "note": "Open-licensed public price tables read by scripts/prices.ts. The script contacts only the addresses built from this file. Vendor sites are not read.",
+  "sources": [
+    {
+      "name": "litellm",
+      "title": "LiteLLM model price table",
+      "kind": "json_file",
+      "repo": "BerriAI/litellm",
+      "branch": "main",
+      "path": "model_prices_and_context_window.json",
+      "git_url": "https://github.com/BerriAI/litellm.git",
+      "raw_url": "https://raw.githubusercontent.com/BerriAI/litellm/{commit}/{path}",
+      "blob_url": "https://github.com/BerriAI/litellm/blob/{commit}/{path}",
+      "license": "MIT",
+      "license_url": "https://github.com/BerriAI/litellm/blob/main/LICENSE",
+      "license_note": "MIT outside litellm/enterprise/; the price table is at the repository root.",
+      "license_checked_on": "2026-12-18",
+      "currency": "USD",
+      "currency_basis": "Field names are *_cost_per_<unit>; the table states prices in US dollars."
+    },
+    {
+      "name": "models.dev",
+      "title": "models.dev model catalog",
+      "kind": "toml_tree",
+      "repo": "anomalyco/models.dev",
+      "branch": "dev",
+      "path": "providers",
+      "git_url": "https://github.com/anomalyco/models.dev.git",
+      "blob_url": "https://github.com/anomalyco/models.dev/blob/{commit}/{path}",
+      "license": "MIT",
+      "license_url": "https://github.com/anomalyco/models.dev/blob/dev/LICENSE",
+      "license_checked_on": "2026-12-18",
+      "currency": "USD",
+      "currency_basis": "AGENTS.md, section 'Cost (always USD)': token prices are USD per million tokens; web search is USD per 1,000 searches; other units are named by a 'unit' field."
+    }
+  ]
+}

@@ -33,6 +33,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: install
+        run: npm ci
       - name: test
         run: npm test
       - name: harvest
@@ -41,6 +43,11 @@ jobs:
           KIND: ${{ inputs.kind }}
         run: |
           if [ -n "$KIND" ]; then node scripts/harvest.ts "--$KIND"; else node scripts/harvest.ts; fi
+      # Public price tables (config/price-sources.json). The script writes data/prices/api-prices.json last, in one
+      # step, so a failure here leaves the previous price file as it is and the harvest is still committed.
+      - name: prices
+        continue-on-error: true
+        run: node scripts/prices.ts
       - name: check the output parses
         run: node -e 'const h=JSON.parse(require("fs").readFileSync("data/harvest.json","utf8")); if(h.format!==2||!h.fetched_at) process.exit(1)'
       # The O3 test of tests/submission.test.ts, run again on the files this harvest just wrote; a match fails the job
