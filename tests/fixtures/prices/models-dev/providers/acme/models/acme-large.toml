@@ -1,0 +1,26 @@
+# Same model as "acme-large" in the LiteLLM sample, at a different input price.
+schema = 2
+name = "Acme Large"
+
+[limit]
+context = 200_000
+
+[cost.text.input]
+price = 3.5
+cache = { read = 0.3, write = { "5m" = 3.75, "1h" = 6 } }
+
+[[cost.text.input.overrides]]
+when = { context = { gt = 200_000 } }
+price = 6
+cache = { read = 0.6 }
+
+[cost.text.output]
+price = 15
+reasoning = 15
+
+[cost.web_search]
+price = 10
+
+[[cost.multipliers]]
+when = { batch = { equals = true } }
+factor = { text = 0.5 }

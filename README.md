@@ -31,6 +31,7 @@ The check applies no other rule and assigns no grade. An accepted submission is 
 | `data/submissions.json` | Accepted submissions: `repo`, `type`, `issue`, `by_owner`, `submitted_at` |
 | `data/known-repos.txt` | Every GitHub repo any harvest has fetched in full. They are in `repos` of every harvest; their facts are fetched again on `full` and `refresh` runs and carried over from the previous harvest on `new` runs |
 | `data/known-registry-names.txt` | Every Official MCP Registry server name any harvest has published |
+| `data/prices/api-prices.json` | Prices of model APIs copied from two open-licensed public price tables (format below) |
 
 `harvest.json` fields:
 
@@ -42,6 +43,13 @@ The check applies no other rule and assigns no grade. An accepted submission is 
 - `submissions`: the accepted submissions; their repos are always in `repos`, whatever their stars
 - `apis`: rows of the public-apis category tables, and name, provider, version, dates, link and categories from the APIs.guru directory
 
+`data/prices/api-prices.json` fields (format `kickindata-prices/1`):
+
+- `sources`: for each price table its repository, licence, licence link and the date the licence was checked, the commit that was read, the read time, and counts (`entries`, `priced`, `no_price`, `not_a_model`)
+- `records`: one per priced entry of a table. `source`, `key` (the entry's own key in the table), `vendor`, `model`, `prices` (each number the entry gives: `item` is where it sits in the entry, `amount`, `currency`, `unit`, and for models.dev overrides the table's own `when` condition), `multipliers` (models.dev only, copied as they are), `url` (the source file at the commit that was read), `commit`, `fetched_at`
+- Nothing is filtered by vendor or price, ranked or compared. Entries without a price are counted in `sources[].stats.no_price`. When the two tables price the same model differently, both records are there, each with its own link. The tables are community-maintained second-hand data and can differ from a vendor's own page
+- A table whose content did not change keeps its previous commit and read time, so the file changes only when a price changes
+
 ## Sources and licences
 
 | Source | How | Licence of the data |
@@ -50,12 +58,14 @@ The check applies no other rule and assigns no grade. An accepted submission is 
 | [Official MCP Registry](https://registry.modelcontextprotocol.io/) | Official API `/v0.1`, about one request per second | CC0 |
 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | The README's category tables | MIT, Copyright (c) 2022 public-apis |
 | [APIs.guru](https://apis.guru/) | Official `/v2/list.json`; API definitions and descriptions are not copied | CC0 directory |
+| [LiteLLM](https://github.com/BerriAI/litellm) price table | `model_prices_and_context_window.json` at the branch head, read from GitHub | MIT, Copyright (c) 2023 Berri AI |
+| [models.dev](https://github.com/anomalyco/models.dev) | The `providers/` TOML files at the branch head, read from GitHub by a shallow clone | MIT, Copyright (c) 2025 models.dev |
 
-Not affiliated with GitHub, the Official MCP Registry, public-apis or APIs.guru. The code in this repository is MIT (see `LICENSE`).
+Not affiliated with GitHub, the Official MCP Registry, public-apis, APIs.guru, LiteLLM or models.dev. Vendor websites are not read for prices: only the two open-licensed tables above (`config/price-sources.json`). The code in this repository is MIT (see `LICENSE`).
 
 ## How it runs
 
-`.github/workflows/harvest.yml` runs every 6 hours (00:00, 06:00, 12:00, 18:00 UTC): `npm test`, then `node scripts/harvest.ts`, then a check that `data/harvest.json` parses, then `npm run check:data` (the e-mail address test, on the files the harvest just wrote), then it commits `data/`. The Monday 00:00 run is `full`: the whole Registry is read and every repo's facts are fetched again. The other scheduled runs are `new`: every topic is searched, the Registry is read for servers updated since two days before the previous harvest, facts are fetched only for repos that are not in the previous harvest, and the facts of the other repos are carried over unchanged until the next `full` or `refresh` run. A manual `refresh` run fetches every repo's facts again and reads the Registry like a `new` run. Without a previous harvest a run is always `full`. A failed step commits nothing and the previous harvest stays. Run it yourself with Node 22.18+ and a GitHub token:
+`.github/workflows/harvest.yml` runs every 6 hours (00:00, 06:00, 12:00, 18:00 UTC): `npm ci`, `npm test`, then `node scripts/harvest.ts`, then `node scripts/prices.ts` (the price tables; if this step fails, the previous price file stays and the harvest is still committed), then a check that `data/harvest.json` parses, then `npm run check:data` (the e-mail address test, on the files the harvest just wrote), then it commits `data/`. The Monday 00:00 run is `full`: the whole Registry is read and every repo's facts are fetched again. The other scheduled runs are `new`: every topic is searched, the Registry is read for servers updated since two days before the previous harvest, facts are fetched only for repos that are not in the previous harvest, and the facts of the other repos are carried over unchanged until the next `full` or `refresh` run. A manual `refresh` run fetches every repo's facts again and reads the Registry like a `new` run. Without a previous harvest a run is always `full`. A failed step commits nothing and the previous harvest stays. Run it yourself with Node 22.18+ and a GitHub token:
 
 ```sh
 GITHUB_TOKEN=<token> node scripts/harvest.ts [--full|--refresh|--new]
