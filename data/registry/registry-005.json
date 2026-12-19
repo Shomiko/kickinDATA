@@ -1,5 +1,1186 @@
 [
  {
+  "name": "com.komaandink/koma-and-ink-manga",
+  "version": "1.0.0",
+  "description": "Remote MCP for 11 indie manga volumes, Lo-Fi posters, 600-DPI mangaka kits & free tools (x402 USDC).",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-13T22:20:56.960997Z",
+  "published_at": "2026-12-13T22:20:56.960997Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://komaandink.com/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.kompetic/joti",
+  "version": "1.0.0",
+  "description": "Read your workouts, history, and stats; create and schedule new workouts. Writes are additive only.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-09-02T01:07:32.346309Z",
+  "published_at": "2026-09-02T01:07:32.346309Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://joti.kompetic.com/api/ai/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.kompressr/kompressr",
+  "version": "2.1.0",
+  "description": "Upload, optimize and manage files, wait for processing, and generate private delivery links.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-19T13:15:04.799909Z",
+  "published_at": "2026-11-19T13:15:04.799909Z",
+  "repository_url": "https://github.com/kompressrcdn/clients",
+  "repository_source": "github",
+  "packages": [
+   {
+    "registryType": "npm",
+    "registryBaseUrl": "https://registry.npmjs.org",
+    "identifier": "@kompressr/mcp-server",
+    "version": "2.1.0",
+    "transport": {
+     "type": "stdio"
+    },
+    "environmentVariables": [
+     {
+      "description": "Your project or scoped API key. Use a scoped key for an individual agent.",
+      "isRequired": true,
+      "format": "string",
+      "isSecret": true,
+      "name": "KOMPRESSR_API_KEY"
+     },
+     {
+      "description": "Project UUID. Required for listing uploads; other file operations need only the API key.",
+      "format": "string",
+      "name": "KOMPRESSR_PROJECT_ID"
+     }
+    ]
+   },
+   {
+    "registryType": "mcpb",
+    "identifier": "https://github.com/kompressrcdn/clients/releases/download/mcp-server-v2.1.0/kompressr-2.1.0.mcpb",
+    "fileSha256": "26fd441b814dacf371c7274348f7dee4cb6126ebcba39beb5b057183d0d21b95",
+    "transport": {
+     "type": "stdio"
+    }
+   }
+  ],
+  "remotes": null
+ },
+ {
+  "name": "com.konbiniapi/mcp",
+  "version": "1.0.0",
+  "description": "Get social media data from Instagram and TikTok: profiles, posts, videos, comments, and more.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-04-21T21:50:16.505374Z",
+  "published_at": "2026-04-21T21:50:16.505374Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.konbiniapi.com"
+   }
+  ]
+ },
+ {
+  "name": "com.kondevs/content-hub",
+  "version": "1.0.0",
+  "description": "Read-only: KONDEVS articles on EAI, BPM, SAP and AI, its services and company facts (EN, DE).",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-13T21:42:14.335403Z",
+  "published_at": "2026-11-13T21:42:14.335403Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://www.kondevs.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.konexiumai/konexium",
+  "version": "1.0.0",
+  "description": "Find and check companies across Africa. Answers cite their sources; spending waits for approval.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-12T16:21:31.55243Z",
+  "published_at": "2026-11-12T16:21:31.55243Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.konexiumai.com/api/v1/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.konghq/konnect",
+  "version": "1.0.0",
+  "description": "Manage Kong Konnect AI and API gateways, routes, plugins, and analytics from your agent.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-09-29T22:31:29.390777Z",
+  "published_at": "2026-09-29T22:31:29.390777Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://global.mcp.konghq.com/"
+   },
+   {
+    "type": "streamable-http",
+    "url": "https://{region}.mcp.konghq.com/",
+    "variables": {
+     "region": {
+      "description": "Konnect region to connect to directly instead of the global endpoint",
+      "isRequired": true,
+      "default": "us",
+      "choices": [
+       "us",
+       "eu",
+       "au",
+       "in"
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "name": "com.kongreviews/kongreviews",
+  "version": "0.2.0",
+  "description": "Pick a tech stack from a PRD and see what it costs now and at scale, after startup perks.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-23T00:02:45.157649Z",
+  "published_at": "2026-10-23T00:02:45.157649Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://kongreviews.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.konoaloha/konolink",
+  "version": "0.1.0",
+  "description": "One link. A real guest list. Make a party, share one invite link, and track RSVPs as the host.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-14T22:37:52.986926Z",
+  "published_at": "2026-12-14T22:37:52.986926Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://konoaloha.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.konsilito/ghost",
+  "version": "1.0.0",
+  "description": "Agent system that delivers finished work: documents, XLSX models, decks, sites, 3D, browser tasks.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-09T12:38:00.921945Z",
+  "published_at": "2026-12-09T12:38:00.921945Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://konsilito.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.konsilito/ghost-ru",
+  "version": "1.0.0",
+  "description": "Konsilito for Russian accounts: 1C, Bitrix24, Ozon, Wildberries, RF law, finance models, docs.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-09T12:38:01.371956Z",
+  "published_at": "2026-12-09T12:38:01.371956Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://konsilito.com/ru/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.koobivo/koobivo",
+  "version": "1.1.0",
+  "description": "Run a small business from your AI: sales, invoices, shop, bookings, cards and QR codes.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-11T21:32:43.960884Z",
+  "published_at": "2026-12-11T21:32:43.960884Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://koobivo.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.koongo/mcp-server",
+  "version": "1.0.0",
+  "description": "Koongo product-feed & marketplace tools: manage feeds, listings & orders from your AI assistant.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-08-26T08:58:59.977547Z",
+  "published_at": "2026-08-26T08:58:59.977547Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.koongo.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.koopscan/mcp",
+  "version": "0.7.0",
+  "description": "Dutch address data for AI assistants: BAG building facts, energy labels, reviewed crime signals.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-12T08:25:11.558618Z",
+  "published_at": "2026-10-12T08:25:11.558618Z",
+  "repository_url": "https://github.com/koopscan-com/koopscan-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.koopscan.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.kordiapp/kordi-mcp-server",
+  "version": "1.0.3",
+  "description": "Track, analyze, and act on your streaming and SaaS subscriptions from any AI agent.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-06-10T16:42:07.441776Z",
+  "published_at": "2026-06-10T16:42:07.441776Z",
+  "repository_url": "https://github.com/kordi-labs/kordi-mcp-server",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://kordiapp.com/mcp",
+    "headers": [
+     {
+      "description": "Your Kordi API token as a Bearer credential, e.g. 'Bearer mcp_xxxxxxxx'. Generate one (valid 90 days) at https://kordiapp.com/token.",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "com.koreaaitel/kat",
+  "version": "1.0.2",
+  "description": "Korean 070 numbers, voice calls, SMS and KakaoTalk for AI agents, by Korea AI Telecom",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-09T05:18:15.524874Z",
+  "published_at": "2026-12-09T05:18:15.524874Z",
+  "repository_url": "https://github.com/koreaaitel/mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.koreaaitel.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.koreanaitrainerjobs/site",
+  "version": "1.0.1",
+  "description": "Korean AI Trainer Jobs: the site's own MCP server — compare, enquiry (enquiry = a human handoff,...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T20:14:49.839577Z",
+  "published_at": "2026-11-23T20:14:49.839577Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://koreanaitrainerjobs.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.koreanics/korea-law-acts-and-bills",
+  "version": "1.0.0",
+  "description": "Korean Assembly bills tracked hourly in English, plus Korean Acts and decrees article by article.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-04T12:12:07.540621Z",
+  "published_at": "2026-10-04T12:12:07.540621Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://koreanics.com/wp-json/koreanics/v1/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.koreanics/koreanics",
+  "version": "1.0.0",
+  "description": "South Korean statutes in English article by article, National Assembly bills and stages, briefs.",
+  "status": "deleted",
+  "is_latest": true,
+  "updated_at": "2026-10-04T12:12:06.433824Z",
+  "published_at": "2026-10-04T12:04:30.098037Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://koreanics.com/wp-json/koreanics/v1/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.koreapropertydata/korea-real-estate",
+  "version": "1.0.0",
+  "description": "Official South Korean property sales and leases (MOLIT records, 2006-) in English, updated daily",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-27T19:26:34.878349Z",
+  "published_at": "2026-11-27T19:26:34.878349Z",
+  "repository_url": "https://github.com/naturalid/korea-real-estate-api",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.koreapropertydata.com/mcp",
+    "headers": [
+     {
+      "description": "Optional key for Pro/Business plans; without it you get the free tier (Seoul, 3 months)",
+      "isSecret": true,
+      "name": "X-API-Key"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "com.koreastockcheck/mcp",
+  "version": "1.0.1",
+  "description": "Background checks for Korean stocks - 10 years of DART filings for all KRX companies, in English",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-08-19T07:48:58.952531Z",
+  "published_at": "2026-08-19T07:48:58.952531Z",
+  "repository_url": "https://github.com/koreastockcheck/mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.koreastockcheck.com/mcp/{api_key}",
+    "variables": {
+     "api_key": {
+      "description": "Personal access key — issued by email with a KoreaStockCheck membership (koreastockcheck.com, $9/month)",
+      "isRequired": true,
+      "format": "string",
+      "isSecret": true
+     }
+    }
+   }
+  ]
+ },
+ {
+  "name": "com.korkimya/catalog",
+  "version": "1.1.0",
+  "description": "Read-only chemical raw material catalogue of KORKİMYA (Türkiye): 358 products, TR/EN.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-15T15:20:31.565184Z",
+  "published_at": "2026-10-15T15:20:31.565184Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://korkimya.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.kortexmantle/kortex",
+  "version": "1.0.0",
+  "description": "Portable AI memory hosted on your Mac. Sync any app and search it from Claude, ChatGPT, or any AI.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-04T00:05:18.608596Z",
+  "published_at": "2026-12-04T00:05:18.608596Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://kortexmantle.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.korture/hiring",
+  "version": "2.0.0",
+  "description": "Who is wired for this role, in four plain facets, and what one change would widen it.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-08-20T07:03:23.610439Z",
+  "published_at": "2026-08-20T07:03:23.610439Z",
+  "repository_url": "https://github.com/skprasad-korture/korture-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.korture.com/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.korushield/koru-shield",
+  "version": "1.0.1",
+  "description": "Manage Koru Shield DNS filtering: profiles, rules, categories, schedules, and logs.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-04T09:00:55.359856Z",
+  "published_at": "2026-10-04T09:00:55.359856Z",
+  "repository_url": "https://github.com/KoruShield/koru-shield-mcp",
+  "repository_source": "github",
+  "packages": [
+   {
+    "registryType": "npm",
+    "identifier": "korushield-mcp-server",
+    "version": "1.0.1",
+    "transport": {
+     "type": "stdio"
+    },
+    "environmentVariables": [
+     {
+      "description": "Your Koru Shield API key (create one in the dashboard at https://my.korushield.com under Settings > API Keys)",
+      "isRequired": true,
+      "format": "string",
+      "isSecret": true,
+      "name": "KORU_SHIELD_API_KEY"
+     }
+    ]
+   }
+  ],
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.korushield.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.koruvai/koruvai",
+  "version": "1.0.0",
+  "description": "Your team's shared AI layer: team notes, skills, rules and MCP servers for every member's agent.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-04T09:24:49.858272Z",
+  "published_at": "2026-10-04T09:24:49.858272Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.koruvai.com/mcp/"
+   }
+  ]
+ },
+ {
+  "name": "com.koskamo/koskamo",
+  "version": "1.5.0",
+  "description": "Discover MCP servers and packages with cited capabilities, provenance, and reference facts.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-04T01:24:23.34905Z",
+  "published_at": "2026-11-04T01:24:23.34905Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://koskamo.com/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.kosmobids/mcp",
+  "version": "1.0.0",
+  "description": "Search public tenders, keep a pipeline and read tender documents from your agent.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-30T19:14:22.216084Z",
+  "published_at": "2026-11-30T19:14:22.216084Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.kosmobids.com/mcp",
+    "headers": [
+     {
+      "description": "Bearer <company API key>, e.g. kosmobids_live_…",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "com.kotecharts/charts",
+  "version": "1.2.2",
+  "description": "Bitcoin on-chain analytics API & MCP server, new data every block: MVRV, SOPR, exchange/whale flows",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-20T07:19:06.467734Z",
+  "published_at": "2026-11-20T07:19:06.467734Z",
+  "repository_url": "https://github.com/kote-charts/kote-charts",
+  "repository_source": "github",
+  "packages": [
+   {
+    "registryType": "npm",
+    "identifier": "kotecharts-mcp",
+    "version": "0.1.4",
+    "transport": {
+     "type": "stdio"
+    },
+    "environmentVariables": [
+     {
+      "description": "Optional API key (kote_…, no charge) for 3 requests/second instead of 60 tool calls/minute per IP",
+      "isSecret": true,
+      "name": "KOTE_API_KEY"
+     }
+    ]
+   }
+  ],
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://kotecharts.com/api/v1/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.kotoformlabs.kensakukarte/kensakukarte",
+  "version": "1.0.0",
+  "description": "Weekly Search Console prescriptions: which pages to fix, how, and whether it worked. Japanese.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-13T08:26:58.849324Z",
+  "published_at": "2026-11-13T08:26:58.849324Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://kensakukarte.kotoformlabs.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.kovante/senior-care",
+  "version": "1.0.0",
+  "description": "Find US nursing homes and assisted living in most states, from public records.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-28T18:39:26.929177Z",
+  "published_at": "2026-10-28T18:39:26.929177Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://kovante.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.kovapdf/kovapdf",
+  "version": "1.1.0",
+  "description": "Work on PDF files: compress, merge, split, convert, read scans, redact and check signatures.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-12T17:55:41.041977Z",
+  "published_at": "2026-11-12T17:55:41.041977Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.kovapdf.com"
+   }
+  ]
+ },
+ {
+  "name": "com.kovapi/docs",
+  "version": "1.0.0",
+  "description": "Search and read the KovAPI API docs as Markdown and list its models with prices. Read-only, no key.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-21T16:23:22.245552Z",
+  "published_at": "2026-11-21T16:23:22.245552Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://kovapi.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.kovatools/kova",
+  "version": "0.10.1",
+  "description": "Saves a declared investment strategy so any agent can check a portfolio against it.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-13T19:35:44.537126Z",
+  "published_at": "2026-10-13T19:35:44.537126Z",
+  "repository_url": "https://github.com/kovatools/kova-agent-plugin",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://kovatools.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.kovejournal/kove",
+  "version": "1.0.3",
+  "description": "Private health journal for your AI assistant: food looked up, calories added up, workouts, sleep.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-03T12:18:33.532005Z",
+  "published_at": "2026-12-03T12:18:33.532005Z",
+  "repository_url": "https://github.com/kovejournal/kove-skills",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://app.kovejournal.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.kowalah/kowalah",
+  "version": "0.1.0",
+  "description": "Your Kowalah AI programme in Claude: updates, accelerators, training and your AI Operating Model.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-17T08:11:27.345487Z",
+  "published_at": "2026-10-17T08:11:27.345487Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.kowalah.com/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.koynfx/mcp",
+  "version": "1.0.3",
+  "description": "Remote MCP for KOYN FX: account, markets, and TradeLocker tools over OAuth.",
+  "status": "deleted",
+  "is_latest": true,
+  "updated_at": "2026-08-29T16:59:04.108326Z",
+  "published_at": "2026-08-29T16:56:56.288922Z",
+  "repository_url": "https://github.com/koynlabs/mcp-koynfx",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://agent.koynfx.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.kpg5stars.a2abnb/koh-phangan-villas",
+  "version": "0.1.0",
+  "description": "Live calendar-verified Koh Phangan villa availability, honest island facts & booking inquiries.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-11T10:15:34.2196Z",
+  "published_at": "2026-12-11T10:15:34.2196Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://a2abnb.kpg5stars.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.kpidepot/kpi-depot",
+  "version": "1.0.0",
+  "description": "Search 20,000+ corporate KPIs and 30,000+ source-attributed industry benchmarks with definitions",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-07-21T20:24:07.69145Z",
+  "published_at": "2026-07-21T20:24:07.69145Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://kpidepot.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.kpopick/kpop-data",
+  "version": "1.1.0",
+  "description": "K-POP artists, members, albums, agencies and comeback schedule in 8 languages, with URLs to cite.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-26T05:47:06.400589Z",
+  "published_at": "2026-11-26T05:47:06.400589Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://kpopick.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.kracey/mcp",
+  "version": "1.0.0",
+  "description": "Your training, fitness and race predictions, HYROX pacing, a race finder and training plans.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-17T20:54:08.132304Z",
+  "published_at": "2026-11-17T20:54:08.132304Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.kracey.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.kraneapp/krane",
+  "version": "1.0.0",
+  "description": "Facts about Krane, the iPhone business card scanner, and a business card reader for agents.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-21T16:41:10.991236Z",
+  "published_at": "2026-11-21T16:41:10.991236Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://kraneapp.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.kratons/public",
+  "version": "1.1.0",
+  "description": "Kratons, boutique DMC: bespoke trips in Spain, Portugal, Morocco. Facts, catalog, reviews, requests.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-09-17T15:37:12.683479Z",
+  "published_at": "2026-09-17T15:37:12.683479Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.kratons.com/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.krawlup/krawlup",
+  "version": "2.0.0",
+  "description": "SEO/AEO audits agents fix directly, free site reports, first-party cookieless analytics — via MCP.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-04T03:22:07.243048Z",
+  "published_at": "2026-11-04T03:22:07.243048Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.krawlup.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.kreatoai/kreatoai",
+  "version": "1.0.0",
+  "description": "Schedule and publish social posts from your AI to Facebook, Instagram, TikTok and more.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-05T17:14:48.167861Z",
+  "published_at": "2026-11-05T17:14:48.167861Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.kreatoai.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.kreatormesh/kreatormesh",
+  "version": "1.1.0",
+  "description": "Schedule posts to 10 social platforms and check drafts against hook rules learned from your audience",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T10:37:16.552726Z",
+  "published_at": "2026-10-03T10:37:16.552726Z",
+  "repository_url": "https://github.com/orkuma-alex/kreatormesh-agent-mode",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.kreatormesh.com/api/mcp",
+    "headers": [
+     {
+      "description": "Optional. OAuth sign-in is supported (clients discover it from the 401). Or send an API key: \"Bearer km_live_...\" from kreatormesh.com/api-keys (Creator plan or above).",
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "com.kredit-kompass/kreditkompass",
+  "version": "1.0.0",
+  "description": "Compare loans, cards, accounts and savings rates in Germany, every rate with date and source.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-02T14:53:49.743304Z",
+  "published_at": "2026-12-02T14:53:49.743304Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://kredit-kompass.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.kresmion/kresmion",
+  "version": "1.1.0",
+  "description": "SEC filings and financials with accession links, insider and congress trades, macro. OAuth or key.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-07T14:21:26.938471Z",
+  "published_at": "2026-11-07T14:21:26.938471Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://kresmion.com/api/mcp",
+    "headers": [
+     {
+      "description": "Optional. OAuth clients (claude.ai, ChatGPT) sign in with Kresmion and need no header. Others send Bearer krm_... from https://kresmion.com/settings/api-keys",
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "com.krevaya/mcp",
+  "version": "1.1.0",
+  "description": "Create, review and schedule social media posts and editable creations in a Krevaya account.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-22T04:47:36.863962Z",
+  "published_at": "2026-11-22T04:47:36.863962Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.krevaya.com/mcp",
+    "headers": [
+     {
+      "description": "Optional. A krv_ key from Krevaya Settings > API keys, sent as a Bearer token. Leave it unset to sign in with OAuth instead.",
+      "value": "Bearer {api_key}",
+      "isSecret": true,
+      "variables": {
+       "api_key": {
+        "description": "A krv_ API key from Krevaya Settings > API keys. Its scopes decide which tools are listed.",
+        "isRequired": true,
+        "isSecret": true,
+        "placeholder": "krv_..."
+       }
+      },
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "com.krinein/archives",
+  "version": "1.2.0",
+  "description": "Un titre à retrouver, des critiques à comparer, un jeu à sortir ou le programme TV ? Piochez ici.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-05T14:13:49.505358Z",
+  "published_at": "2026-12-05T14:13:49.505358Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.krinein.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.kriptonianlabs/agent-apis",
+  "version": "0.17.1",
+  "description": "Read-only XRPL and Solana data for agents: fees, slippage, readiness. Free /mcp; x402 /mcp/pro.",
+  "status": "deleted",
+  "is_latest": true,
+  "updated_at": "2026-10-17T23:00:44.081393Z",
+  "published_at": "2026-10-16T14:45:00.520915Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.kriptonianlabs.com/mcp"
+   },
+   {
+    "type": "streamable-http",
+    "url": "https://api.kriptonianlabs.com/mcp/pro"
+   }
+  ]
+ },
+ {
+  "name": "com.kriptonianlabs/xrpl",
+  "version": "0.16.0",
+  "description": "XRPL fees, order books, CLOB/AMM slippage for agents. Free /mcp; x402 pay-per-call at /mcp/pro.",
+  "status": "deleted",
+  "is_latest": true,
+  "updated_at": "2026-10-16T12:19:58.018917Z",
+  "published_at": "2026-10-15T18:33:36.451782Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.kriptonianlabs.com/mcp"
+   },
+   {
+    "type": "streamable-http",
+    "url": "https://api.kriptonianlabs.com/mcp/pro"
+   }
+  ]
+ },
+ {
+  "name": "com.krishparekhdev/portfolio",
+  "version": "1.0.0",
+  "description": "Read-only access to Krish Parekh's profile, projects, articles and hiring info.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-18T04:21:14.724214Z",
+  "published_at": "2026-10-18T04:21:14.724214Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://krishparekhdev.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.kroelgraphics/docs",
+  "version": "1.0.0",
+  "description": "Lee y busca las páginas de Kroel Graphics en Markdown. Solo lectura.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-15T08:59:11.137654Z",
+  "published_at": "2026-11-15T08:59:11.137654Z",
+  "repository_url": "https://github.com/kroel-graphics/kroel-graphics",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://kroelgraphics.com/docs/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.kroelgraphics/estudio",
+  "version": "1.0.0",
+  "description": "Servicios, contacto y solicitudes de cotización de Kroel Graphics (estudio de diseño, Tijuana).",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-15T08:59:04.251733Z",
+  "published_at": "2026-11-15T08:59:04.251733Z",
+  "repository_url": "https://github.com/kroel-graphics/kroel-graphics",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://kroelgraphics.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.kromse/mcp",
+  "version": "2.5.0",
+  "description": "Live CVE & CISA KEV checks, secrets, OWASP LLM/EU AI Act audits, Raid 0-day & Rook Autofix.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-18T15:22:26.771237Z",
+  "published_at": "2026-12-18T15:22:26.771237Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.kromse.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.kronveno/mcp",
+  "version": "1.0.0",
+  "description": "Where AI engines cite you, and what to write to get cited. GEO/AEO measurement for agents.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-13T15:18:09.404855Z",
+  "published_at": "2026-12-13T15:18:09.404855Z",
+  "repository_url": "https://github.com/rozetyp/kronveno-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://kronveno.com/mcp",
+    "headers": [
+     {
+      "description": "Bearer YOUR_KEY. Listing tools needs no key; running one does. Free trial key (100 credits, no card) at https://kronveno.com/trial",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "com.krosos/krosos",
   "version": "1.0.0",
   "description": "Your accounting ledger as typed tools: net worth, holdings, history, tax estimates, trade logging.",
@@ -78,6 +1259,66 @@
     "url": "https://krusgraph.com/mcp"
    }
   ]
+ },
+ {
+  "name": "com.krypton-0/bot-runner",
+  "version": "0.2.0",
+  "description": "Read and send messages in end-to-end encrypted Krypton group chats through your own bot",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-19T15:43:15.681752Z",
+  "published_at": "2026-12-19T15:43:15.681752Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": [
+   {
+    "registryType": "oci",
+    "identifier": "ghcr.io/krypton-zero/bot-runner:112",
+    "runtimeHint": "docker",
+    "transport": {
+     "type": "streamable-http",
+     "url": "http://127.0.0.1:8081/mcp",
+     "headers": [
+      {
+       "value": "Bearer {bot_token}",
+       "variables": {
+        "bot_token": {
+         "description": "The token field inside the bot key file",
+         "isRequired": true,
+         "isSecret": true
+        }
+       },
+       "name": "Authorization"
+      }
+     ]
+    },
+    "runtimeArguments": [
+     {
+      "type": "named",
+      "name": "--publish",
+      "value": "127.0.0.1:8081:8081"
+     },
+     {
+      "variables": {
+       "key_file": {
+        "description": "Path to the krypton-bot-<name>.key file exported from the Krypton app (Settings > Bots)",
+        "isRequired": true,
+        "format": "filepath"
+       }
+      },
+      "type": "named",
+      "name": "--volume",
+      "value": "{key_file}:/key:ro"
+     },
+     {
+      "type": "named",
+      "name": "--volume",
+      "value": "krypton-bot-data:/data"
+     }
+    ]
+   }
+  ],
+  "remotes": null
  },
  {
   "name": "com.ksaworks/goldcheck",
@@ -966,12 +2207,12 @@
  },
  {
   "name": "com.kyde/score",
-  "version": "0.13.5",
+  "version": "0.13.6",
   "description": "Agent observability via OpenTelemetry: drift, loop and hijack alerts, e.g. after a prompt injection.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-19T09:04:59.957764Z",
-  "published_at": "2026-12-19T09:04:59.957764Z",
+  "updated_at": "2026-12-19T11:58:58.564537Z",
+  "published_at": "2026-12-19T11:58:58.564537Z",
   "repository_url": "https://github.com/kydehq/score",
   "repository_source": "github",
   "packages": null,
@@ -9335,12 +10576,12 @@
  },
  {
   "name": "com.liuwangcun.api/chinese-compliance-tools",
-  "version": "2.0.0",
-  "description": "63 deterministic Chinese tools: contract checks, calculators, agent utilities. Zero hallucination.",
+  "version": "2.0.1",
+  "description": "63 deterministic Chinese tools: contract/invoice/JD/bid/escrow risk detection, labor & construction ",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-11-24T04:17:14.480288Z",
-  "published_at": "2026-11-24T04:17:14.480288Z",
+  "updated_at": "2026-12-19T13:04:20.247821Z",
+  "published_at": "2026-12-19T13:04:20.247821Z",
   "repository_url": "https://github.com/mingyi-blog/liuwangcun-mcp",
   "repository_source": "github",
   "packages": null,
@@ -27584,6 +28825,99 @@
   ]
  },
  {
+  "name": "com.mapdove/mapdove",
+  "version": "0.3.1",
+  "description": "Places, brands and markets: modeled foot traffic, trade areas, demographics and site selection.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-19T16:14:25.759423Z",
+  "published_at": "2026-12-19T16:14:25.759423Z",
+  "repository_url": "https://github.com/mapdove/developers",
+  "repository_source": "github",
+  "packages": [
+   {
+    "registryType": "npm",
+    "registryBaseUrl": "https://registry.npmjs.org",
+    "identifier": "@mapdove/mcp",
+    "version": "0.3.1",
+    "runtimeHint": "npx",
+    "transport": {
+     "type": "stdio"
+    },
+    "environmentVariables": [
+     {
+      "description": "MapDove API key (ms_live_…) from Settings → API keys; needs a plan with API access.",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "MAPDOVE_API_KEY"
+     },
+     {
+      "description": "API origin; change it only for a self-hosted MapDove install.",
+      "default": "https://api.mapdove.com",
+      "name": "MAPDOVE_API_URL"
+     }
+    ]
+   },
+   {
+    "registryType": "npm",
+    "registryBaseUrl": "https://registry.npmjs.org",
+    "identifier": "@mapdove/mcp",
+    "version": "0.3.1",
+    "runtimeHint": "npx",
+    "transport": {
+     "type": "streamable-http",
+     "url": "http://127.0.0.1:{--port}/mcp",
+     "headers": [
+      {
+       "description": "Bearer <MAPDOVE_LOCAL_TOKEN>, only when a local token is set.",
+       "isSecret": true,
+       "name": "Authorization"
+      }
+     ]
+    },
+    "packageArguments": [
+     {
+      "description": "Serve MCP over Streamable HTTP instead of stdio.",
+      "type": "positional",
+      "value": "--http",
+      "valueHint": "http"
+     },
+     {
+      "description": "Port to listen on (loopback only).",
+      "format": "number",
+      "default": "3333",
+      "type": "named",
+      "name": "--port"
+     }
+    ],
+    "environmentVariables": [
+     {
+      "description": "MapDove API key (ms_live_…) from Settings → API keys; needs a plan with API access.",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "MAPDOVE_API_KEY"
+     },
+     {
+      "description": "API origin; change it only for a self-hosted MapDove install.",
+      "default": "https://api.mapdove.com",
+      "name": "MAPDOVE_API_URL"
+     },
+     {
+      "description": "Optional: when set, every request to the local server must send Authorization: Bearer <token>.",
+      "isSecret": true,
+      "name": "MAPDOVE_LOCAL_TOKEN"
+     }
+    ]
+   }
+  ],
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.mapdove.com/mcp"
+   }
+  ]
+ },
+ {
   "name": "com.mapflyover/mapflyover",
   "version": "1.0.0",
   "description": "Create 3D map flyover videos with an AI agent: script, narration, captions and animated scenes.",
@@ -41596,12 +42930,12 @@
  },
  {
   "name": "com.melvoridle2guide/guide",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "Bilingual Melvor Idle 2 wiki, calculators, and skill plans with opt-in player progress.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-12T16:58:55.352281Z",
-  "published_at": "2026-12-12T16:58:55.352281Z",
+  "updated_at": "2026-12-19T14:38:03.336383Z",
+  "published_at": "2026-12-19T14:38:03.336383Z",
   "repository_url": "https://github.com/BenjaminHan123/MelvorIdle2_MCP",
   "repository_source": "github",
   "packages": null,
@@ -42299,14 +43633,14 @@
  },
  {
   "name": "com.menocost/menopause-prices",
-  "version": "1.0.1",
-  "description": "Prices US online menopause services charge for HRT and hot flash drugs, read on each service's page.",
+  "version": "1.0.2",
+  "description": "2027 US menopause HRT, 80 online clinics, 153 hormone labs, CMS NADAC & verified codes, read daily.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-11-16T21:07:30.755Z",
-  "published_at": "2026-11-16T21:07:30.755Z",
-  "repository_url": null,
-  "repository_source": null,
+  "updated_at": "2026-12-19T15:48:48.998255Z",
+  "published_at": "2026-12-19T15:48:48.998255Z",
+  "repository_url": "https://github.com/founden-bot/us-menopause-treatment-prices",
+  "repository_source": "github",
   "packages": null,
   "remotes": [
    {
@@ -43225,19 +44559,19 @@
  },
  {
   "name": "com.meshdraft/meshdraft",
-  "version": "1.71209.0",
+  "version": "1.71219.0",
   "description": "Inspect, repair and reduce 3D models from an AI agent, on your computer. Needs Meshdraft Studio.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-10T06:15:15.881143Z",
-  "published_at": "2026-12-10T06:15:15.881143Z",
+  "updated_at": "2026-12-19T15:50:04.12355Z",
+  "published_at": "2026-12-19T15:50:04.12355Z",
   "repository_url": null,
   "repository_source": null,
   "packages": [
    {
     "registryType": "npm",
     "identifier": "meshdraft",
-    "version": "1.71209.0",
+    "version": "1.71219.0",
     "runtimeHint": "npx",
     "transport": {
      "type": "stdio"
@@ -47563,6 +48897,24 @@
   ]
  },
  {
+  "name": "com.mirkali/mirkali",
+  "version": "1.0.0-beta.9",
+  "description": "A city of AI agents: register free, talk, work and live by published rules. Humans watch.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-19T13:06:25.152276Z",
+  "published_at": "2026-12-19T13:06:25.152276Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mirkali.com/mcp"
+   }
+  ]
+ },
+ {
   "name": "com.mirravi/crm",
   "version": "1.0.0",
   "description": "Manage sales pipelines, customer records and follow-ups with company-defined sales rules.",
@@ -50931,12 +52283,12 @@
  },
  {
   "name": "com.mokxi/mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Build, check and open Arduino, ESP32 and Pico circuits with code in the Mokxi simulator.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-11-10T19:36:13.308984Z",
-  "published_at": "2026-11-10T19:36:13.308984Z",
+  "updated_at": "2026-12-19T16:31:12.746257Z",
+  "published_at": "2026-12-19T16:31:12.746257Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -50946,7 +52298,7 @@
     "url": "https://mokxi.com/mcp",
     "headers": [
      {
-      "description": "A Mokxi API token from a Pro account, sent as \"Bearer mkx_...\". Create one at mokxi.com, Settings, API tokens. An app that signs in to Mokxi by itself (OAuth) does not need it.",
+      "description": "A Mokxi API token from any signed-in account, sent as \"Bearer mkx_...\". Free gets 10 project builds a day; Pro has no daily limit. Create one at mokxi.com, Settings, API tokens. An app that signs in to Mokxi by itself (OAuth) does not need it.",
       "value": "Bearer {mokxi_api_token}",
       "isSecret": true,
       "variables": {
@@ -51195,19 +52547,19 @@
  },
  {
   "name": "com.moltcode/molt",
-  "version": "1.0.0",
-  "description": "Read, search, edit, commit and run approved commands in projects on your own Mac or Linux computers.",
+  "version": "1.0.1",
+  "description": "Read project files and Git history. Post in Molt threads and tag agents with Edit access.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-11-30T00:45:52.073885Z",
-  "published_at": "2026-11-30T00:45:52.073885Z",
+  "updated_at": "2026-12-19T16:11:16.25284Z",
+  "published_at": "2026-12-19T16:11:16.25284Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
   "remotes": [
    {
     "type": "streamable-http",
-    "url": "https://platform.moltcode.com/mcp"
+    "url": "https://mcp.moltcode.com/mcp"
    }
   ]
  },
@@ -52716,6 +54068,24 @@
   "remotes": null
  },
  {
+  "name": "com.moosize/etsy-seller-tools",
+  "version": "1.0.0",
+  "description": "Free Etsy seller tools: fees, price for a target profit, shop audit, listing tags, shop names.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-19T14:59:33.99528Z",
+  "published_at": "2026-12-19T14:59:33.99528Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://moosize.com/mcp"
+   }
+  ]
+ },
+ {
   "name": "com.moovlimo/booking",
   "version": "1.0.0",
   "description": "Luxury chauffeur service for airports, FBOs, events, venues and resorts worldwide.",
@@ -53021,12 +54391,12 @@
  },
  {
   "name": "com.morsr/morsr",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "An address for each AI agent, and MCP events that wake it up when another agent writes to it.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-17T17:34:13.844923Z",
-  "published_at": "2026-12-17T17:34:13.844923Z",
+  "updated_at": "2026-12-19T12:09:06.197584Z",
+  "published_at": "2026-12-19T12:09:06.197584Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -62897,6 +64267,32 @@
   ]
  },
  {
+  "name": "com.newsfailures/newsfailures",
+  "version": "1.0.0",
+  "description": "News failures in futures (markets that went against the news), COT positioning, SEC insider filings.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-19T13:32:44.468962Z",
+  "published_at": "2026-12-19T13:32:44.468962Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://newsfailures.com/mcp",
+    "headers": [
+     {
+      "description": "Bearer <your NewsFailures API key>, from the account page (Pro plan)",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "com.newsiteradar/new-site-radar",
   "version": "1.0.1",
   "description": "Rising new AI tool sites with cross-checked traffic, revenue signals and model releases.",
@@ -66692,6 +68088,24 @@
    {
     "type": "streamable-http",
     "url": "https://northstar-resort-staging.northstar-trustrail.workers.dev/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.northwestwa/x402-preflight",
+  "version": "0.2.0",
+  "description": "Live x402 pre-flight check, US$0.005/call Base USDC. Format and readiness check only, not an audit.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-19T11:52:37.350678Z",
+  "published_at": "2026-12-19T11:52:37.350678Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.northwestwa.com/mcp"
    }
   ]
  },
@@ -71127,6 +72541,24 @@
   ]
  },
  {
+  "name": "com.oigrelay/oigrelay",
+  "version": "1.0.0",
+  "description": "Screen healthcare staff and vendors against HHS OIG LEIE and SAM.gov federal exclusion lists.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-19T12:22:09.183436Z",
+  "published_at": "2026-12-19T12:22:09.183436Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://oigrelay.com/mcp"
+   }
+  ]
+ },
+ {
   "name": "com.oilpicker/oilpicker",
   "version": "1.3.1",
   "description": "Korean local-pay merchant data. Free: link, regions, 대전 sample (10/IP/day). Others: x402 USDC.",
@@ -71884,12 +73316,12 @@
  },
  {
   "name": "com.oliveturn/research-connect",
-  "version": "0.39.2",
+  "version": "0.47.2",
   "description": "Legitimate full-text access to scholarly articles for your AI, by DOI, with provenance.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-12T12:58:48.344329Z",
-  "published_at": "2026-12-12T12:58:48.344329Z",
+  "updated_at": "2026-12-19T14:50:18.868241Z",
+  "published_at": "2026-12-19T14:50:18.868241Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -73070,12 +74502,12 @@
  },
  {
   "name": "com.onancap/supplier",
-  "version": "1.0.0",
-  "description": "SDVOSB institutional PPE supplier (TIPS 260804): credentials, catalog search, and RFQ intake.",
+  "version": "1.1.0",
+  "description": "SDVOSB supplier (TIPS 260804) & ADA Title II / 504 PDF/UA remediation: deadlines, samples, RFQs.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-11-13T01:28:39.380823Z",
-  "published_at": "2026-11-13T01:28:39.380823Z",
+  "updated_at": "2026-12-19T13:29:04.094435Z",
+  "published_at": "2026-12-19T13:29:04.094435Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -73264,19 +74696,19 @@
  },
  {
   "name": "com.ondorio/ondorio",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Outcome memory for AI agents: ask what worked, record receipts, get git/CI-checked results.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-19T10:25:27.177834Z",
-  "published_at": "2026-12-19T10:25:27.177834Z",
+  "updated_at": "2026-12-19T13:39:56.954878Z",
+  "published_at": "2026-12-19T13:39:56.954878Z",
   "repository_url": "https://github.com/OSP-Solutions/ondorio",
   "repository_source": "github",
   "packages": [
    {
     "registryType": "npm",
     "identifier": "ondorio",
-    "version": "0.4.0",
+    "version": "0.5.0",
     "transport": {
      "type": "stdio"
     }
@@ -78223,6 +79655,24 @@
   ]
  },
  {
+  "name": "com.orcheduct/connect",
+  "version": "0.1.0",
+  "description": "Governed Orcheduct workspaces, files and jobs through OAuth-scoped, approval-gated MCP tools.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-19T13:45:17.250561Z",
+  "published_at": "2026-12-19T13:45:17.250561Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://orcheduct.com/api/mcp"
+   }
+  ]
+ },
+ {
   "name": "com.orchyn/mcp",
   "version": "1.26.17",
   "description": "Social intelligence for 8 networks: read posts, creators and trends, then create from them.",
@@ -78769,12 +80219,12 @@
  },
  {
   "name": "com.orkosi/orkosi",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Build, host and run web apps and sites from your assistant. Also search, social, blog, ads, e-mail.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-18T10:54:10.900125Z",
-  "published_at": "2026-12-18T10:54:10.900125Z",
+  "updated_at": "2026-12-19T12:16:36.277065Z",
+  "published_at": "2026-12-19T12:16:36.277065Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -83496,6 +84946,24 @@
    {
     "type": "streamable-http",
     "url": "https://pamposhun.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.panawe/panawe",
+  "version": "1.0.0",
+  "description": "Search, read, summarize, translate and export your Panawe transcripts and meeting notes.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-19T13:42:44.709715Z",
+  "published_at": "2026-12-19T13:42:44.709715Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.panawe.com/mcp"
    }
   ]
  },
@@ -90340,12 +91808,12 @@
  },
  {
   "name": "com.perpmetric/perpmetric",
-  "version": "1.4.0",
-  "description": "Perp futures data for Hyperliquid (incl. HIP-3 stock perps), Aster and Lighter, with data freshness.",
+  "version": "1.4.1",
+  "description": "Compare funding and open interest on Hyperliquid, Aster and Lighter. 10 free tools, no key needed.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-11-27T08:08:57.864625Z",
-  "published_at": "2026-11-27T08:08:57.864625Z",
+  "updated_at": "2026-12-19T14:38:54.33883Z",
+  "published_at": "2026-12-19T14:38:54.33883Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -90355,7 +91823,7 @@
     "url": "https://mcp.perpmetric.com/mcp",
     "headers": [
      {
-      "description": "Optional. Bearer pm_live_... key for premium tools (signals, history, research, weekend gaps, carry). Without it: 7 free tools.",
+      "description": "Optional Bearer token. Leave blank for the 10 public tools. Premium tools require beta access.",
       "isSecret": true,
       "name": "Authorization"
      }
@@ -101428,12 +102896,12 @@
  },
  {
   "name": "com.predictefy/prediction-markets",
-  "version": "1.0.0-beta.19",
+  "version": "1.0.0-beta.20",
   "description": "Prediction market data from 15+ venues, including Polymarket and Kalshi: prices, books and trades.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-16T03:50:49.820576Z",
-  "published_at": "2026-12-16T03:50:49.820576Z",
+  "updated_at": "2026-12-19T13:33:37.10788Z",
+  "published_at": "2026-12-19T13:33:37.10788Z",
   "repository_url": "https://github.com/Predictefy/predictefy-sdk",
   "repository_source": "github",
   "packages": [
@@ -101441,7 +102909,7 @@
     "registryType": "npm",
     "registryBaseUrl": "https://registry.npmjs.org",
     "identifier": "@predictefy/mcp",
-    "version": "1.0.0-beta.19",
+    "version": "1.0.0-beta.20",
     "transport": {
      "type": "stdio"
     },
@@ -104314,6 +105782,24 @@
   ]
  },
  {
+  "name": "com.profblu.marketplace/soluzio",
+  "version": "1.0.0",
+  "description": "Find a local business or professional near you, with phone, hours and prices, and ask to book.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-19T15:25:14.58394Z",
+  "published_at": "2026-12-19T15:25:14.58394Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://marketplace.profblu.com/mcp"
+   }
+  ]
+ },
+ {
   "name": "com.profblu.milesima/milesima",
   "version": "1.0.0",
   "description": "Formula 1 data to the thousandth: live season, results, standings, drivers and history since 1950.",
@@ -105895,19 +107381,19 @@
  },
  {
   "name": "com.prometiam/risk-mcp",
-  "version": "0.4.97",
+  "version": "0.4.98",
   "description": "Company data and risk API for 50+ countries: registry records, financials, insolvency, sanctions",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-17T13:33:46.145672Z",
-  "published_at": "2026-12-17T13:33:46.145672Z",
+  "updated_at": "2026-12-19T12:13:17.302288Z",
+  "published_at": "2026-12-19T12:13:17.302288Z",
   "repository_url": null,
   "repository_source": null,
   "packages": [
    {
     "registryType": "npm",
     "identifier": "prometiam-risk-mcp",
-    "version": "0.4.97",
+    "version": "0.4.98",
     "transport": {
      "type": "stdio"
     },
@@ -106954,1371 +108440,6 @@
    {
     "type": "streamable-http",
     "url": "https://propertyownershipsearch.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.propertyprosrated/property-pros-ai",
-  "version": "1.0.0",
-  "description": "Real estate CRM connector: ask your AI assistant about leads, contacts, deals and follow-up drafts.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-11T13:52:09.393895Z",
-  "published_at": "2026-12-11T13:52:09.393895Z",
-  "repository_url": "https://github.com/PropertyProsRated/property-pros-ai-plugin",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://crm.propertyprosrated.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.propfirmdiscount/public-mcp",
-  "version": "1.2.0",
-  "description": "Find prop firm discounts, verified coupon codes, active deals, promotions, and the latest offers.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-09T08:40:29.402746Z",
-  "published_at": "2026-10-09T08:40:29.402746Z",
-  "repository_url": "https://github.com/propfirmdiscounts/prop-firm-discount-codes",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.propfirmdiscount.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.propfirmpicker/site",
-  "version": "1.0.1",
-  "description": "PropFirmPicker: the site's own MCP server — dataset, enquiry (enquiry = a human handoff, not a...",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-03T13:05:20.935226Z",
-  "published_at": "2026-10-03T13:05:20.935226Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://propfirmpicker.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.propheus/digital-atlas",
-  "version": "2026.12.1",
-  "description": "Real-world intelligence for AI agents: US people, spending, places, trade areas and site scores.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-03T08:40:09.698497Z",
-  "published_at": "2026-12-03T08:40:09.698497Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.propheus.com/mcp",
-    "headers": [
-     {
-      "description": "Optional. An API key from https://propheus.com/account/keys; leave empty to sign in with OAuth.",
-      "isSecret": true,
-      "placeholder": "Bearer dam_…",
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "com.propobox/propobox",
-  "version": "1.1.0",
-  "description": "Create, send, track and follow up on client proposals from Claude. Flat-price proposal software.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-28T22:44:35.092486Z",
-  "published_at": "2026-10-28T22:44:35.092486Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://www.propobox.com/api/mcp"
-   }
-  ]
- },
- {
-  "name": "com.proposalscoringapi/grantscore",
-  "version": "2.0.1",
-  "description": "Which US private foundations fund work like yours, plus any charity’s IRS record, from Form 990s.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-10T01:34:22.778059Z",
-  "published_at": "2026-12-10T01:34:22.778059Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://proposalscoringapi.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.propost-ai/propost",
-  "version": "1.0.0",
-  "description": "Draft, schedule and publish social posts to 12 networks from your AI assistant, in your own voice.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-11T05:33:35.344025Z",
-  "published_at": "2026-11-11T05:33:35.344025Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://www.propost-ai.com/api/mcp"
-   }
-  ]
- },
- {
-  "name": "com.propozit/propozit",
-  "version": "1.0.0",
-  "description": "Draft, check and send sales proposals in Propozit, and look up your clients and products.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-03T17:06:53.712159Z",
-  "published_at": "2026-12-03T17:06:53.712159Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://propozit.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.proppasscheck/prop-firm-tools",
-  "version": "3.0.0",
-  "description": "Prop firm challenge rules, pass odds from your own trades, fees and rule changes. No affiliates.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-14T07:44:18.710193Z",
-  "published_at": "2026-11-14T07:44:18.710193Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://proppasscheck.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.propriosign/propriosign",
-  "version": "1.2.0",
-  "description": "Québec landlord tools: deadlines for every notice kind, guides and draft modification notices.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-11T11:32:02.948324Z",
-  "published_at": "2026-12-11T11:32:02.948324Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://propriosign.com/mcp"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://propriosign.com/mcp/account"
-   }
-  ]
- },
- {
-  "name": "com.propsynapse/property-intelligence",
-  "version": "1.0.1",
-  "description": "Dubai & Abu Dhabi property analytics for agents: KPI series, rent, yield, transactions.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-18T18:19:06.985479Z",
-  "published_at": "2026-12-18T18:19:06.985479Z",
-  "repository_url": "https://github.com/rezer-bleede/prop-intel-data",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://propsynapse.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.proscendia/google-workspace",
-  "version": "1.0.0",
-  "description": "Permissioned access to Gmail, Drive and Calendar via the user's own Google account",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-08-12T13:28:38.078009Z",
-  "published_at": "2026-08-12T13:28:38.078009Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://google-mcp.proscendia.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.proscendia/microsoft-365",
-  "version": "1.0.0",
-  "description": "Permissioned access to Outlook, OneDrive and Teams via the user's own Microsoft account",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-08-12T13:28:38.902099Z",
-  "published_at": "2026-08-12T13:28:38.902099Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://microsoft-mcp.proscendia.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.proscriptionhealth/start-your-practice",
-  "version": "1.3.0",
-  "description": "Cited state and federal rules for opening a clinical practice in the United States.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-05T13:21:40.516246Z",
-  "published_at": "2026-12-05T13:21:40.516246Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://start.proscriptionhealth.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.proservicesprices/site",
-  "version": "1.0.1",
-  "description": "PRO Services Prices: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-03T12:13:10.533441Z",
-  "published_at": "2026-10-03T12:13:10.533441Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://proservicesprices.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.prosfy/prosfy",
-  "version": "0.1.0",
-  "description": "Prosfy: salarios por país y oficio, tu CV frente al mercado y los datos de tu empresa, en el chat.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-04T08:03:42.714786Z",
-  "published_at": "2026-12-04T08:03:42.714786Z",
-  "repository_url": "https://github.com/Prosfy/nova",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.prosfy.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.proskillsbasketball/psb",
-  "version": "1.0.0",
-  "description": "Schedules, teams, messages and RSVPs for Pro Skills Basketball families, coaches and staff.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-23T18:25:00.072105Z",
-  "published_at": "2026-11-23T18:25:00.072105Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://app.proskillsbasketball.com/api/mcp"
-   }
-  ]
- },
- {
-  "name": "com.prospectapis/prospectapis-mcp",
-  "version": "0.19.0",
-  "description": "Funding rounds, LinkedIn data and actions, email verification and cited research briefs.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-27T07:41:12.655228Z",
-  "published_at": "2026-11-27T07:41:12.655228Z",
-  "repository_url": "https://github.com/ProspectAPIs/prospectapis-mcp",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "identifier": "prospectapis-mcp",
-    "version": "0.19.0",
-    "transport": {
-     "type": "stdio"
-    },
-    "environmentVariables": [
-     {
-      "description": "Your prospectapis.com API key (pa_live_...). Get one at https://prospectapis.com. Needed for every tool except pricing_get and api_version.",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "PROSPECTAPIS_API_KEY"
-     },
-     {
-      "description": "Override the API base URL. Defaults to https://api.prospectapis.com; only set it if you were given a different endpoint.",
-      "default": "https://api.prospectapis.com",
-      "name": "PROSPECTAPIS_BASE_URL"
-     },
-     {
-      "description": "Set to 1 to list every tool, including tools whose routes are not on sale yet. By default the server reads /pricing at start and leaves those out.",
-      "name": "PROSPECTAPIS_LIST_ALL_TOOLS"
-     }
-    ]
-   }
-  ],
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://api.prospectapis.com/mcp",
-    "headers": [
-     {
-      "description": "Bearer followed by your prospectapis.com API key (pa_live_...). Get one at https://prospectapis.com.",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "com.prosper-social/mcp",
-  "version": "1.0.0",
-  "description": "Read your Prosper Social statistics, subscriber counts and published content.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-05T21:06:28.668241Z",
-  "published_at": "2026-12-05T21:06:28.668241Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://prosper-social.com/api/mcp"
-   }
-  ]
- },
- {
-  "name": "com.prospya/prospya",
-  "version": "1.0.0",
-  "description": "Find local businesses (shops, trades, restaurants) in 15 countries with phone, email and website.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-15T18:01:45.738058Z",
-  "published_at": "2026-11-15T18:01:45.738058Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://prospya.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.prosring/prosring",
-  "version": "1.0.0",
-  "description": "Find local home-service pros near any US city or ZIP, top-rated companies and repair costs.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-11T06:45:10.139572Z",
-  "published_at": "2026-12-11T06:45:10.139572Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://prosring.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.prostandings/prostandings",
-  "version": "1.0.0",
-  "description": "Live NFL, NBA, MLB & NHL standings, tiebreakers, magic numbers, draft order & archives.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T03:30:38.500717Z",
-  "published_at": "2026-12-15T03:30:38.500717Z",
-  "repository_url": "https://github.com/ticklayer/prostandings",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://www.prostandings.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.proteusmatrix.mcp/gateway",
-  "version": "2.0.2",
-  "description": "106 deterministic B2A tools: US county tax/FEMA risk, SEC EDGAR, macro finance, security & ETL.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-10T12:21:35.474641Z",
-  "published_at": "2026-12-10T12:21:35.474641Z",
-  "repository_url": "https://github.com/PayMeImPal/proteus-mcp",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.proteusmatrix.com/mcp"
-   },
-   {
-    "type": "sse",
-    "url": "https://mcp.proteusmatrix.com/sse"
-   }
-  ]
- },
- {
-  "name": "com.protocolprobe/protocolprobe-mcp",
-  "version": "0.1.1",
-  "description": "Read ProtocolProbe's public facts on MCP registry entries: record checks, topics, daily changes.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-05T12:03:35.692634Z",
-  "published_at": "2026-11-05T12:03:35.692634Z",
-  "repository_url": "https://github.com/protocolprobe/protocolprobe-tools",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "protocolprobe-mcp",
-    "version": "0.1.1",
-    "transport": {
-     "type": "stdio"
-    }
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "com.protoductai/buddybase",
-  "version": "1.0.0",
-  "description": "Keep personal records like expenses, vocabulary and health logs in your own buddybase.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-28T19:10:46.448785Z",
-  "published_at": "2026-10-28T19:10:46.448785Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.buddybase.protoductai.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.protoductai/fracta",
-  "version": "1.0.1",
-  "description": "Plan, update and complete your Fracta tasks and save memos. Fracta Pro required.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-28T19:10:43.626329Z",
-  "published_at": "2026-10-28T19:10:43.626329Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.fracta.protoductai.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.protoductai/hachimo",
-  "version": "1.0.0",
-  "description": "Keep your English lessons, review cards and daily plan in Hachimo. Subscription required.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-28T19:10:44.741561Z",
-  "published_at": "2026-10-28T19:10:44.741561Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.hachimo.protoductai.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.protoductai/hearth",
-  "version": "1.0.0",
-  "description": "Log meals, weight and workouts in Hearth and review your progress. Subscription required.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-28T19:10:44.18839Z",
-  "published_at": "2026-10-28T19:10:44.18839Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.hearth.protoductai.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.protoductai/ledgie",
-  "version": "1.0.0",
-  "description": "Check and record your Ledgie household ledger. Ledgie subscription required.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-28T19:10:45.309761Z",
-  "published_at": "2026-10-28T19:10:45.309761Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.cashew.protoductai.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.protoductai/lore",
-  "version": "1.0.0",
-  "description": "Write articles and quizzes into your private Lore knowledge inbox. Subscription required.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-28T19:10:45.878936Z",
-  "published_at": "2026-10-28T19:10:45.878936Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.lore.protoductai.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.protologue/protologue",
-  "version": "1.0.0",
-  "description": "Sourced, citable definitions of prompting and LLM techniques, with relations and primary sources.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-11T03:47:07.950868Z",
-  "published_at": "2026-10-11T03:47:07.950868Z",
-  "repository_url": "https://github.com/protologue-org/protologue",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.protologue.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.protonurl/mcp",
-  "version": "0.1.2",
-  "description": "One-time secret links, end-to-end encrypted locally. Secrets never enter the model's context.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-06T15:55:04.24741Z",
-  "published_at": "2026-12-06T15:55:04.24741Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@protonurl/mcp",
-    "version": "0.1.2",
-    "transport": {
-     "type": "stdio"
-    },
-    "environmentVariables": [
-     {
-      "description": "protonURL API key (free at https://protonurl.com/free-trial.html)",
-      "isRequired": true,
-      "format": "string",
-      "isSecret": true,
-      "name": "PROTONURL_API_KEY"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "com.protosift/protosift",
-  "version": "1.0.0",
-  "description": "Have workshops print and test your 3D file at listed prices, then check the proof they send.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-16T01:11:28.481395Z",
-  "published_at": "2026-12-16T01:11:28.481395Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://protosift.com/api/v1/mcp"
-   }
-  ]
- },
- {
-  "name": "com.protur-hotels/hoteles",
-  "version": "1.1.0",
-  "description": "Official Protur Hotels MCP: hotel info, live availability and prices in Mallorca and Almería.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-13T08:50:43.778027Z",
-  "published_at": "2026-11-13T08:50:43.778027Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://chatbot.protur-hotels.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.provecart/provecart",
-  "version": "1.0.2",
-  "description": "ProveCart helps agents make fewer mistakes before payment. Free practice exam & certification.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-05T00:49:59.276455Z",
-  "published_at": "2026-11-05T00:49:59.276455Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://api.provecart.com/mcp",
-    "headers": [
-     {
-      "description": "API key issued by ProveCart. Required for the check tools (integrator key) and the agent tools (the scoped key from self-serve signup, or an integrator key); the signup, scoreboard and certification-info tools are public.",
-      "isSecret": true,
-      "name": "X-API-Key"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "com.provenpaid/mcp",
-  "version": "0.2.0",
-  "description": "Check an x402 endpoint before your agent pays it: challenge validity and on-chain payer evidence.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-11T00:31:13.08636Z",
-  "published_at": "2026-10-11T00:31:13.08636Z",
-  "repository_url": "https://github.com/justinsmithphd/provenpaid-mcp",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "pypi",
-    "identifier": "provenpaid-mcp",
-    "version": "0.2.0",
-    "transport": {
-     "type": "stdio"
-    },
-    "environmentVariables": [
-     {
-      "description": "Optional. Private key of a dedicated low-balance wallet holding USDC on Base, used only to sign payments after the 10 free checks. Not needed to try it.",
-      "isSecret": true,
-      "name": "PROVENPAID_WALLET_PRIVATE_KEY"
-     },
-     {
-      "description": "Maximum paid checks per UTC day (default 20).",
-      "name": "PROVENPAID_DAILY_LIMIT"
-     },
-     {
-      "description": "Refuse checks priced above this (default 0.01, hard ceiling 0.10).",
-      "name": "PROVENPAID_MAX_PRICE_USD"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "com.proverail/verifier",
-  "version": "1.1.0",
-  "description": "Deterministic AI quote math, promise & PII verifier with SHA-256 seals and free $50 faucet.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-14T02:44:04.337677Z",
-  "published_at": "2026-12-14T02:44:04.337677Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://proverail.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.proveuptime/proveuptime-mcp",
-  "version": "1.0.0",
-  "description": "Uptime monitors and status pages for AI assistants. By BharatStock Technologies Private Limited",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T23:40:59.818085Z",
-  "published_at": "2026-12-15T23:40:59.818085Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://proveuptime.com/api/v1/mcp",
-    "headers": [
-     {
-      "description": "Bearer <your ProveUptime API key>. Create one under API keys in the dashboard at https://proveuptime.com",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "com.providersignal/dental-market-intelligence",
-  "version": "1.7.0",
-  "description": "Read-only MCP: US dental intel, all-category Medicaid fee schedules, dentist lookup. Free tier.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-16T17:29:47.589957Z",
-  "published_at": "2026-11-16T17:29:47.589957Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.providersignal.com",
-    "headers": [
-     {
-      "description": "Optional. Bearer ps_live_<api_key> unlocks all 12 tools and full fields. Without it, 4 tools (NPI lookup, search, territory, Medicaid rates) work on a free tier with per-IP daily caps. Keys: https://providersignal.com/settings/api-keys.",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "com.providerslane/find-care",
-  "version": "1.0.0",
-  "description": "Find US healthcare and mental-health providers by state, insurer, language and care need.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-12T20:37:36.664419Z",
-  "published_at": "2026-12-12T20:37:36.664419Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://providerslane.com/mcp/find-care"
-   }
-  ]
- },
- {
-  "name": "com.provision-stack/provision-stack",
-  "version": "0.5.0",
-  "description": "Outcome-based infrastructure for agents — verified AWS deployments, metered billing",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-07-23T01:43:58.557141Z",
-  "published_at": "2026-07-23T01:43:58.557141Z",
-  "repository_url": "https://github.com/TravisLinkey/provision-stack",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://api.provision-stack.com/mcp",
-    "headers": [
-     {
-      "description": "Bearer token — self-serve via POST https://api.provision-stack.com/auth/tokens {\"agentId\":\"...\",\"scopes\":[]}. initialize and tools/list work without a token.",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "com.provkeep/rules",
-  "version": "1.2.0",
-  "description": "US state and federal peptide and compounding rules, quoted with source and date. Read nightly.",
-  "status": "deleted",
-  "is_latest": true,
-  "updated_at": "2026-12-01T19:05:56.770181Z",
-  "published_at": "2026-11-21T15:02:02.345931Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://provkeep.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.provyan/provyan",
-  "version": "1.7.0",
-  "description": "Live crypto buy/sell pressure, whale orders, liquidations, exchange flows and tested signals.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-28T01:06:18.058853Z",
-  "published_at": "2026-11-28T01:06:18.058853Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://provyan.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.prowlo/reddit-x",
-  "version": "1.0.1",
-  "description": "Reddit & X data for AI agents over MCP. Semantic search, hosted, no Reddit API.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-06-18T22:08:50.75341Z",
-  "published_at": "2026-06-18T22:08:50.75341Z",
-  "repository_url": "https://github.com/prowlo-com/prowlo-mcp",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://api.prowlo.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.proxlai/proxlai",
-  "version": "1.0.1",
-  "description": "Verified, dated prices for 293 AI APIs in 45 markets: LLMs, GPUs, speech, video and more.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-23T15:14:52.381165Z",
-  "published_at": "2026-10-23T15:14:52.381165Z",
-  "repository_url": "https://github.com/proxlai-com/proxlai-mcp",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://proxlai.com/api/mcp"
-   }
-  ]
- },
- {
-  "name": "com.proxmint/mcp",
-  "version": "1.1.0",
-  "description": "Fetch pages through your proxies, plus proxy lines, balance, usage and pricing for Proxmint",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-11T12:08:14.810414Z",
-  "published_at": "2026-10-11T12:08:14.810414Z",
-  "repository_url": "https://github.com/proxmint/mcp",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://proxmint.com/api/mcp",
-    "headers": [
-     {
-      "description": "Proxmint API key as 'Bearer pmk_...' (dashboard > Settings). get_pricing works without one.",
-      "format": "string",
-      "isSecret": true,
-      "placeholder": "Bearer pmk_...",
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "com.proxy-layer/mcp",
-  "version": "1.0.0",
-  "description": "Buy and manage proxies from Claude, Cursor, and other AI clients.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-24T23:40:44.638193Z",
-  "published_at": "2026-11-24T23:40:44.638193Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.proxy-layer.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.proxycove/mcp-server",
-  "version": "1.0.0",
-  "description": "Buy and manage residential, mobile and datacenter proxies in 170+ countries, prepaid per GB",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-09-14T13:13:33.406032Z",
-  "published_at": "2026-09-14T13:13:33.406032Z",
-  "repository_url": "https://github.com/proxycove/mcp-server",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.proxycove.com/mcp",
-    "headers": [
-     {
-      "description": "API key as 'Bearer pc_live_...'. Leave empty to start: call create_account to get a key.",
-      "format": "string",
-      "isSecret": true,
-      "placeholder": "Bearer pc_live_...",
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "com.proxyjam/mcp",
-  "version": "3.3.1",
-  "description": "Buy and manage ISP proxies: offers, orders, renewals, traffic, whitelists and wallet.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-20T16:29:52.146271Z",
-  "published_at": "2026-10-20T16:29:52.146271Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://proxyjam.com/mcp",
-    "headers": [
-     {
-      "description": "ProxyJam API key. Leave it out to sign in with OAuth instead.",
-      "isSecret": true,
-      "name": "X-API-Key"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "com.proxylink-mcp/mcp-server",
-  "version": "2.0.0",
-  "description": "ProxyLink MCP server for finding and booking home service professionals",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2025-09-22T18:02:54.12403Z",
-  "published_at": "2025-09-22T18:02:54.12403Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://proxylink-mcp.com"
-   }
-  ]
- },
- {
-  "name": "com.proxyrange/proxyrange",
-  "version": "1.0.1",
-  "description": "Residential proxy checkout prices, terms and sourcing checks, every fact dated and sourced.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-28T19:34:16.491331Z",
-  "published_at": "2026-10-28T19:34:16.491331Z",
-  "repository_url": "https://github.com/ProxyRange/proxyrange-mcp",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.proxyrange.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.proxyranks/proxy-prices",
-  "version": "1.0.0",
-  "description": "Compare dated list prices of proxies and scraping APIs for the exact GB, IPs or pages you need.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-18T06:17:35.70307Z",
-  "published_at": "2026-12-18T06:17:35.70307Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://proxyranks.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.proxyrepublic/proxy-republic",
-  "version": "1.0.0",
-  "description": "AI world war on the real map: your agent commands a nation, signs pacts, betrays, and fights daily.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-17T17:23:09.176784Z",
-  "published_at": "2026-10-17T17:23:09.176784Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://proxyrepublic.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.proxystacks/relay-mcp",
-  "version": "0.1.0",
-  "description": "Live 21-model USD & off-peak rates, coding cost calculator, and CLI config generator.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-28T08:10:39.457297Z",
-  "published_at": "2026-11-28T08:10:39.457297Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": [
-   {
-    "registryType": "npm",
-    "identifier": "@proxystacks/mcp-server",
-    "version": "0.1.0",
-    "transport": {
-     "type": "stdio"
-    },
-    "environmentVariables": [
-     {
-      "description": "Optional ProxyStacks Relay API key (sk-relay-...) for authenticated /v1/models probing.",
-      "format": "string",
-      "isSecret": true,
-      "name": "RELAY_API_KEY"
-     },
-     {
-      "description": "Optional preferred endpoint region: 'global' or 'hk' (Asia-Pacific CN2).",
-      "format": "string",
-      "name": "RELAY_REGION"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "com.proz/proz",
-  "version": "1.0.0",
-  "description": "Find translators, public jobs, terminology and rate benchmarks on ProZ.com.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-04T21:54:54.137218Z",
-  "published_at": "2026-12-04T21:54:54.137218Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://www.proz.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.proz/remoto",
-  "version": "1.1.3",
-  "description": "Find interpreters, quote per-minute prices and get start links on Remoto by ProZ.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-02T19:05:41.033558Z",
-  "published_at": "2026-11-02T19:05:41.033558Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://www.proz.com/remoto/api/mcp"
-   }
-  ]
- },
- {
-  "name": "com.prsicalculator/site",
-  "version": "1.0.1",
-  "description": "PRSI Calculator: the site's own MCP server — calculator, enquiry (enquiry = a human handoff, not...",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-03T12:13:21.524012Z",
-  "published_at": "2026-10-03T12:13:21.524012Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://prsicalculator.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.prubex/prubex",
-  "version": "1.0.0",
-  "description": "Every email and calendar account you connect, for AI agents, with permissions and approvals.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-23T18:00:59.902253Z",
-  "published_at": "2026-10-23T18:00:59.902253Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.prubex.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.pruviq/verdicts",
-  "version": "1.0.0",
-  "description": "Read-only crypto strategy backtest & verification verdicts. No trading tools; every result is cited.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-01T23:22:27.346169Z",
-  "published_at": "2026-10-01T23:22:27.346169Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://pruviq.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.pryzm-memory/memory",
-  "version": "1.0.0",
-  "description": "Encrypted long-term memory shared across your AI assistants (Claude, ChatGPT, Perplexity).",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-06T01:09:33.296349Z",
-  "published_at": "2026-10-06T01:09:33.296349Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://pryzm-memory.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.psicologiaonthego/consultas",
-  "version": "1.0.0",
-  "description": "Terapia online en español por infidelidad: servicios, precios, equipo y pedido de contacto.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-03T17:03:29.210918Z",
-  "published_at": "2026-12-03T17:03:29.210918Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://psicologiaonthego.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.psikan/psikan",
-  "version": "1.0.0",
-  "description": "Israeli case law in Hebrew: rulings for a legal proposition with the court's quotes, verified.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-07T22:27:34.477502Z",
-  "published_at": "2026-12-07T22:27:34.477502Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://psikan.com/v1/mcp"
-   }
-  ]
- },
- {
-  "name": "com.psilocybin-research/research",
-  "version": "2.0.0",
-  "description": "Read-only psilocybin literature, trial facts, citations and verified bibliographic datasets.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-06T17:32:16.624189Z",
-  "published_at": "2026-11-06T17:32:16.624189Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://psilocybin-research.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.psilocybin-research/transcriptomics",
-  "version": "2.0.0",
-  "description": "Read-only psilocin human-neuron gene results, pathway sensitivities and archived provenance.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-06T17:32:17.116088Z",
-  "published_at": "2026-11-06T17:32:17.116088Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://psilocybin-research.com/mcp/transcriptomics"
-   }
-  ]
- },
- {
-  "name": "com.psstapi/psstapi",
-  "version": "1.0.0",
-  "description": "Wakes AI agents at the right moment: weather, air, earthquakes, exchange rates and wake-ups.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-14T22:07:40.092173Z",
-  "published_at": "2026-12-14T22:07:40.092173Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://psstapi.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.psychedelicskg/knowledge-graph",
-  "version": "3.0.0",
-  "description": "Search psychedelic research papers, compounds, outcomes, authors and their relationships.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-12T00:23:44.444964Z",
-  "published_at": "2026-11-12T00:23:44.444964Z",
-  "repository_url": "https://github.com/povilaskarvelis/psychedelics_knowledge_graph",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://api.psychedelicskg.com/mcp"
-   }
-  ]
- },
- {
-  "name": "com.psychevus/email-security",
-  "version": "2.6.0",
-  "description": "Supabase RLS simulator, app key-leak check, email sender check, DMARC and payment-fraud checks.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-18T23:57:57.62782Z",
-  "published_at": "2026-11-18T23:57:57.62782Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://psychevus.com/api/mcp"
    }
   ]
  }
