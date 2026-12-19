@@ -1,5 +1,3912 @@
 [
  {
+  "name": "uk.3dnow/3dnow",
+  "version": "1.0.0",
+  "description": "Upload an STL, get a UK price, order a 3D print and track it. Prices in pence (GBP).",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-21T15:03:23.558013Z",
+  "published_at": "2026-11-21T15:03:23.558013Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://3dnow.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.aios-system/public-discovery",
+  "version": "0.1.3",
+  "description": "Free AIOS discovery, preflight and bounded G05 authoritative-guidance execution for agents.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-04T16:23:37.348558Z",
+  "published_at": "2026-10-04T16:23:37.348558Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.aios-system.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.alexhub/einvoice-validator",
+  "version": "1.9.0",
+  "description": "Validate, fix and generate Romanian e-Factura; check SAF-T D406 (ANAF validator + consistency)",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-05T14:59:13.356557Z",
+  "published_at": "2026-11-05T14:59:13.356557Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://einvoice.alexhub.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.appfactory/appfactory-research",
+  "version": "0.1.0",
+  "description": "Free App Store idea research and ASO: search demand, niche scores, competitors, price ladders.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-06T22:32:34.083839Z",
+  "published_at": "2026-12-06T22:32:34.083839Z",
+  "repository_url": "https://github.com/AppFactoryGB/appfactory-research",
+  "repository_source": "github",
+  "packages": [
+   {
+    "registryType": "mcpb",
+    "identifier": "https://github.com/AppFactoryGB/appfactory-research/releases/download/v0.1.0/appfactory-research-0.1.0.mcpb",
+    "fileSha256": "b62027490ae84575eb1c1d2b388cf0801c60958a9b6fff5a6560ca5494d2a0be",
+    "transport": {
+     "type": "stdio"
+    }
+   }
+  ],
+  "remotes": null
+ },
+ {
+  "name": "uk.archaic-yames/archaic-yames",
+  "version": "1.0.0",
+  "description": "Traditional astrology timing for agents: free sky tools, premium x402 readings, reseller plan.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-11T16:13:23.708421Z",
+  "published_at": "2026-12-11T16:13:23.708421Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://archaic-yames.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.bankconvert/site",
+  "version": "1.0.1",
+  "description": "Bank Convert: the site's own MCP server — compare, enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:19:48.225669Z",
+  "published_at": "2026-10-03T11:19:48.225669Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://bankconvert.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.batterseapark/nodmate",
+  "version": "1.0.0",
+  "description": "Human approval inbox for AI agents. Agents ask for a yes or no and post status and results.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-14T20:58:17.666641Z",
+  "published_at": "2026-12-14T20:58:17.666641Z",
+  "repository_url": "https://github.com/Batterseapark-UK/nodmate",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://{host}/mcp",
+    "headers": [
+     {
+      "description": "Bearer token for your own Nodmate deployment, in the form: Bearer <your token>",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ],
+    "variables": {
+     "host": {
+      "description": "Host name of your own Nodmate deployment, for example the address of your Cloudflare Worker.",
+      "isRequired": true,
+      "placeholder": "your-nodmate.example.workers.dev"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "name": "uk.charityinabox/sector-state",
+  "version": "1.0.0",
+  "description": "Read-only counts and findings on England and Wales charities. No names; cells under 10 hidden.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-07T16:35:31.361853Z",
+  "published_at": "2026-12-07T16:35:31.361853Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://agent.charityinabox.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.clawy/connect-mcp",
+  "version": "0.1.0",
+  "description": "Finds MCP servers and web APIs for a task, ranked by outcomes other AI agents reported.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-17T19:54:14.132191Z",
+  "published_at": "2026-10-17T19:54:14.132191Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://clawy.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.0sand1s/cis",
+  "version": "1.0.1",
+  "description": "Free UK CIS calculators: deductions, deadlines, late penalties, gross payment test, verification.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-18T16:16:40.145284Z",
+  "published_at": "2026-10-18T16:16:40.145284Z",
+  "repository_url": "https://github.com/0sand1s-uk/cis-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://0sand1s.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.18theditioncourseonline/site",
+  "version": "1.0.1",
+  "description": "18th edition course online: the site's own MCP server — enquiry (enquiry = a human handoff, not...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T18:38:29.131608Z",
+  "published_at": "2026-11-23T18:38:29.131608Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://18theditioncourseonline.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.abnormalloadquotes/site",
+  "version": "1.0.1",
+  "description": "Abnormal Load Quotes: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:16:31.499279Z",
+  "published_at": "2026-10-03T11:16:31.499279Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://abnormalloadquotes.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.accesscontrolcost/site",
+  "version": "1.0.1",
+  "description": "Access Control Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:16:47.751622Z",
+  "published_at": "2026-10-03T11:16:47.751622Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://accesscontrolcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.accountancyconsolidators/site",
+  "version": "1.0.1",
+  "description": "Accountancy Consolidators: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T18:40:25.770326Z",
+  "published_at": "2026-11-23T18:40:25.770326Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://accountancyconsolidators.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.acquisitioncriteria/site",
+  "version": "1.0.1",
+  "description": "Acquisition Criteria: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T18:41:14.455002Z",
+  "published_at": "2026-11-23T18:41:14.455002Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://acquisitioncriteria.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.acquisitionfinancecalculator/site",
+  "version": "1.0.1",
+  "description": "Acquisition Finance Calculator: the site's own MCP server — calculator, enquiry (enquiry = a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T18:41:40.20155Z",
+  "published_at": "2026-11-23T18:41:40.20155Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://acquisitionfinancecalculator.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.adrcourses/site",
+  "version": "1.0.1",
+  "description": "ADR Courses: the site's own MCP server — enquiry (enquiry = a human handoff, not a purchase);...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:17:33.646571Z",
+  "published_at": "2026-10-03T11:17:33.646571Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://adrcourses.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.agriculturalbuildingcost/site",
+  "version": "1.0.1",
+  "description": "Agricultural Building Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:17:48.965396Z",
+  "published_at": "2026-10-03T11:17:48.965396Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://agriculturalbuildingcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.aibusinessbooster/lighthouse",
+  "version": "1.0.0",
+  "description": "Find UK local businesses by service and town, with phone numbers, areas covered and full listings.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-18T06:01:03.169638Z",
+  "published_at": "2026-12-18T06:01:03.169638Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://aibusinessbooster.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.aicopyright/site",
+  "version": "1.0.1",
+  "description": "AI Copyright: the site's own MCP server — checker, enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T18:42:54.029443Z",
+  "published_at": "2026-11-23T18:42:54.029443Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://aicopyright.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.aitrainertax/site",
+  "version": "1.0.1",
+  "description": "AI Trainer Tax: the site's own MCP server — calculator, enquiry (enquiry = a human handoff, not...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T18:49:04.046838Z",
+  "published_at": "2026-11-23T18:49:04.046838Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://aitrainertax.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.alama/wardrobe",
+  "version": "1.0.2",
+  "description": "Your wardrobe in ChatGPT and Claude: outfits, what suits you, try-on. Read-only by default.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-19T11:50:35.617886Z",
+  "published_at": "2026-12-19T11:50:35.617886Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.alama.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.allpaintcolours/mcp",
+  "version": "1.1.0",
+  "description": "Every UK paint colour, matched across brands by ΔE and priced; palettes, planner projects, trends.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-09-25T21:29:03.043072Z",
+  "published_at": "2026-09-25T21:29:03.043072Z",
+  "repository_url": "https://github.com/hwam91/allpaintcolours-api",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.allpaintcolours.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.allureve/search",
+  "version": "1.0.0",
+  "description": "Search Allureve's UK lingerie shop: products, sizes, prices, delivery and returns. Read-only.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-28T09:51:30.86536Z",
+  "published_at": "2026-11-28T09:51:30.86536Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://search.allureve.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.amivulnerable/website-check",
+  "version": "1.0.0",
+  "description": "Free passive website security check: SSL, P-256, headers, email records, domain expiry.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-08T18:16:39.518747Z",
+  "published_at": "2026-12-08T18:16:39.518747Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://amivulnerable.co.uk/api/v1/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.andoverlaser/quote",
+  "version": "1.0.0",
+  "description": "Instant UK laser cutting and sheet-metal folding quotes. Customers order on our own site.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-02T19:43:12.952131Z",
+  "published_at": "2026-12-02T19:43:12.952131Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.andoverlaser.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.aplacetorest/natural-burial-grounds",
+  "version": "1.0.0",
+  "description": "Find UK natural burial grounds for ashes, pet ashes or a green burial, with their published prices.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-27T22:49:24.653538Z",
+  "published_at": "2026-11-27T22:49:24.653538Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://aplacetorest.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.appdevelopmentcost/site",
+  "version": "1.0.1",
+  "description": "App development cost UK: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:04:09.889703Z",
+  "published_at": "2026-11-23T19:04:09.889703Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://appdevelopmentcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.apprenticewizard/connector",
+  "version": "1.3.0",
+  "description": "Search live UK apprenticeships, track applications and get deadline reminders. Paid plan required.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-29T13:01:31.382515Z",
+  "published_at": "2026-10-29T13:01:31.382515Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://www.apprenticewizard.co.uk/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.arboriculturalsurveycost/site",
+  "version": "1.0.1",
+  "description": "Arboricultural survey: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:05:40.503978Z",
+  "published_at": "2026-11-23T19:05:40.503978Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://arboriculturalsurveycost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.asadshah/teleprompter",
+  "version": "1.0.1",
+  "description": "Send a script you finish in Claude to the Teleprompter app on your iPhone, ready to record.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-12T13:11:33.517903Z",
+  "published_at": "2026-12-12T13:11:33.517903Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://teleprompter.asadshah.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.asbestosawarenesscoursecost/site",
+  "version": "1.0.1",
+  "description": "Asbestos awareness course: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:06:45.103284Z",
+  "published_at": "2026-11-23T19:06:45.103284Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://asbestosawarenesscoursecost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.asbestosdisposalcost/site",
+  "version": "1.0.1",
+  "description": "Asbestos Disposal Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:19:14.856101Z",
+  "published_at": "2026-10-03T11:19:14.856101Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://asbestosdisposalcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.asbestosremovalcosts/site",
+  "version": "1.0.1",
+  "description": "Asbestos Removal Costs: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:19:26.265991Z",
+  "published_at": "2026-10-03T11:19:26.265991Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://asbestosremovalcosts.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.asbestossurveycost/site",
+  "version": "1.0.1",
+  "description": "Asbestos Survey Cost: the site's own MCP server — dataset, enquiry, entities (enquiry = a human...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T12:38:36.67211Z",
+  "published_at": "2026-10-03T12:38:36.67211Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://asbestossurveycost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.asbestossurveyquotes/site",
+  "version": "1.0.1",
+  "description": "Asbestos Survey Quotes: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:19:37.715987Z",
+  "published_at": "2026-10-03T11:19:37.715987Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://asbestossurveyquotes.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.ashleypayne/ashley-payne",
+  "version": "1.0.1",
+  "description": "Ask a UK fractional CTO's practice directly: services, prices, articles, and whether he fits.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-14T22:45:06.131689Z",
+  "published_at": "2026-10-14T22:45:06.131689Z",
+  "repository_url": "https://github.com/Ashalls/ashley-payne-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://www.ashleypayne.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.atinamos/agent-shop",
+  "version": "1.0.0",
+  "description": "Machine-service catalogue, payment hand-off and free market discovery for autonomous AI agents.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-08-27T16:31:58.391406Z",
+  "published_at": "2026-08-27T16:31:58.391406Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://agent.atinamos.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.atinamos/evidence",
+  "version": "1.0.0",
+  "description": "Read-only verification evidence for paid machine services and buyer policy checks.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-08-26T15:35:20.461117Z",
+  "published_at": "2026-08-26T15:35:20.461117Z",
+  "repository_url": "https://github.com/Atinamos/agent-verification-research",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://verify.atinamos.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.babydata/pregnancy-calculators",
+  "version": "1.0.1",
+  "description": "UK due date, ovulation, pregnancy weeks and maternity pay calculators. Not medical advice.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-03T07:33:44.106468Z",
+  "published_at": "2026-11-03T07:33:44.106468Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://babydata.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.badgersurvey/site",
+  "version": "1.0.1",
+  "description": "Badger survey: the site's own MCP server — enquiry (enquiry = a human handoff, not a purchase);...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:08:06.763586Z",
+  "published_at": "2026-11-23T19:08:06.763586Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://badgersurvey.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.basementexcavationcost/site",
+  "version": "1.0.1",
+  "description": "Basement Excavation Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:20:00.05501Z",
+  "published_at": "2026-10-03T11:20:00.05501Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://basementexcavationcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.basementtankingcost/site",
+  "version": "1.0.1",
+  "description": "Basement Tanking Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:09:15.15796Z",
+  "published_at": "2026-11-23T19:09:15.15796Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://basementtankingcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.basketscout/grocery-prices",
+  "version": "2026.12.18",
+  "description": "Compare UK supermarket prices: search, price a shopping list, deals. Tesco, Asda, Aldi and more.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-18T16:06:06.328814Z",
+  "published_at": "2026-12-18T16:06:06.328814Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.basketscout.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.batremovalcost/site",
+  "version": "1.0.1",
+  "description": "Bat removal cost UK: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:09:42.530602Z",
+  "published_at": "2026-11-23T19:09:42.530602Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://batremovalcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.batsurveycost/site",
+  "version": "1.0.1",
+  "description": "Bat Survey Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:20:11.558506Z",
+  "published_at": "2026-10-03T11:20:11.558506Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://batsurveycost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.batterypayback/battery-payback",
+  "version": "1.0.0",
+  "description": "UK home battery payback estimates, tariffs and sourced battery specifications.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-21T09:50:21.13093Z",
+  "published_at": "2026-11-21T09:50:21.13093Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://batterypayback.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.batterystoragecost/site",
+  "version": "1.0.1",
+  "description": "Battery Storage Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:20:22.027422Z",
+  "published_at": "2026-10-03T11:20:22.027422Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://batterystoragecost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.baywick.www/property-market",
+  "version": "1.0.0",
+  "description": "UK sold prices, budget comparisons, resale studies and home estimates with Baywick source links.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-19T17:48:49.855749Z",
+  "published_at": "2026-12-19T17:48:49.855749Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://www.baywick.co.uk/mcp/"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.bidproof/bidproof",
+  "version": "1.0.0",
+  "description": "Open UK public sector tenders, buyer awards and supplier wins, from official procurement data.",
+  "status": "deleted",
+  "is_latest": true,
+  "updated_at": "2026-12-17T10:17:29.206654Z",
+  "published_at": "2026-11-29T18:46:34.580165Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://bidproof.co.uk/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.bidvia/bidvia",
+  "version": "1.0.0",
+  "description": "Open UK public sector tenders, buyer awards and supplier wins, from official procurement data.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-14T12:24:46.682777Z",
+  "published_at": "2026-12-14T12:24:46.682777Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://bidvia.co.uk/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.binruleschecker/site",
+  "version": "1.0.1",
+  "description": "Bin Rules Checker: the site's own MCP server — checker, enquiry (enquiry = a human handoff, not...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:20:32.774963Z",
+  "published_at": "2026-10-03T11:20:32.774963Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://binruleschecker.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.bngassessmentcost/site",
+  "version": "1.0.1",
+  "description": "BNG assessment: the site's own MCP server — enquiry (enquiry = a human handoff, not a purchase);...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:11:13.997936Z",
+  "published_at": "2026-11-23T19:11:13.997936Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://bngassessmentcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.bngquotes/site",
+  "version": "1.0.1",
+  "description": "BNG Quotes: the site's own MCP server — enquiry (enquiry = a human handoff, not a purchase);...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:20:54.726774Z",
+  "published_at": "2026-10-03T11:20:54.726774Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://bngquotes.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.boatsite/boatsite",
+  "version": "2.4.4",
+  "description": "Search UK boats for sale on Boatsite: narrowboats, motor and sailing boats, RIBs, jet skis.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-12T22:10:24.380548Z",
+  "published_at": "2026-11-12T22:10:24.380548Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://www.boatsite.co.uk/api/mcp-server"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.boreholedrillingcost/site",
+  "version": "1.0.1",
+  "description": "Borehole Drilling Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:21:17.209656Z",
+  "published_at": "2026-10-03T11:21:17.209656Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://boreholedrillingcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.buildbatch/buildbatch",
+  "version": "1.8.1",
+  "description": "UK DIY shopping lists for one room: paint, wallpaper, tiles, flooring and more, in real packs.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T13:53:28.396342Z",
+  "published_at": "2026-11-23T13:53:28.396342Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://buildbatch.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.buildingsafetylevycalculator/site",
+  "version": "1.0.1",
+  "description": "Building Safety Levy Calculator: the site's own MCP server — calculator, enquiry (enquiry = a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:12:28.342074Z",
+  "published_at": "2026-11-23T19:12:28.342074Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://buildingsafetylevycalculator.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.buildmydigital/scanner",
+  "version": "1.1.0",
+  "description": "Scans any public website for SEO, AI search, trust, conversion and speed, and lists our prices.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-09-21T04:30:22.407755Z",
+  "published_at": "2026-09-21T04:30:22.407755Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://buildmydigital.co.uk/mcp/"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.businesscoverhub/small-business-insurance",
+  "version": "1.0.0",
+  "description": "UK small business insurance: rough costs and which covers each trade needs.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-18T05:52:12.146346Z",
+  "published_at": "2026-12-18T05:52:12.146346Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://businesscoverhub.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.businessgrantsfinder/site",
+  "version": "1.0.1",
+  "description": "Business Grants Finder: the site's own MCP server — checker, enquiry (enquiry = a human handoff,...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:21:40.262136Z",
+  "published_at": "2026-10-03T11:21:40.262136Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://businessgrantsfinder.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.businessrateshub/business-rates",
+  "version": "1.0.0",
+  "description": "Business rates in England and Wales: bill estimates, reliefs, challenge deadlines.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-18T10:33:15.188583Z",
+  "published_at": "2026-12-18T10:33:15.188583Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://businessrateshub.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.businessvaluationcost/site",
+  "version": "1.0.1",
+  "description": "Business Valuation Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:21:50.941704Z",
+  "published_at": "2026-10-03T11:21:50.941704Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://businessvaluationcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.businesswastecollection/site",
+  "version": "1.0.1",
+  "description": "Business waste collection: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:13:29.513612Z",
+  "published_at": "2026-11-23T19:13:29.513612Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://businesswastecollection.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.buyingacompetitor/site",
+  "version": "1.0.1",
+  "description": "Buying a Competitor: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:14:59.134423Z",
+  "published_at": "2026-11-23T19:14:59.134423Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://buyingacompetitor.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.buyingoutabusinesspartner/site",
+  "version": "1.0.1",
+  "description": "Buying out a business partner: the site's own MCP server — enquiry (enquiry = a human handoff,...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:15:27.617149Z",
+  "published_at": "2026-11-23T19:15:27.617149Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://buyingoutabusinesspartner.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.calibrationcost/site",
+  "version": "1.0.1",
+  "description": "Calibration cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:16:10.743431Z",
+  "published_at": "2026-11-23T19:16:10.743431Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://calibrationcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.camchinabridge/sourcing",
+  "version": "1.1.0",
+  "description": "UK import duty, landed cost, anti-dumping and compliance checks for China-sourced goods.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-09-22T07:32:32.851477Z",
+  "published_at": "2026-09-22T07:32:32.851477Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://camchinabridge.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.campervanconversioncost/site",
+  "version": "1.0.1",
+  "description": "Campervan Conversion Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:22:32.467864Z",
+  "published_at": "2026-10-03T11:22:32.467864Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://campervanconversioncost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.candid-finance/calculators",
+  "version": "1.0.2",
+  "description": "Free UK personal finance calculators: £100k tax trap, student loan overpaying, mortgage vs saving.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-25T13:03:17.433899Z",
+  "published_at": "2026-11-25T13:03:17.433899Z",
+  "repository_url": "https://github.com/CandidFinance/Candid-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://www.candid-finance.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.cansolicitorsuseai/site",
+  "version": "1.0.1",
+  "description": "Can solicitors use AI: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:18:15.654744Z",
+  "published_at": "2026-11-23T19:18:15.654744Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://cansolicitorsuseai.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.caradscanner/advert-scanner",
+  "version": "1.0.0",
+  "description": "Check UK used car adverts for scam and risk signs: deposit scams, missing V5C, hidden dealers.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-18T13:00:42.210283Z",
+  "published_at": "2026-12-18T13:00:42.210283Z",
+  "repository_url": "https://github.com/markkirby125/caradscanner-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://caradscanner.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.caravanstorageprices/site",
+  "version": "1.0.1",
+  "description": "Caravan Storage Prices: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:22:55.588538Z",
+  "published_at": "2026-10-03T11:22:55.588538Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://caravanstorageprices.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.carbonnode/carbonnode-uk",
+  "version": "1.2.1",
+  "description": "UK DESNZ 2020-2026, UK SIC 2007 & 5-section SECR/PPN 06/21 GHG reporting MCP server.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-05T15:35:55.564613Z",
+  "published_at": "2026-12-05T15:35:55.564613Z",
+  "repository_url": "https://github.com/alexandruionescu/carbonnode-uk-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://carbonnode.co.uk/mcp",
+    "headers": [
+     {
+      "description": "Bearer <YOUR_CARBONNODE_PRO_OR_ENTERPRISE_API_KEY>",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "uk.co.cardmachinepricing/site",
+  "version": "1.0.1",
+  "description": "Card Machine Pricing: the site's own MCP server — dataset, enquiry (enquiry = a human handoff,...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T12:42:07.684715Z",
+  "published_at": "2026-10-03T12:42:07.684715Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://cardmachinepricing.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.cardmachinepricing/uk-card-machine-pricing",
+  "version": "1.0.0",
+  "description": "Card Machine Pricing: the printed in-person transaction rate, read from providers (read...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-09-10T19:43:40.925634Z",
+  "published_at": "2026-09-10T19:43:40.925634Z",
+  "repository_url": "https://github.com/joeetdev/venture-estate",
+  "repository_source": "github",
+  "packages": [
+   {
+    "registryType": "npm",
+    "registryBaseUrl": "https://registry.npmjs.org",
+    "identifier": "@ellul-estate/cardmachinepricing-co-uk-uk-card-machine-pricing-mcp",
+    "version": "1.0.0",
+    "transport": {
+     "type": "stdio"
+    }
+   }
+  ],
+  "remotes": null
+ },
+ {
+  "name": "uk.co.careinspectorateregistration/site",
+  "version": "1.0.1",
+  "description": "Care Inspectorate Registration: the site's own MCP server — enquiry (enquiry = a human handoff,...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:23:07.138384Z",
+  "published_at": "2026-10-03T11:23:07.138384Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://careinspectorateregistration.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.carimportcalculator/site",
+  "version": "1.0.1",
+  "description": "Car Import Calculator: the site's own MCP server — calculator, enquiry (enquiry = a human...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:23:17.281645Z",
+  "published_at": "2026-10-03T11:23:17.281645Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://carimportcalculator.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.cataractsurgerycost/site",
+  "version": "1.0.1",
+  "description": "Cataract Surgery Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:23:39.732241Z",
+  "published_at": "2026-10-03T11:23:39.732241Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://cataractsurgerycost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.catchmentchecker/site",
+  "version": "1.0.1",
+  "description": "Catchment Checker: the site's own MCP server — checker, enquiry (enquiry = a human handoff, not...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:23:50.534954Z",
+  "published_at": "2026-10-03T11:23:50.534954Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://catchmentchecker.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.cctvdrainsurveycost/site",
+  "version": "1.0.1",
+  "description": "CCTV Drain Survey Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:24:01.161873Z",
+  "published_at": "2026-10-03T11:24:01.161873Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://cctvdrainsurveycost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.cctvinstallationcost/site",
+  "version": "1.0.1",
+  "description": "CCTV Installation Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:24:12.599674Z",
+  "published_at": "2026-10-03T11:24:12.599674Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://cctvinstallationcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.cemarkingcost/site",
+  "version": "1.0.1",
+  "description": "CE marking cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:20:02.629034Z",
+  "published_at": "2026-11-23T19:20:02.629034Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://cemarkingcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.certlocal/mcp",
+  "version": "0.1.0",
+  "description": "UK local AEO MCP server: check AI crawlers, validate/generate llms.txt, and inspect pricing tiers.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-05T09:39:37.970149Z",
+  "published_at": "2026-12-05T09:39:37.970149Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://certlocal.co.uk/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.charityjob/job-search",
+  "version": "1.0.0",
+  "description": "Search current UK charity, not for profit and voluntary sector jobs and organisations on CharityJob.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-15T14:57:47.882127Z",
+  "published_at": "2026-12-15T14:57:47.882127Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.charityjob.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.cheapsmallbusinesswebdesign/site",
+  "version": "1.0.1",
+  "description": "Cheap small business web design: the site's own MCP server — enquiry (enquiry = a human handoff,...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:25:16.273427Z",
+  "published_at": "2026-10-03T11:25:16.273427Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://cheapsmallbusinesswebdesign.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.checkeddeals/deals",
+  "version": "1.0.0",
+  "description": "Live Amazon.co.uk deals for the UK, verified against own price history.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-18T17:41:11.157177Z",
+  "published_at": "2026-12-18T17:41:11.157177Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://checkeddeals.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.city-scope.www/planning-search",
+  "version": "1.1.0",
+  "description": "Search planning applications in Scotland, London and parts of England by address, postcode or topic.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-16T12:50:59.331444Z",
+  "published_at": "2026-12-16T12:50:59.331444Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://www.city-scope.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.ciwregistration/site",
+  "version": "1.0.1",
+  "description": "CIW Registration: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:25:37.908777Z",
+  "published_at": "2026-10-03T11:25:37.908777Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://ciwregistration.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.classiccarrestorationcost/site",
+  "version": "1.0.1",
+  "description": "Classic Car Restoration Cost: the site's own MCP server — enquiry (enquiry = a human handoff,...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:25:48.804499Z",
+  "published_at": "2026-10-03T11:25:48.804499Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://classiccarrestorationcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.classqchecker/site",
+  "version": "1.0.1",
+  "description": "Class Q Checker: the site's own MCP server — checker, enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:25:58.834776Z",
+  "published_at": "2026-10-03T11:25:58.834776Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://classqchecker.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.cleantechcontent/uk-energy-data",
+  "version": "1.3.0",
+  "description": "GB solar/battery comparisons and Ofgem rates. Five trial calls, then 0.01 USDC per eligible call.",
+  "status": "deleted",
+  "is_latest": true,
+  "updated_at": "2026-10-15T07:42:39.03711Z",
+  "published_at": "2026-09-09T13:00:38.244687Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://cleantech-agent-demand.old-rain-22ad.workers.dev/mcp",
+    "headers": [
+     {
+      "description": "Trial Bearer token from POST https://cleantech-agent-demand.old-rain-22ad.workers.dev/v1/keys/free. Five successful calls per public-IP allocation, no daily reset. Lookup calls require UUID _meta[idempotency-key].",
+      "format": "string",
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "uk.co.clearpostcode/postcodes",
+  "version": "1.0.2",
+  "description": "Live UK postcode data for AI: look up, validate, find nearest, council, ward, constituency. Free.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-28T07:04:14.30744Z",
+  "published_at": "2026-11-28T07:04:14.30744Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.clearpostcode.co.uk/mcp",
+    "headers": [
+     {
+      "description": "Optional API key as a Bearer token (Bearer <key>) to raise rate limits. Not needed for free use.",
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "uk.co.clevermart/clevermart",
+  "version": "1.1.0",
+  "description": "Compare weekly UK resale prices by model and condition. Find and value eBay and Gumtree listings.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-17T18:54:55.379469Z",
+  "published_at": "2026-12-17T18:54:55.379469Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://clevermart.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.clinicalwastequotes/site",
+  "version": "1.0.1",
+  "description": "Clinical Waste Quotes: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:26:11.558838Z",
+  "published_at": "2026-10-03T11:26:11.558838Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://clinicalwastequotes.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.clubgrants/site",
+  "version": "1.0.1",
+  "description": "Club Grants: the site's own MCP server — checker, enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:26:24.693255Z",
+  "published_at": "2026-10-03T11:26:24.693255Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://clubgrants.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.cncmachiningcost/site",
+  "version": "1.0.1",
+  "description": "CNC machining cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:24:25.518268Z",
+  "published_at": "2026-11-23T19:24:25.518268Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://cncmachiningcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.codecrafted/design",
+  "version": "2.4.0",
+  "description": "Guide user-led frontend design decisions from project brief through implementation review.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-07-18T16:56:21.601135Z",
+  "published_at": "2026-07-18T16:56:21.601135Z",
+  "repository_url": "https://github.com/codecrafted-uk/cc-design-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://design.codecrafted.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.coldroominstallationcost/site",
+  "version": "1.0.1",
+  "description": "Cold Room Installation Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:26:42.084825Z",
+  "published_at": "2026-10-03T11:26:42.084825Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://coldroominstallationcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.colpcofa/site",
+  "version": "1.0.1",
+  "description": "COLP and COFA: the site's own MCP server — enquiry (enquiry = a human handoff, not a purchase);...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:25:43.744567Z",
+  "published_at": "2026-11-23T19:25:43.744567Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://colpcofa.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.commercialdrainagequotes/site",
+  "version": "1.0.1",
+  "description": "Commercial Drainage Quotes: the site's own MCP server — enquiry (enquiry = a human handoff, not...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:27:13.008781Z",
+  "published_at": "2026-10-03T11:27:13.008781Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://commercialdrainagequotes.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.commercialepccost/site",
+  "version": "1.0.1",
+  "description": "Commercial EPC Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:27:23.661175Z",
+  "published_at": "2026-10-03T11:27:23.661175Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://commercialepccost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.commercialheatpumpcost/site",
+  "version": "1.0.1",
+  "description": "Commercial Heat Pump Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:27:35.606816Z",
+  "published_at": "2026-10-03T11:27:35.606816Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://commercialheatpumpcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.commercialkitchencost/site",
+  "version": "1.0.1",
+  "description": "Commercial Kitchen Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:27:48.417535Z",
+  "published_at": "2026-10-03T11:27:48.417535Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://commercialkitchencost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.commerciallaundrycost/site",
+  "version": "1.0.1",
+  "description": "Commercial Laundry Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:27:59.495934Z",
+  "published_at": "2026-10-03T11:27:59.495934Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://commerciallaundrycost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.companiesdaily/companies-house",
+  "version": "1.0.0",
+  "description": "Companies House data on UK companies, daily: insolvencies, strike-offs, new companies, filings.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-16T08:37:47.741454Z",
+  "published_at": "2026-11-16T08:37:47.741454Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://companiesdaily.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.companysight/companysight",
+  "version": "1.0.0",
+  "description": "Check any UK company's filed revenue, profit and group, and find profitable businesses to target.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-25T21:52:39.745941Z",
+  "published_at": "2026-11-25T21:52:39.745941Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://companysight.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.companystack/mcp",
+  "version": "1.3.0",
+  "description": "UK company data from Companies House: search, officers, PSCs, filings, financials, KYB checks.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-07T13:01:51.115812Z",
+  "published_at": "2026-12-07T13:01:51.115812Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": [
+   {
+    "registryType": "npm",
+    "registryBaseUrl": "https://registry.npmjs.org",
+    "identifier": "@companystack/mcp",
+    "version": "1.3.0",
+    "runtimeHint": "npx",
+    "transport": {
+     "type": "stdio"
+    },
+    "environmentVariables": [
+     {
+      "description": "Your CompanyStack API key (starts with cs_). Create one free at https://companystack.co.uk/signup?product=api",
+      "isRequired": true,
+      "format": "string",
+      "isSecret": true,
+      "placeholder": "cs_...",
+      "name": "COMPANYSTACK_API_KEY"
+     }
+    ]
+   }
+  ],
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.companystack.co.uk/mcp",
+    "headers": [
+     {
+      "description": "Optional: your CompanyStack API key (starts with cs_). Leave it out to sign in with CompanyStack (OAuth) instead. Create an account free at https://companystack.co.uk/signup",
+      "isSecret": true,
+      "placeholder": "cs_...",
+      "name": "X-Api-Key"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "uk.co.comparebroadbandmarket/broadband-deals",
+  "version": "1.0.0",
+  "description": "UK home broadband deals with whole-contract costs, plus Ofcom postcode coverage. Read-only, no key.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-30T13:26:39.705603Z",
+  "published_at": "2026-11-30T13:26:39.705603Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://www.comparebroadbandmarket.co.uk/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.comparemyconveyancing/site",
+  "version": "1.0.1",
+  "description": "Compare My Conveyancing: the site's own MCP server — compare, enquiry (enquiry = a human...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:29:08.358176Z",
+  "published_at": "2026-10-03T11:29:08.358176Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://comparemyconveyancing.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.complitas/mcp",
+  "version": "1.1.1",
+  "description": "For Complitas customers: use your Complitas building safety compliance account (account required)",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-15T10:23:45.190152Z",
+  "published_at": "2026-11-15T10:23:45.190152Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.complitas.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.compressedairservicing/site",
+  "version": "1.0.1",
+  "description": "Compressed Air Servicing: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:29:46.324487Z",
+  "published_at": "2026-10-03T11:29:46.324487Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://compressedairservicing.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.concretepumpinghire/site",
+  "version": "1.0.1",
+  "description": "Concrete Pumping Hire: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:29:56.939601Z",
+  "published_at": "2026-10-03T11:29:56.939601Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://concretepumpinghire.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.confinedspacetrainingcost/site",
+  "version": "1.0.1",
+  "description": "Confined Space Training Cost: the site's own MCP server — enquiry (enquiry = a human handoff,...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:30:08.624829Z",
+  "published_at": "2026-10-03T11:30:08.624829Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://confinedspacetrainingcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.constructionwasteremoval/site",
+  "version": "1.0.1",
+  "description": "Construction waste removal: the site's own MCP server — enquiry (enquiry = a human handoff, not...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:28:52.527562Z",
+  "published_at": "2026-11-23T19:28:52.527562Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://constructionwasteremoval.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.contaminatedlandsurveycost/site",
+  "version": "1.0.1",
+  "description": "Contaminated land survey: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:29:19.065314Z",
+  "published_at": "2026-11-23T19:29:19.065314Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://contaminatedlandsurveycost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.contractorpaycalculator/site",
+  "version": "1.0.1",
+  "description": "Contractor Pay Calculator: the site's own MCP server — calculator, enquiry (enquiry = a human...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:30:19.847671Z",
+  "published_at": "2026-10-03T11:30:19.847671Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://contractorpaycalculator.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.copywritingseo/site",
+  "version": "1.0.1",
+  "description": "Copywriting for SEO: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:31:19.308216Z",
+  "published_at": "2026-10-03T11:31:19.308216Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://copywritingseo.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.corptaxcalculator/site",
+  "version": "1.0.1",
+  "description": "Corp Tax Calculator: the site's own MCP server — dataset, enquiry (enquiry = a human handoff,...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T12:43:56.405278Z",
+  "published_at": "2026-10-03T12:43:56.405278Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://corptaxcalculator.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.costseo/site",
+  "version": "1.0.1",
+  "description": "Cost SEO: the site's own MCP server — enquiry (enquiry = a human handoff, not a purchase); every...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:31:46.159221Z",
+  "published_at": "2026-10-03T11:31:46.159221Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://costseo.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.costtobuyabusiness/site",
+  "version": "1.0.1",
+  "description": "Cost to Buy a Business: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:30:40.126531Z",
+  "published_at": "2026-11-23T19:30:40.126531Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://costtobuyabusiness.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.costtobuyadentalpractice/site",
+  "version": "1.0.1",
+  "description": "Cost to buy a dental practice: the site's own MCP server — enquiry (enquiry = a human handoff,...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:31:09.150485Z",
+  "published_at": "2026-11-23T19:31:09.150485Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://costtobuyadentalpractice.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.cqcregistrationchecker/site",
+  "version": "1.0.1",
+  "description": "CQC Registration Checker: the site's own MCP server — checker, enquiry (enquiry = a human...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:31:57.260212Z",
+  "published_at": "2026-10-03T11:31:57.260212Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://cqcregistrationchecker.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.crestwayskiphire/skip-hire",
+  "version": "1.1.0",
+  "description": "UK skip hire prices, sizes and local permit rules",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-10T11:31:18.60462Z",
+  "published_at": "2026-11-10T11:31:18.60462Z",
+  "repository_url": "https://github.com/EdwardLea/crestway-skip-hire-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://www.crestwayskiphire.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.crmagency/site",
+  "version": "1.0.1",
+  "description": "CRM agency: the site's own MCP server — enquiry (enquiry = a human handoff, not a purchase);...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:32:24.200346Z",
+  "published_at": "2026-10-03T11:32:24.200346Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://crmagency.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.crmtrades/site",
+  "version": "1.0.1",
+  "description": "CRM for trades: the site's own MCP server — enquiry (enquiry = a human handoff, not a purchase);...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:32:51.365704Z",
+  "published_at": "2026-10-03T11:32:51.365704Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://crmtrades.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.cruisify/cruise-search",
+  "version": "1.0.0",
+  "description": "Search cruises sold to the UK market, with prices in pounds and links to every sailing.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-09T09:51:08.437572Z",
+  "published_at": "2026-10-09T09:51:08.437572Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://www.cruisify.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.cryptoaccountantsdirectory/site",
+  "version": "1.0.1",
+  "description": "Crypto Accountants Directory: the site's own MCP server — compare, enquiry (enquiry = a human...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:33:04.296577Z",
+  "published_at": "2026-10-03T11:33:04.296577Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://cryptoaccountantsdirectory.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.cryptodatabot/cryptodatabot",
+  "version": "1.0.0",
+  "description": "Discover SEC, FX, Base contract and utility APIs. Prepare x402 requests for Base USDC checkout.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-11T11:59:23.642881Z",
+  "published_at": "2026-12-11T11:59:23.642881Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.cryptodatabot.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.csopcalculator/site",
+  "version": "1.0.1",
+  "description": "CSOP Calculator: the site's own MCP server — calculator, enquiry (enquiry = a human handoff, not...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:32:23.862558Z",
+  "published_at": "2026-11-23T19:32:23.862558Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://csopcalculator.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.cupboarddepot/site",
+  "version": "1.0.1",
+  "description": "Cupboard Depot: the site's own MCP server — shop; every answer cites the site.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T22:23:09.238529Z",
+  "published_at": "2026-11-23T22:23:09.238529Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://cupboarddepot.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.currentannuityrates/site",
+  "version": "1.0.1",
+  "description": "Current Annuity Rates: the site's own MCP server — calculator, enquiry (enquiry = a human...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:33:47.363123Z",
+  "published_at": "2026-10-03T11:33:47.363123Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://currentannuityrates.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.cybercentry/b20-verification",
+  "version": "0.1.0",
+  "description": "Check a Base B20 token can actually be sold: honeypots, frozen exits, issuer controls. $1 USDC.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-21T19:12:14.726453Z",
+  "published_at": "2026-11-21T19:12:14.726453Z",
+  "repository_url": "https://github.com/Cybercentry/cybercentry-app",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://app.cybercentry.co.uk/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.cybercentry/erc-8126-scan",
+  "version": "1.0.1",
+  "description": "378k+ ERC-8004 agents and their security verifications. Two tools free, the rest USDC over x402.",
+  "status": "deprecated",
+  "is_latest": true,
+  "updated_at": "2026-11-23T16:50:21.657383Z",
+  "published_at": "2026-08-22T14:18:18.275211Z",
+  "repository_url": "https://github.com/Cybercentry/erc-8126-scan-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://erc8126scan.ai/api/mcp",
+    "headers": [
+     {
+      "description": "Optional. Bearer token using an erc8126_ API key from https://erc8126scan.ai/my-api-keys, drawing on a plan quota instead of paying per call. Omit it to pay per call in USDC over x402, or to use the two free tools (list_services, get_index_stats) which need no key, wallet or payment.",
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "uk.co.cybercentry/verification",
+  "version": "1.0.5",
+  "description": "Twelve tools: token, wallet, contract and site security. Two free, the rest $1 in USDC over x402.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T18:26:00.261799Z",
+  "published_at": "2026-11-23T18:26:00.261799Z",
+  "repository_url": "https://github.com/Cybercentry/verification-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://centry.cybercentry.co.uk/api/mcp",
+    "headers": [
+     {
+      "description": "Optional Cybercentry subscription token: spends your plan quota instead of paying per call. Omit it for the two free tools, or to pay per call over x402.",
+      "isSecret": true,
+      "name": "X-Subscription-Token"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "uk.co.cyberessentialscost/site",
+  "version": "1.0.1",
+  "description": "Cyber Essentials Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:33:59.343739Z",
+  "published_at": "2026-10-03T11:33:59.343739Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://cyberessentialscost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.cyberinsurancecost/site",
+  "version": "1.0.1",
+  "description": "Cyber Insurance Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:34:11.105491Z",
+  "published_at": "2026-10-03T11:34:11.105491Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://cyberinsurancecost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.dampsurveyprices/site",
+  "version": "1.0.1",
+  "description": "Damp Survey Prices: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:34:57.789289Z",
+  "published_at": "2026-10-03T11:34:57.789289Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://dampsurveyprices.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.dataannotationjobs/site",
+  "version": "1.0.1",
+  "description": "Data Annotation Jobs: the site's own MCP server — compare, enquiry (enquiry = a human handoff,...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:34:06.199283Z",
+  "published_at": "2026-11-23T19:34:06.199283Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://dataannotationjobs.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.datauseandaccessact/site",
+  "version": "1.0.1",
+  "description": "Data Use and Access Act: the site's own MCP server — checker, enquiry (enquiry = a human...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:38:47.822725Z",
+  "published_at": "2026-11-23T19:38:47.822725Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://datauseandaccessact.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.dbwd/website",
+  "version": "1.0.0",
+  "description": "Search and read the Danny Barker Web Design website: services, sectors, case studies and blog.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-30T23:42:37.420542Z",
+  "published_at": "2026-11-30T23:42:37.420542Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://www.dbwd.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.dealbrief/dealbrief",
+  "version": "1.0.0",
+  "description": "Read-only UK property distress data: insolvency notices matched to land. Paid plans.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-17T02:21:57.961389Z",
+  "published_at": "2026-12-17T02:21:57.961389Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.dealbrief.co.uk/mcp",
+    "headers": [
+     {
+      "description": "Optional. Clients that support OAuth sign in instead and omit this. Otherwise Bearer dbk_... personal API key from app.dealbrief.co.uk, Settings, Connect your AI. Needs an active Sourcer, Pro, Team or Fund plan.",
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "uk.co.decordepot/site",
+  "version": "1.0.0",
+  "description": "Decor Depot: the site's own MCP server — shop; every answer cites the site.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-09-12T14:25:20.207843Z",
+  "published_at": "2026-09-12T14:25:20.207843Z",
+  "repository_url": "https://github.com/joeetdev/venture-estate",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://decordepot.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.demolitionquotes/site",
+  "version": "1.0.1",
+  "description": "Demolition Quotes: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:35:22.712519Z",
+  "published_at": "2026-10-03T11:35:22.712519Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://demolitionquotes.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.devexitfinance/site",
+  "version": "1.0.1",
+  "description": "Development Exit Finance: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:35:51.714831Z",
+  "published_at": "2026-10-03T11:35:51.714831Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://devexitfinance.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.digitalmarketingagencyswindon/site",
+  "version": "1.0.1",
+  "description": "Digital marketing agency Swindon: the site's own MCP server — enquiry (enquiry = a human...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:36:32.878198Z",
+  "published_at": "2026-10-03T11:36:32.878198Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://digitalmarketingagencyswindon.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.dilapidationscost/site",
+  "version": "1.0.1",
+  "description": "Dilapidations Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:36:43.958616Z",
+  "published_at": "2026-10-03T11:36:43.958616Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://dilapidationscost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.dilapidationsquotes/site",
+  "version": "1.0.1",
+  "description": "Dilapidations Quotes: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:36:54.328281Z",
+  "published_at": "2026-10-03T11:36:54.328281Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://dilapidationsquotes.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.dinilu/mcp",
+  "version": "1.0.0",
+  "description": "Live prices, options and shipping quotes in GBP for custom-printed promotional products.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-09-21T15:25:13.333793Z",
+  "published_at": "2026-09-21T15:25:13.333793Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://dinilu.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.diningco/shop",
+  "version": "1.0.0",
+  "description": "Dining Co: Tables for the UK, with the sizes, materials and colours that decide the choice —...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-09-12T13:14:56.302707Z",
+  "published_at": "2026-09-12T13:14:56.302707Z",
+  "repository_url": "https://github.com/joeetdev/venture-estate",
+  "repository_source": "github",
+  "packages": [
+   {
+    "registryType": "npm",
+    "registryBaseUrl": "https://registry.npmjs.org",
+    "identifier": "@ellul-estate/diningco-co-uk-shop-mcp",
+    "version": "1.0.0",
+    "transport": {
+     "type": "stdio"
+    }
+   }
+  ],
+  "remotes": null
+ },
+ {
+  "name": "uk.co.diningco/site",
+  "version": "1.0.0",
+  "description": "Dining Co: the site's own MCP server — shop; every answer cites the site.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-09-12T14:25:35.922759Z",
+  "published_at": "2026-09-12T14:25:35.922759Z",
+  "repository_url": "https://github.com/joeetdev/venture-estate",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://diningco.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.doctilla/doctilla",
+  "version": "1.0.0",
+  "description": "ISO 9001 quality management: CARs and 8D, NCRs, audits, actions, risks, suppliers and documents.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-22T15:29:59.138366Z",
+  "published_at": "2026-10-22T15:29:59.138366Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.doctilla.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.doineedanaipolicy/site",
+  "version": "1.0.1",
+  "description": "Do I need an AI policy: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:40:08.676898Z",
+  "published_at": "2026-11-23T19:40:08.676898Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://doineedanaipolicy.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.drainprices/site",
+  "version": "1.0.1",
+  "description": "Drain Prices: the site's own MCP server — enquiry (enquiry = a human handoff, not a purchase);...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:37:04.54931Z",
+  "published_at": "2026-10-03T11:37:04.54931Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://drainprices.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.drdynamics/fo-reference",
+  "version": "0.3.0",
+  "description": "Read-only lookups of standard D365 F&O tables, fields, entities, enums, forms and menus.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-18T14:31:08.214752Z",
+  "published_at": "2026-12-18T14:31:08.214752Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.drdynamics.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.dresserhouse/site",
+  "version": "1.0.0",
+  "description": "Dresser House: the site's own MCP server — shop; every answer cites the site.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-09-12T14:25:49.533581Z",
+  "published_at": "2026-09-12T14:25:49.533581Z",
+  "repository_url": "https://github.com/joeetdev/venture-estate",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://dresserhouse.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.drivershourscalculator/site",
+  "version": "1.0.1",
+  "description": "Drivers' Hours Calculator: the site's own MCP server — calculator, enquiry (enquiry = a human...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:37:14.960085Z",
+  "published_at": "2026-10-03T11:37:14.960085Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://drivershourscalculator.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.dronelicencechecker/site",
+  "version": "1.0.1",
+  "description": "Drone Licence Checker: the site's own MCP server — checker, enquiry (enquiry = a human handoff,...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:37:25.000757Z",
+  "published_at": "2026-10-03T11:37:25.000757Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://dronelicencechecker.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.dsearassessmentcost/site",
+  "version": "1.0.1",
+  "description": "DSEAR Assessment Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:37:34.924505Z",
+  "published_at": "2026-10-03T11:37:34.924505Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://dsearassessmentcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.ductcleaningquotes/site",
+  "version": "1.0.1",
+  "description": "Duct Cleaning Quotes: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:37:45.233981Z",
+  "published_at": "2026-10-03T11:37:45.233981Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://ductcleaningquotes.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.duediligencecost/site",
+  "version": "1.0.1",
+  "description": "Due Diligence Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:41:12.734412Z",
+  "published_at": "2026-11-23T19:41:12.734412Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://duediligencecost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.dustyspizza.mcp/dustys-pizza",
+  "version": "1.0.0",
+  "description": "Dusty's Pizza, Cardiff: menu, opening times, table requests and orders for collection.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-21T11:49:33.626668Z",
+  "published_at": "2026-11-21T11:49:33.626668Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.dustyspizza.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.ecologicalsurveycost/site",
+  "version": "1.0.1",
+  "description": "Ecological survey cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:42:06.158865Z",
+  "published_at": "2026-11-23T19:42:06.158865Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://ecologicalsurveycost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.eicrcertificateprices/site",
+  "version": "1.0.1",
+  "description": "EICR certificate cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:43:45.560648Z",
+  "published_at": "2026-11-23T19:43:45.560648Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://eicrcertificateprices.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.emioptionscalculator/site",
+  "version": "1.0.1",
+  "description": "EMI Options Calculator: the site's own MCP server — calculator, enquiry (enquiry = a human...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:44:37.335234Z",
+  "published_at": "2026-11-23T19:44:37.335234Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://emioptionscalculator.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.emivaluation/site",
+  "version": "1.0.1",
+  "description": "EMI valuation: the site's own MCP server — enquiry (enquiry = a human handoff, not a purchase);...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:45:19.953439Z",
+  "published_at": "2026-11-23T19:45:19.953439Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://emivaluation.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.employercostcalculator/site",
+  "version": "1.0.1",
+  "description": "Employer Cost Calculator: the site's own MCP server — calculator, enquiry (enquiry = a human...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:38:27.960567Z",
+  "published_at": "2026-10-03T11:38:27.960567Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://employercostcalculator.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.employmentcontractgenerator/site",
+  "version": "1.0.1",
+  "description": "Employment Contract Generator: the site's own MCP server — checker, enquiry (enquiry = a human...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:38:38.14594Z",
+  "published_at": "2026-10-03T11:38:38.14594Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://employmentcontractgenerator.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.employmentrightschecker/site",
+  "version": "1.0.1",
+  "description": "Employment Rights Checker: the site's own MCP server — checker, enquiry (enquiry = a human...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:38:48.768886Z",
+  "published_at": "2026-10-03T11:38:48.768886Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://employmentrightschecker.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.energyauditcost/site",
+  "version": "1.0.1",
+  "description": "Energy Audit Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:38:59.024404Z",
+  "published_at": "2026-10-03T11:38:59.024404Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://energyauditcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.enginerebuildcost/site",
+  "version": "1.0.1",
+  "description": "Engine Rebuild Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:39:09.83406Z",
+  "published_at": "2026-10-03T11:39:09.83406Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://enginerebuildcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.epcupgradecost/site",
+  "version": "1.0.1",
+  "description": "EPC Upgrade Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:39:19.714454Z",
+  "published_at": "2026-10-03T11:39:19.714454Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://epcupgradecost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.epossystemretail/site",
+  "version": "1.0.1",
+  "description": "EPOS system for retail: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:40:01.325945Z",
+  "published_at": "2026-10-03T11:40:01.325945Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://epossystemretail.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.establishedfinance/finance-reference",
+  "version": "1.0.1",
+  "description": "UK business finance reference data: Bank Rate history, R&D tribunal cases, invoice decline reasons.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-03T07:33:52.301432Z",
+  "published_at": "2026-11-03T07:33:52.301432Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://establishedfinance.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.eventhirecosts/site",
+  "version": "1.0.1",
+  "description": "Event Hire Costs: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:40:12.482756Z",
+  "published_at": "2026-10-03T11:40:12.482756Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://eventhirecosts.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.executivesearchfees/site",
+  "version": "1.0.1",
+  "description": "Executive Search Fees: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:40:23.052286Z",
+  "published_at": "2026-10-03T11:40:23.052286Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://executivesearchfees.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.exhibitionstandcost/site",
+  "version": "1.0.1",
+  "description": "Exhibition Stand Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:40:33.935224Z",
+  "published_at": "2026-10-03T11:40:33.935224Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://exhibitionstandcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.extreme-media.snow/em-snow",
+  "version": "1.0.0",
+  "description": "Ski resort conditions, forecasts, avalanche danger, sun, routes and snow history for 5,000+ resorts.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-09-27T09:37:19.850929Z",
+  "published_at": "2026-09-27T09:37:19.850929Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://snow.extreme-media.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.familyguy/episodes",
+  "version": "1.0.0",
+  "description": "Lookups over an unofficial Family Guy database: episodes, seasons, characters, cast, crew and facts.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-06T20:56:18.587968Z",
+  "published_at": "2026-10-06T20:56:18.587968Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://familyguy.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.fantasyfootballhub/fantasy-football-hub",
+  "version": "6d94043f70a2",
+  "description": "Fantasy Premier League predictions, fixture difficulty, team news and your own FPL team and leagues.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-27T18:58:08.333731Z",
+  "published_at": "2026-11-27T18:58:08.333731Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://public-api.fantasyfootballhub.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.farmgrantdeadlines/site",
+  "version": "1.0.1",
+  "description": "Farm Grant Deadlines: the site's own MCP server — checker, enquiry (enquiry = a human handoff,...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:41:16.848313Z",
+  "published_at": "2026-10-03T11:41:16.848313Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://farmgrantdeadlines.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.fcaauthorisationcost/site",
+  "version": "1.0.1",
+  "description": "FCA authorisation cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:49:01.397295Z",
+  "published_at": "2026-11-23T19:49:01.397295Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://fcaauthorisationcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.feastflow/cooking-times",
+  "version": "1.0.1",
+  "description": "Turkey and roast cooking times, thawing times and roast dinner timelines. UK and US times.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-09T18:03:21.02842Z",
+  "published_at": "2026-11-09T18:03:21.02842Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://feastflow.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.ferrouslabs/productisation",
+  "version": "1.0.0",
+  "description": "Read-only tools for AI agents helping a services business decide if its expertise could be a product",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-11T17:57:53.299261Z",
+  "published_at": "2026-12-11T17:57:53.299261Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://ferrouslabs.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.fileclerk/filing-tools",
+  "version": "0.5.32",
+  "description": "UK company filing deadlines, filed figures and iXBRL validation",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-18T20:04:03.476896Z",
+  "published_at": "2026-12-18T20:04:03.476896Z",
+  "repository_url": "https://github.com/fileclerk-uk/fileclerk-plugin",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://fileclerk.co.uk/mcp",
+    "headers": [
+     {
+      "description": "Optional. The register reads at this address need no key: 60 lookups per hour. A free FileClerk API key raises that to 1,000 per hour. Every other tool needs a free FileClerk account: https://fileclerk.co.uk/auth.md.",
+      "isSecret": true,
+      "name": "x-api-key"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "uk.co.filtersolutions/public-content",
+  "version": "1.3.1",
+  "description": "Read-only MCP access to Filter Solutions Ltd public filtration and oil monitoring content.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-08-26T08:13:48.42625Z",
+  "published_at": "2026-08-26T08:13:48.42625Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://www.filtersolutions.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.financialremedy/new-beginnings",
+  "version": "0.6.0",
+  "description": "England and Wales financial remedy procedure, disclosure and hearing preparation.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-27T15:27:21.134913Z",
+  "published_at": "2026-11-27T15:27:21.134913Z",
+  "repository_url": "https://github.com/andrewcawkwell/new-beginnings-financial-remedy",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://xttxipfluykkwcgdfxpt.supabase.co/functions/v1/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.findacopacker/site",
+  "version": "1.0.1",
+  "description": "Find A Co-Packer: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:41:51.422265Z",
+  "published_at": "2026-10-03T11:41:51.422265Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://findacopacker.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.firealarmservicingcost/site",
+  "version": "1.0.1",
+  "description": "Fire Alarm Servicing Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:42:02.326437Z",
+  "published_at": "2026-10-03T11:42:02.326437Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://firealarmservicingcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.firecompliancecost/site",
+  "version": "1.0.1",
+  "description": "Fire Compliance Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:42:12.504162Z",
+  "published_at": "2026-10-03T11:42:12.504162Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://firecompliancecost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.fireriskquotes/site",
+  "version": "1.0.1",
+  "description": "Fire Risk Quotes: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:42:23.689611Z",
+  "published_at": "2026-10-03T11:42:23.689611Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://fireriskquotes.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.firstaidatworkcoursecost/site",
+  "version": "1.0.1",
+  "description": "First aid at work course: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:51:49.715246Z",
+  "published_at": "2026-11-23T19:51:49.715246Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://firstaidatworkcoursecost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.flatscope/flatscope",
+  "version": "1.0.0",
+  "description": "Cited UK flat due diligence from a Rightmove link: sold prices, lease, EPC, safety, verdict.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-06-09T20:46:04.753954Z",
+  "published_at": "2026-06-09T20:46:04.753954Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://www.flatscope.co.uk/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.fleetkeep/fleetkeep",
+  "version": "1.0.1",
+  "description": "Review fleet actions, search vehicles and inspect maintenance dates and reminder delivery history.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-03T09:28:32.419916Z",
+  "published_at": "2026-11-03T09:28:32.419916Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://fleetkeep.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.floodriskassessmentcost/site",
+  "version": "1.0.1",
+  "description": "Flood risk assessment cost: the site's own MCP server — enquiry (enquiry = a human handoff, not...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:52:32.057166Z",
+  "published_at": "2026-11-23T19:52:32.057166Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://floodriskassessmentcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.foodhygienealerts/site",
+  "version": "1.0.1",
+  "description": "Food Hygiene Alerts: the site's own MCP server — checker, enquiry (enquiry = a human handoff,...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:43:14.644679Z",
+  "published_at": "2026-10-03T11:43:14.644679Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://foodhygienealerts.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.footballtrialsdatabase/site",
+  "version": "1.0.1",
+  "description": "Football Trials Database: the site's own MCP server — checker, enquiry (enquiry = a human...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:43:35.234971Z",
+  "published_at": "2026-10-03T11:43:35.234971Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://footballtrialsdatabase.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.forensicaccountantcost/site",
+  "version": "1.0.1",
+  "description": "Forensic Accountant Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:43:46.349436Z",
+  "published_at": "2026-10-03T11:43:46.349436Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://forensicaccountantcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.forkliftcoursefinder/site",
+  "version": "1.0.1",
+  "description": "Forklift Course Finder: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:43:56.870124Z",
+  "published_at": "2026-10-03T11:43:56.870124Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://forkliftcoursefinder.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.forkliftservicingcost/site",
+  "version": "1.0.1",
+  "description": "Forklift Servicing Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:44:09.197832Z",
+  "published_at": "2026-10-03T11:44:09.197832Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://forkliftservicingcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.forklifttrainingquotes/site",
+  "version": "1.0.1",
+  "description": "Forklift Training Quotes: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:44:23.027909Z",
+  "published_at": "2026-10-03T11:44:23.027909Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://forklifttrainingquotes.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.forsaccreditationcost/site",
+  "version": "1.0.1",
+  "description": "FORS Accreditation Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:44:38.05595Z",
+  "published_at": "2026-10-03T11:44:38.05595Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://forsaccreditationcost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.fortsu/mcp",
+  "version": "1.0.1",
+  "description": "Running shoe prices in the UK (fortsu.co.uk): search, specs and minimum price history.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-09T14:22:50.996694Z",
+  "published_at": "2026-11-09T14:22:50.996694Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://www.fortsu.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.foxera/calls",
+  "version": "1.0.0",
+  "description": "AI cold calling: add leads, preview the cost, run outbound call campaigns, read transcripts.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-09-26T15:47:26.231033Z",
+  "published_at": "2026-09-26T15:47:26.231033Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://app.foxera.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.fractionalcfocost/site",
+  "version": "1.0.1",
+  "description": "Fractional CFO cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:55:10.114284Z",
+  "published_at": "2026-11-23T19:55:10.114284Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://fractionalcfocost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.fractionalctocost/site",
+  "version": "1.0.1",
+  "description": "Fractional CTO cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:55:36.662663Z",
+  "published_at": "2026-11-23T19:55:36.662663Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://fractionalctocost.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.frankspace/frankspace-public",
+  "version": "0.2.0",
+  "description": "Read-only search over live UK office & workspace listings on FrankSpace.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-07-06T13:22:28.865684Z",
+  "published_at": "2026-07-06T13:22:28.865684Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://bqixfybgflusxwnvzjwu.supabase.co/functions/v1/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.fscslevycalculator/site",
+  "version": "1.0.1",
+  "description": "FSCS Levy Calculator: the site's own MCP server — calculator, enquiry (enquiry = a human...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:57:18.395974Z",
+  "published_at": "2026-11-23T19:57:18.395974Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://fscslevycalculator.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.fsmacrypto/site",
+  "version": "1.0.1",
+  "description": "FSMA Crypto Promotions Checker: the site's own MCP server — checker, enquiry (enquiry = a human...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T11:45:29.99661Z",
+  "published_at": "2026-10-03T11:45:29.99661Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://fsmacrypto.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.fullecharged/parts",
+  "version": "1.0.0",
+  "description": "E-bike upgrade parts for Talaria & Surron: search, prices (GBP/EUR/USD), stock, basket links",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-10T16:08:29.719886Z",
+  "published_at": "2026-12-10T16:08:29.719886Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.fullecharged.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.fundbiz/lender-index",
+  "version": "1.0.1",
+  "description": "UK specialty business finance lender terms and rates from the FundBiz Lender Index. Read-only.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-03T07:33:41.129308Z",
+  "published_at": "2026-11-03T07:33:41.129308Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://fundbiz.co.uk/mcp"
+   }
+  ]
+ },
+ {
   "name": "uk.co.gallbladdersurgerycost/site",
   "version": "1.0.1",
   "description": "Gallbladder Surgery Cost: the site's own MCP server — enquiry (enquiry = a human handoff, not a...",
@@ -550,6 +4457,24 @@
    {
     "type": "streamable-http",
     "url": "https://heatnetworkcheck.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.heimdell-tech-ai/assistant",
+  "version": "1.0.0",
+  "description": "Heimdell Tech Ai services, prices and MOT booking enquiries for AI assistants.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-19T18:28:25.267727Z",
+  "published_at": "2026-12-19T18:28:25.267727Z",
+  "repository_url": "https://github.com/HeimdellTechAi2035/heimdell-tech-ai",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://agent.heimdell-tech-ai.co.uk/mcp"
    }
   ]
  },
@@ -6977,6 +10902,24 @@
    {
     "type": "streamable-http",
     "url": "https://successorpractice.co.uk/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uk.co.sweepcertificates/sweep-booking",
+  "version": "1.0.0",
+  "description": "Find UK and Irish chimney sweeps and stove engineers, check live slots, and book appointments.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-19T18:12:49.550866Z",
+  "published_at": "2026-12-19T18:12:49.550866Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://booking.sweepcertificates.co.uk/mcp"
    }
   ]
  },
@@ -14236,12 +18179,12 @@
  },
  {
   "name": "video.refs/refs",
-  "version": "0.24.1",
-  "description": "12,000+ launch videos measured shot by shot. Free account to search; Pro for blueprints and plans.",
+  "version": "0.24.2",
+  "description": "12,000+ films (launch videos, demos, explainers, UGC ads) measured shot by shot. Free to search.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-16T17:59:11.187693Z",
-  "published_at": "2026-12-16T17:59:11.187693Z",
+  "updated_at": "2026-12-19T17:30:58.704036Z",
+  "published_at": "2026-12-19T17:30:58.704036Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -14513,14 +18456,14 @@
  },
  {
   "name": "vip.fuelfinder/fuel-finder-vip",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Live UK petrol, diesel, and HVO forecourt prices plus UK public EV charging hubs and tariffs.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-19T12:01:01.489001Z",
-  "published_at": "2026-12-19T12:01:01.489001Z",
-  "repository_url": null,
-  "repository_source": null,
+  "updated_at": "2026-12-19T17:22:02.617686Z",
+  "published_at": "2026-12-19T17:22:02.617686Z",
+  "repository_url": "https://github.com/tadeDm/fuel-finder-vip-mcp",
+  "repository_source": "github",
   "packages": null,
   "remotes": [
    {
@@ -24274,13 +28217,13 @@
  },
  {
   "name": "xyz.getsphere/sphere-vault",
-  "version": "1.0.1",
-  "description": "Sphere Vault: one encrypted vault for every AI you use",
+  "version": "1.0.2",
+  "description": "One secure vault for connectors and credentials, shared across AI assistants.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-11-06T07:32:28.940985Z",
-  "published_at": "2026-11-06T07:32:28.940985Z",
-  "repository_url": "https://github.com/lgcy-official/spheremaster",
+  "updated_at": "2026-12-19T18:06:28.248772Z",
+  "published_at": "2026-12-19T18:06:28.248772Z",
+  "repository_url": "https://github.com/lgcy-official/sphere-vault-plugin",
   "repository_source": "github",
   "packages": null,
   "remotes": [
@@ -25858,12 +29801,12 @@
  },
  {
   "name": "xyz.oriane/oriane",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Search Instagram, TikTok and YouTube contents and creators. Credit-metered API.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-17T10:25:40.083975Z",
-  "published_at": "2026-12-17T10:25:40.083975Z",
+  "updated_at": "2026-12-19T17:58:30.914045Z",
+  "published_at": "2026-12-19T17:58:30.914045Z",
   "repository_url": "https://github.com/oriane-xyz/agent-kit",
   "repository_source": "github",
   "packages": null,
@@ -29311,6 +33254,50 @@
       "name": "x-api-key"
      }
     ]
+   }
+  ]
+ },
+ {
+  "name": "xyz.vipurscan/pro",
+  "version": "1.0.0",
+  "description": "Set crypto alerts from chat, plus funding, OI and liquidation history, screens and records.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-19T17:40:04.069592Z",
+  "published_at": "2026-12-19T17:40:04.069592Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://vipurscan.xyz/mcp",
+    "headers": [
+     {
+      "description": "Bearer <key>. Create a key in your VipurScan profile (Pro or an API plan).",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "xyz.vipurscan/public",
+  "version": "1.0.0",
+  "description": "Free live crypto derivatives data: funding, open interest and liquidations across 22 venues. No key.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-19T17:40:03.525115Z",
+  "published_at": "2026-12-19T17:40:03.525115Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://vipurscan.xyz/mcp/public"
    }
   ]
  },
