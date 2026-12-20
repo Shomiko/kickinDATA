@@ -9959,12 +9959,12 @@
  },
  {
   "name": "ai.axyome/xm",
-  "version": "1.2.21",
+  "version": "1.2.22",
   "description": "AI memory and chat history for Copilot and Claude Code, through MCP memory tools.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-19T13:30:21.206752Z",
-  "published_at": "2026-12-19T13:30:21.206752Z",
+  "updated_at": "2026-12-20T01:18:43.123161Z",
+  "published_at": "2026-12-20T01:18:43.123161Z",
   "repository_url": "https://github.com/axyome-ai/axyome-xm",
   "repository_source": "github",
   "packages": null,
@@ -12430,19 +12430,19 @@
  },
  {
   "name": "ai.borealhost/mcp",
-  "version": "0.4.5",
+  "version": "0.5.0",
   "description": "Agent-native web hosting — deploy sites, manage DNS, register domains, scale infrastructure",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-14T13:09:00.635743Z",
-  "published_at": "2026-12-14T13:09:00.635743Z",
+  "updated_at": "2026-12-20T03:03:29.313182Z",
+  "published_at": "2026-12-20T03:03:29.313182Z",
   "repository_url": "https://github.com/alainsvrd/borealhost-mcp",
   "repository_source": "github",
   "packages": [
    {
     "registryType": "pypi",
     "identifier": "borealhost-mcp",
-    "version": "0.4.5",
+    "version": "0.5.0",
     "runtimeHint": "uvx",
     "transport": {
      "type": "stdio"
@@ -15210,6 +15210,41 @@
    {
     "type": "streamable-http",
     "url": "https://app.chatthing.ai/mcp"
+   }
+  ]
+ },
+ {
+  "name": "ai.cherry/cherry-api",
+  "version": "1.0.0",
+  "description": "Low-cost image ($0.01), LTX video ($0.01/s SD, $0.02/s HD), and 262k Qwen 3.8 chat via remote MCP.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-20T02:51:09.090344Z",
+  "published_at": "2026-12-20T02:51:09.090344Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.cherry.ai/mcp",
+    "headers": [
+     {
+      "description": "Bearer API key from https://api.cherry.ai (format: Bearer cherry_api_...)",
+      "isRequired": true,
+      "value": "Bearer {cherry_api_key}",
+      "isSecret": true,
+      "variables": {
+       "cherry_api_key": {
+        "description": "Your Cherry API key from https://api.cherry.ai",
+        "isRequired": true,
+        "format": "string",
+        "isSecret": true
+       }
+      },
+      "name": "Authorization"
+     }
+    ]
    }
   ]
  },
@@ -24452,12 +24487,12 @@
  },
  {
   "name": "ai.dos/law",
-  "version": "0.13.0",
+  "version": "0.15.0",
   "description": "Vietnamese legal intelligence MCP: hybrid search, bitemporal consolidation, citations & compliance.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-19T18:15:11.759309Z",
-  "published_at": "2026-12-19T18:15:11.759309Z",
+  "updated_at": "2026-12-20T01:34:44.716372Z",
+  "published_at": "2026-12-20T01:34:44.716372Z",
   "repository_url": "https://github.com/DOS/Luat",
   "repository_source": "github",
   "packages": [
@@ -24465,7 +24500,7 @@
     "registryType": "npm",
     "registryBaseUrl": "https://registry.npmjs.org",
     "identifier": "@dos.ai/law",
-    "version": "0.13.0",
+    "version": "0.15.0",
     "runtimeHint": "npx",
     "transport": {
      "type": "stdio"
@@ -26864,19 +26899,19 @@
  },
  {
   "name": "ai.epicaeo/epicaeo",
-  "version": "0.1.27",
+  "version": "0.1.28",
   "description": "Keyword research, site audits, rank tracking and AI visibility for your AI agent.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-02T02:09:30.470166Z",
-  "published_at": "2026-12-02T02:09:30.470166Z",
+  "updated_at": "2026-12-19T23:05:11.910904Z",
+  "published_at": "2026-12-19T23:05:11.910904Z",
   "repository_url": "https://github.com/Epic-Internal/epic-aeo",
   "repository_source": "github",
   "packages": null,
   "remotes": [
    {
     "type": "streamable-http",
-    "url": "https://mcp.epicaeo.ai"
+    "url": "https://mcp.striveaeo.app"
    }
   ]
  },
@@ -30760,6 +30795,24 @@
    {
     "type": "streamable-http",
     "url": "https://app.fortunest.ai/mcp/demo"
+   }
+  ]
+ },
+ {
+  "name": "ai.fortwatch/mcp",
+  "version": "1.3.0",
+  "description": "External attack surface management: your AI reads what you expose online and what to fix first.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-19T23:41:37.182061Z",
+  "published_at": "2026-12-19T23:41:37.182061Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.fortwatch.ai/mcp"
    }
   ]
  },
@@ -35811,12 +35864,12 @@
  },
  {
   "name": "ai.greenlandai/greenlandai",
-  "version": "0.8.3",
+  "version": "0.8.4",
   "description": "The physical world as queryable data: companies, deposits, infrastructure, projects and commodities.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-14T17:52:17.827502Z",
-  "published_at": "2026-12-14T17:52:17.827502Z",
+  "updated_at": "2026-12-19T23:06:34.330416Z",
+  "published_at": "2026-12-19T23:06:34.330416Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -40545,12 +40598,12 @@
  },
  {
   "name": "ai.insightjet/insightjet",
-  "version": "1.23.0",
+  "version": "1.34.0",
   "description": "Find UI bugs, verify fixes and run tests on your web app from your AI coding agent.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-03T14:00:52.964322Z",
-  "published_at": "2026-12-03T14:00:52.964322Z",
+  "updated_at": "2026-12-19T23:10:26.679934Z",
+  "published_at": "2026-12-19T23:10:26.679934Z",
   "repository_url": "https://github.com/InsightJet/insightjet-mcp",
   "repository_source": "github",
   "packages": null,
@@ -40711,6 +40764,24 @@
    {
     "type": "streamable-http",
     "url": "https://mcp.instaport.ai/mcp"
+   }
+  ]
+ },
+ {
+  "name": "ai.instibrain/brain",
+  "version": "0.1.0",
+  "description": "instibrain is your company's brain: pages your team keeps, read by every AI you use.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-19T23:03:30.04778Z",
+  "published_at": "2026-12-19T23:03:30.04778Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://brain.instibrain.ai/mcp"
    }
   ]
  },
@@ -41493,12 +41564,12 @@
  },
  {
   "name": "ai.joxo/joxo",
-  "version": "1.0.27",
+  "version": "1.0.29",
   "description": "Your agent and your teammate's agent, on one project: shared tasks, handoffs and a team chat.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-15T16:19:10.64462Z",
-  "published_at": "2026-12-15T16:19:10.64462Z",
+  "updated_at": "2026-12-19T23:15:15.144325Z",
+  "published_at": "2026-12-19T23:15:15.144325Z",
   "repository_url": "https://github.com/JoxoAI/joxo",
   "repository_source": "github",
   "packages": null,
@@ -43807,12 +43878,12 @@
  },
  {
   "name": "ai.kport/kport",
-  "version": "0.10.0",
-  "description": "Korea portal for AI: weather, clinics, trains & buses, home prices, stocks, calories, 234 services",
+  "version": "0.13.0",
+  "description": "Korea portal for AI: 234 services; weather, buses, trains, clinics, EV chargers, homes, tax tools",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-19T13:31:31.105451Z",
-  "published_at": "2026-12-19T13:31:31.105451Z",
+  "updated_at": "2026-12-20T03:01:25.658927Z",
+  "published_at": "2026-12-20T03:01:25.658927Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -66038,6 +66109,24 @@
   ]
  },
  {
+  "name": "ai.roborate/roborate",
+  "version": "1.0.0",
+  "description": "US product grades, specifications, prices over time, offers and owner reviews. No sign-in.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-20T01:06:55.556069Z",
+  "published_at": "2026-12-20T01:06:55.556069Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://roborate.ai/mcp"
+   }
+  ]
+ },
+ {
   "name": "ai.roborder/roborder",
   "version": "1.0.1",
   "description": "Let Claude, ChatGPT or Grok reply to Instagram & Facebook comments and DMs and close the sale.",
@@ -69680,12 +69769,12 @@
  },
  {
   "name": "ai.sendinel/mcp-server",
-  "version": "1.0.509",
+  "version": "1.0.511",
   "description": "AI-controlled email ops for campaigns, contacts, segments, analytics, and sending.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-19T06:06:35.758057Z",
-  "published_at": "2026-12-19T06:06:35.758057Z",
+  "updated_at": "2026-12-20T03:05:30.6424Z",
+  "published_at": "2026-12-20T03:05:30.6424Z",
   "repository_url": "https://github.com/kmdesle/sendinel-ai",
   "repository_source": "github",
   "packages": null,
@@ -71681,19 +71770,19 @@
  },
  {
   "name": "ai.skilltotal/skilltotal",
-  "version": "1.53.0",
+  "version": "1.54.0",
   "description": "Static security scan of npm and PyPI packages, MCP servers, agent skills and VS Code extensions.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-19T15:47:21.043211Z",
-  "published_at": "2026-12-19T15:47:21.043211Z",
+  "updated_at": "2026-12-19T21:48:35.920593Z",
+  "published_at": "2026-12-19T21:48:35.920593Z",
   "repository_url": "https://github.com/pezhik/skilltotal",
   "repository_source": "github",
   "packages": [
    {
     "registryType": "pypi",
     "identifier": "skilltotal",
-    "version": "1.53.0",
+    "version": "1.54.0",
     "transport": {
      "type": "stdio"
     },
@@ -94648,19 +94737,19 @@
  },
  {
   "name": "ai.wiro/mcp",
-  "version": "2.7.1",
+  "version": "2.8.0",
   "description": "Run Wiro AI models, build and run workflows, and talk to Studio and your Wiro agents.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-19T08:43:56.461288Z",
-  "published_at": "2026-12-19T08:43:56.461288Z",
+  "updated_at": "2026-12-19T21:20:19.106134Z",
+  "published_at": "2026-12-19T21:20:19.106134Z",
   "repository_url": "https://github.com/wiroai/Wiro-MCP",
   "repository_source": "github",
   "packages": [
    {
     "registryType": "npm",
     "identifier": "@wiro-ai/wiro-mcp",
-    "version": "2.7.1",
+    "version": "2.8.0",
     "transport": {
      "type": "stdio"
     },
@@ -110930,106 +111019,6 @@
    {
     "type": "streamable-http",
     "url": "https://apick.app/mcp/req-family-cert-family",
-    "headers": [
-     {
-      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "app.apick/req-family-cert-family-detail",
-  "version": "1.0.0",
-  "description": "APICK Korean API: req family cert family detail",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T13:48:58.521491Z",
-  "published_at": "2026-12-15T13:48:58.521491Z",
-  "repository_url": "https://github.com/lead788/apick-mcp-servers",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://apick.app/mcp/req-family-cert-family-detail",
-    "headers": [
-     {
-      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "app.apick/req-family-cert-full-adoption",
-  "version": "1.0.0",
-  "description": "APICK Korean API: req family cert full adoption",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T13:48:59.844565Z",
-  "published_at": "2026-12-15T13:48:59.844565Z",
-  "repository_url": "https://github.com/lead788/apick-mcp-servers",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://apick.app/mcp/req-family-cert-full-adoption",
-    "headers": [
-     {
-      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "app.apick/req-family-cert-full-adoption-detail",
-  "version": "1.0.0",
-  "description": "APICK Korean API: req family cert full adoption detail",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T13:56:46.204207Z",
-  "published_at": "2026-12-15T13:56:46.204207Z",
-  "repository_url": "https://github.com/lead788/apick-mcp-servers",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://apick.app/mcp/req-family-cert-full-adoption-detail",
-    "headers": [
-     {
-      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "app.apick/req-family-cert-marriage",
-  "version": "1.0.0",
-  "description": "APICK Korean API: req family cert marriage",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T13:49:01.190893Z",
-  "published_at": "2026-12-15T13:49:01.190893Z",
-  "repository_url": "https://github.com/lead788/apick-mcp-servers",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://apick.app/mcp/req-family-cert-marriage",
     "headers": [
      {
       "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
