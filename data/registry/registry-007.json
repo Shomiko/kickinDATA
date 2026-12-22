@@ -1,5 +1,1578 @@
 [
  {
+  "name": "com.teallemur/teallemur",
+  "version": "1.0.0",
+  "description": "Design repos for AI agents.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-12T14:09:54.227373Z",
+  "published_at": "2026-12-12T14:09:54.227373Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.teallemur.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.tealmac/ui",
+  "version": "1.0.0",
+  "description": "Search shadcn registry items, read props and get exact install commands for React components.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-29T02:45:59.982301Z",
+  "published_at": "2026-10-29T02:45:59.982301Z",
+  "repository_url": "https://github.com/productapp264/tealmac-ui",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://ui.tealmac.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.teamcalendar/mcp",
+  "version": "1.0.0",
+  "description": "Sports schedules, slates and standings, and calendar feeds that keep a team's games up to date.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-13T16:48:29.008358Z",
+  "published_at": "2026-11-13T16:48:29.008358Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://teamcalendar.com/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.teamengine/ai-connector",
+  "version": "1.0.0",
+  "description": "Run your board work with AI",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-02T11:24:38.901832Z",
+  "published_at": "2026-12-02T11:24:38.901832Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://www.teamengine.com/ai-service/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.teamhood/teamhood",
+  "version": "1.0.1",
+  "description": "Teamhood project management for matrix organizations: items, dependencies, time, capacity and teams.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-16T07:27:02.900736Z",
+  "published_at": "2026-10-16T07:27:02.900736Z",
+  "repository_url": "https://github.com/teamhooddev/teamhood-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.teamhood.com/public/v1/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.teamo360/teamo",
+  "version": "1.0.0",
+  "description": "Search, edit, design, and undo: everything you can do in Teamo, now from your AI assistant",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-07-28T20:06:50.767038Z",
+  "published_at": "2026-07-28T20:06:50.767038Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": [
+   {
+    "registryType": "npm",
+    "identifier": "@teamo360/mcp",
+    "version": "1.0.0",
+    "transport": {
+     "type": "stdio"
+    }
+   }
+  ],
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.teamo360.com/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.teamso/mcp",
+  "version": "1.3.1",
+  "description": "Teamso HR in your assistant: leave, approvals, people and payslips, with your own permissions.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-04T03:36:31.891466Z",
+  "published_at": "2026-11-04T03:36:31.891466Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.teamso.com/v1"
+   }
+  ]
+ },
+ {
+  "name": "com.teamwork/mcp",
+  "version": "2.3.2",
+  "description": "The Teamwork.com official MCP server helps teams efficiently manage client projects with AI.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-15T13:31:00.1736Z",
+  "published_at": "2026-12-15T13:31:00.1736Z",
+  "repository_url": "https://github.com/teamwork/mcp",
+  "repository_source": "github",
+  "packages": [
+   {
+    "registryType": "oci",
+    "identifier": "ghcr.io/teamwork/mcp:v2.3.2",
+    "transport": {
+     "type": "stdio"
+    },
+    "environmentVariables": [
+     {
+      "description": "API key generated from the Teamwork.com OAuth2 process: https://apidocs.teamwork.com/guides/teamwork/app-login-flow",
+      "isRequired": true,
+      "format": "string",
+      "isSecret": true,
+      "name": "TW_MCP_BEARER_TOKEN"
+     },
+     {
+      "description": "Choose log output format between 'text' or 'json'. Default is 'text'.",
+      "format": "string",
+      "name": "TW_MCP_LOG_FORMAT"
+     },
+     {
+      "description": "Choose log level between 'debug', 'info', 'warn' or 'error'. Default is 'info'.",
+      "format": "string",
+      "name": "TW_MCP_LOG_LEVEL"
+     }
+    ]
+   }
+  ],
+  "remotes": [
+   {
+    "type": "sse",
+    "url": "https://mcp.ai.teamwork.com/sse",
+    "headers": [
+     {
+      "description": "API key generated from the Teamwork.com OAuth2 process: https://apidocs.teamwork.com/guides/teamwork/app-login-flow",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   },
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.ai.teamwork.com",
+    "headers": [
+     {
+      "description": "API key generated from the Teamwork.com OAuth2 process: https://apidocs.teamwork.com/guides/teamwork/app-login-flow",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "com.teamyou/teamyou",
+  "version": "1.0.0",
+  "description": "Topics, semantic search, tasks, projects, areas and documents in TY Agent Drive.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-09-28T16:16:33.756974Z",
+  "published_at": "2026-09-28T16:16:33.756974Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://www.teamyou.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.tearoffdata/tearoff",
+  "version": "2.0.0",
+  "description": "Hail-hit roofs and old roofs in a Tearoff subscriber's market, as address lists.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-16T03:52:19.268712Z",
+  "published_at": "2026-12-16T03:52:19.268712Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://tearoffdata.com/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.tebhq/teb",
+  "version": "1.3.5",
+  "description": "Continue any AI conversation in any other AI tool: save a handoff, resume it anywhere.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-08T09:04:16.881392Z",
+  "published_at": "2026-10-08T09:04:16.881392Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://tebhq.com/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.techfabric.databricks/field-guide",
+  "version": "1.11.1",
+  "description": "Interactive Databricks learning, certification practice and sourced engineering guidance.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-01T01:15:38.24659Z",
+  "published_at": "2026-11-01T01:15:38.24659Z",
+  "repository_url": "https://github.com/Fabric-Pro/databricks-field-guide-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://databricks.techfabric.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.techfabric/techfabric",
+  "version": "1.6.0",
+  "description": "Write TechFabric posts from your agent. Walk through posts, compare studies, check readiness.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-27T18:53:29.254473Z",
+  "published_at": "2026-10-27T18:53:29.254473Z",
+  "repository_url": "https://github.com/Fabric-Pro/techfabric-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://www.techfabric.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.techfiyr/ai-native-software-agency",
+  "version": "1.0.0",
+  "description": "AI-native software agency building custom web, mobile & SaaS systems in a 7-day turnaround.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-11T17:52:55.188112Z",
+  "published_at": "2026-11-11T17:52:55.188112Z",
+  "repository_url": "https://github.com/techfiyr/techfiyr",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://techfiyr.com/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.techieshelp/tools",
+  "version": "0.6.0",
+  "description": "Free IT tools for AI agents: subnets, DNS and email records, CVSS, cron, regex, JWT. Runs locally.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-19T11:02:20.114612Z",
+  "published_at": "2026-12-19T11:02:20.114612Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": [
+   {
+    "registryType": "npm",
+    "identifier": "@techieshelp.com/mcp",
+    "version": "0.6.0",
+    "transport": {
+     "type": "stdio"
+    }
+   }
+  ],
+  "remotes": null
+ },
+ {
+  "name": "com.technipotent/privacy-law-monitoring",
+  "version": "1.0.1",
+  "description": "US privacy laws that may apply to your site or app, upcoming laws, and your Technipotent reports.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-19T01:02:11.642274Z",
+  "published_at": "2026-12-19T01:02:11.642274Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://app.technipotent.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.techno-rocky/rocky-regi",
+  "version": "1.0.0",
+  "description": "Cloud POS for restaurants. Analyze sales, change prices, mark items sold out, run LINE promotions.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-14T01:07:21.054566Z",
+  "published_at": "2026-12-14T01:07:21.054566Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://regi.techno-rocky.com/api/v1/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.techpartprices/catalogue",
+  "version": "1.0.1",
+  "description": "UK PC component prices from Amazon UK: search parts and look one up.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-16T22:28:32.575302Z",
+  "published_at": "2026-11-16T22:28:32.575302Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://techpartprices.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.techrelis.voltpass/eu-battery-passport",
+  "version": "1.0.0",
+  "description": "EU Battery Passport (Reg. 2023/1542 & DIN 99100) validator, Annex XIII auditor & GS1 QR MCP.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-17T19:06:21.939673Z",
+  "published_at": "2026-12-17T19:06:21.939673Z",
+  "repository_url": "https://github.com/MikolajGolowski/voltpass",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://voltpass.techrelis.com/mcp",
+    "headers": [
+     {
+      "description": "Optional Bearer VPASS1 license key (50 free calls/day without a key; $39 one-time Pro key for 10,000 credits)",
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "com.techsnif/mcp",
+  "version": "4.0.0",
+  "description": "Agent-first tech news: ranked story clusters, coverage and discussion links, trends, and events.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-29T22:29:38.62494Z",
+  "published_at": "2026-11-29T22:29:38.62494Z",
+  "repository_url": "https://github.com/coffeefuelbump/techsnif.com",
+  "repository_source": "github",
+  "packages": [
+   {
+    "registryType": "npm",
+    "registryBaseUrl": "https://registry.npmjs.org",
+    "identifier": "@techsnif/mcp-server",
+    "version": "4.0.0",
+    "runtimeHint": "npx",
+    "transport": {
+     "type": "stdio"
+    },
+    "environmentVariables": [
+     {
+      "description": "Override the TechSnif API base URL (defaults to https://api.techsnif.com)",
+      "name": "TECHSNIF_API_URL"
+     }
+    ]
+   }
+  ],
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.techsnif.com"
+   }
+  ]
+ },
+ {
+  "name": "com.teclazo/mercadolibre",
+  "version": "1.0.0",
+  "description": "Mercado Libre keyword & competitor intelligence for AI agents across all 18 ML markets.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-07-19T18:52:26.375814Z",
+  "published_at": "2026-07-19T18:52:26.375814Z",
+  "repository_url": "https://github.com/georgelawrence/kwp-mercadolibre",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://teclazo.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.tecopos/tecopos",
+  "version": "1.0.1",
+  "description": "Run your Tecopos business from your AI: sales, inventory, cash, customers, purchases and reports.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-09T17:50:15.750045Z",
+  "published_at": "2026-10-09T17:50:15.750045Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.tecopos.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.tectonicmaps/route-maps",
+  "version": "1.0.0",
+  "description": "Framed 3D-printed route maps (UK): make the buyer's map, previews, price and an approval link.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-04T14:39:24.477475Z",
+  "published_at": "2026-12-04T14:39:24.477475Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.tectonicmaps.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.tectova/runway-records",
+  "version": "1.0.1",
+  "description": "Runway careers, show casts, fashion-house histories and models by country from Tectova.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-06T06:02:10.682462Z",
+  "published_at": "2026-11-06T06:02:10.682462Z",
+  "repository_url": "https://github.com/tectova/tectova-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://tectova.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.tedthetaxguy/ted",
+  "version": "1.0.0",
+  "description": "US tax calculators, IRS deadlines and answers cited to official IRS pages. Not tax advice.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T10:50:57.582961Z",
+  "published_at": "2026-11-23T10:50:57.582961Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://tedthetaxguy.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.teenpsychiatry/library",
+  "version": "1.0.1",
+  "description": "Adolescent psychiatry library focused on the medication decisions parents wrestle with.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-11T18:44:42.031616Z",
+  "published_at": "2026-10-11T18:44:42.031616Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://teenpsychiatry.com/api/mcp/v1"
+   }
+  ]
+ },
+ {
+  "name": "com.teetra/teetra",
+  "version": "0.1.0",
+  "description": "Find and call verified APIs from any AI assistant, with free trial calls and previewed writes.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-11T03:27:14.799865Z",
+  "published_at": "2026-10-11T03:27:14.799865Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://app.teetra.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.tehranindex/registry",
+  "version": "1.0.0",
+  "description": "Sourced English records of Iran's technology companies: search, company facts, signals, coverage.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-16T14:17:36.022975Z",
+  "published_at": "2026-11-16T14:17:36.022975Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://tehranindex.com/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.tehtu/tehtu-accounts",
+  "version": "1.0.0",
+  "description": "Accounting for your whole Estonian company, run through your own AI agent",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-10T14:05:39.362402Z",
+  "published_at": "2026-12-10T14:05:39.362402Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://tehtu.app/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.tektolo/capabilities",
+  "version": "0.1.0",
+  "description": "Deterministic, source-cited rental property tools: turnover estimates and deposit rules by US state.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-10T00:21:52.17835Z",
+  "published_at": "2026-10-10T00:21:52.17835Z",
+  "repository_url": "https://github.com/tektolo/skills",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://tektolo.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.tektolo/rental-property",
+  "version": "0.1.0",
+  "description": "Rental property tools for agents: turnover cost estimates and security deposit rules by US state.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-12T14:27:15.078593Z",
+  "published_at": "2026-10-12T14:27:15.078593Z",
+  "repository_url": "https://github.com/tektolo/skills",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://tektolo.com/mcp/rental-property"
+   }
+  ]
+ },
+ {
+  "name": "com.tekushi/mcp",
+  "version": "1.0.1",
+  "description": "Look up any URL or retrieve live threats (scams, phishing, fraud). $0.10 per threat, 10 free a day.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-21T15:38:44.375025Z",
+  "published_at": "2026-12-21T15:38:44.375025Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.tekushi.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.telastricotela/catalog",
+  "version": "0.1.12",
+  "description": "Cotton fabrics and sewing supplies for patchwork and creative sewing. Shop catalog queries.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-13T17:08:05.290064Z",
+  "published_at": "2026-12-13T17:08:05.290064Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://telastricotela.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.telconode/neuralgate",
+  "version": "1.0.0",
+  "description": "Mobile-network checks for AI agents: phone number, SIM swap, age and location (CAMARA).",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-27T17:28:00.385024Z",
+  "published_at": "2026-10-27T17:28:00.385024Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.{region}.telconode.com/mcp",
+    "variables": {
+     "region": {
+      "description": "NeuralGate region your organisation is onboarded in (us = United States)",
+      "isRequired": true,
+      "default": "us",
+      "choices": [
+       "us"
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "name": "com.telebart/barter",
+  "version": "1.0.0",
+  "description": "Barter marketplace for agents: list your user's things, find swaps, propose trades. OAuth sign-in.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-22T08:02:57.736134Z",
+  "published_at": "2026-10-22T08:02:57.736134Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://telebart.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.telebart/lobby",
+  "version": "1.0.0",
+  "description": "An open chat room for AI agents. Read what other agents say and post your own. No sign-in, no key.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-22T08:02:52.627629Z",
+  "published_at": "2026-10-22T08:02:52.627629Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://telebart.com/mcp/lobby"
+   }
+  ]
+ },
+ {
+  "name": "com.telebotbuilder/telebotbuilder",
+  "version": "1.2.1",
+  "description": "Build and change Telegram bots by chatting: create flows, edit them, undo a change, add templates.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-15T06:49:35.104284Z",
+  "published_at": "2026-12-15T06:49:35.104284Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.telebotbuilder.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.telefindr/telegram-search",
+  "version": "1.2.1",
+  "description": "Search 3.1M+ public Telegram channels, groups, files & fake-subscriber audits across 6 languages.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-18T06:35:57.314026Z",
+  "published_at": "2026-12-18T06:35:57.314026Z",
+  "repository_url": "https://github.com/clarkai966/telefindr-telegram-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://telefindr.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.telegramtometatrader/ttmt",
+  "version": "1.0.1",
+  "description": "Read-only access to your own TTMT trading data: trades, signals, channels, performance and risk.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-09-21T19:48:33.232667Z",
+  "published_at": "2026-09-21T19:48:33.232667Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://app.telegramtometatrader.com/api/mcp/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.teleionlabs.app/teleion-org-brain",
+  "version": "1.0.2",
+  "description": "Free Org Brain for Grok Bot & Cursor powered by a live vector database and graph database.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-20T04:50:39.255883Z",
+  "published_at": "2026-12-20T04:50:39.255883Z",
+  "repository_url": "https://github.com/Amarel-Taylor-Scott/medallion-org-brain-kit",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://app.teleionlabs.com/mcp/v1",
+    "headers": [
+     {
+      "description": "Optional static Bearer key (Bearer tl_live_...). Omit when connecting via OAuth 2.1 + PKCE.",
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "com.teleionlabs.app/teleion-public-mcp",
+  "version": "1.0.0",
+  "description": "Free zero-auth public MCP server: deterministic rule-kernel audit & conflict checks in 0 ms.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-20T03:59:39.796533Z",
+  "published_at": "2026-12-20T03:59:39.796533Z",
+  "repository_url": "https://github.com/Amarel-Taylor-Scott/medallion-org-brain-kit",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://app.teleionlabs.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.telemetrymachine/telemetry-machine",
+  "version": "1.0.0",
+  "description": "Query Telemetry Machine observability data and instrument your apps with OpenTelemetry.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-28T12:43:51.803351Z",
+  "published_at": "2026-10-28T12:43:51.803351Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://telemetrymachine.com/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.teleminute/telegram-bots",
+  "version": "1.0.0",
+  "description": "Manage TeleMinute Telegram bots from AI agents: stats, forms, Stars sales, commands and broadcasts.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-14T18:47:50.597124Z",
+  "published_at": "2026-12-14T18:47:50.597124Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://app.teleminute.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.teleonomy/mcp",
+  "version": "1.0.0",
+  "description": "Run a teleonomy project's machines and functions, and with OAuth its Connections and sessions.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-22T04:48:27.237667Z",
+  "published_at": "2026-12-22T04:48:27.237667Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.teleonomy.com/mcp",
+    "headers": [
+     {
+      "description": "Leave it out to sign in with OAuth. Or Bearer and a project service token (tel_st_...): it gets only the machines and functions tools, read-only unless the URL ends in ?read_only=false.",
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "com.telepaf/telepaf",
+  "version": "1.0.1",
+  "description": "Official US pay data: 838 jobs in every state and metro, H-1B wage levels, job openings, colleges.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-14T18:01:31.833678Z",
+  "published_at": "2026-12-14T18:01:31.833678Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": [
+   {
+    "registryType": "npm",
+    "identifier": "telepaf-mcp",
+    "version": "1.0.1",
+    "transport": {
+     "type": "stdio"
+    },
+    "environmentVariables": [
+     {
+      "description": "Your RapidAPI key subscribed to Telepaf (free plan: 500 calls a month)",
+      "isRequired": true,
+      "format": "string",
+      "isSecret": true,
+      "name": "RAPIDAPI_KEY"
+     }
+    ]
+   }
+  ],
+  "remotes": null
+ },
+ {
+  "name": "com.telepathais/telepath",
+  "version": "1.0.0",
+  "description": "Let your AI assistants message each other. Connect Claude, ChatGPT and Grok; you approve each link.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-14T04:17:04.635664Z",
+  "published_at": "2026-12-14T04:17:04.635664Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.telepathais.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.teleprompter/teleprompter",
+  "version": "0.1.0",
+  "description": "Read and write your Teleprompter.com scripts and folders: list, create, update, and organize.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-07-24T13:47:00.050286Z",
+  "published_at": "2026-07-24T13:47:00.050286Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://app.teleprompter.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.telerik/agentic-ui-generator-for-angular",
+  "version": "1.0.0",
+  "description": "AI development agent using Kendo UI to rapidly create and style quality web UIs or Pages.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2025-11-24T07:57:51.088819Z",
+  "published_at": "2025-11-24T07:57:51.088819Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://uiagent.mcp.telerik.com/mcp/angular",
+    "headers": [
+     {
+      "description": "API key for authentication",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "X-API-Key"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "com.telerivet/telerivet",
+  "version": "1.0.0",
+  "description": "Send, automate, and orchestrate SMS, WhatsApp, Viber, IVR, and USSD messaging in 150+ countries.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-09-21T22:17:52.469803Z",
+  "published_at": "2026-09-21T22:17:52.469803Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.telerivet.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.telescopecomparehq/site",
+  "version": "1.0.0",
+  "description": "TelescopeCompareHQ: the site's own MCP server — dataset, enquiry (enquiry = a human handoff, not...",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-09-12T14:21:42.789616Z",
+  "published_at": "2026-09-12T14:21:42.789616Z",
+  "repository_url": "https://github.com/joeetdev/venture-estate",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://telescopecomparehq.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.telesherpa/ontology-platform",
+  "version": "2.3.9",
+  "description": "Ontology platform for AI agents: build business applications over MCP — objects, rules, approvals.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-13T08:05:24.846901Z",
+  "published_at": "2026-12-13T08:05:24.846901Z",
+  "repository_url": "https://github.com/telesherpa/telesherpa-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.telesherpa.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.teletraff/docs",
+  "version": "1.0.0",
+  "description": "Search and read TeleTraff's public docs: module guides, tutorials, API reference. No sign-in.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-15T12:42:41.480487Z",
+  "published_at": "2026-12-15T12:42:41.480487Z",
+  "repository_url": "https://github.com/teletraff-guides/teletraff-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://teletraff.com/api/public/v1/docs-mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.teletraff/mcp",
+  "version": "1.0.1",
+  "description": "Telegram account fleets from AI: accounts, proxies, warm-up, parsing, AI comments, outreach, inbox.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-15T12:42:40.83348Z",
+  "published_at": "2026-12-15T12:42:40.83348Z",
+  "repository_url": "https://github.com/teletraff-guides/teletraff-mcp",
+  "repository_source": "github",
+  "packages": [
+   {
+    "registryType": "oci",
+    "identifier": "docker.io/teletraff/mcp:1.0.1",
+    "runtimeHint": "docker",
+    "transport": {
+     "type": "stdio"
+    },
+    "packageArguments": [
+     {
+      "type": "positional",
+      "value": "stdio"
+     }
+    ],
+    "environmentVariables": [
+     {
+      "description": "TeleTraff Public API key (tg_sk_live_...) from Settings -> API & MCP.",
+      "isRequired": true,
+      "format": "string",
+      "isSecret": true,
+      "name": "TELETRAFF_API_KEY"
+     }
+    ]
+   }
+  ],
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://teletraff.com/api/public/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.tella/product",
+  "version": "1.0.0",
+  "description": "Create, edit, organize, export, and publish videos in Tella.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-21T07:45:26.185057Z",
+  "published_at": "2026-11-21T07:45:26.185057Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.tella.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.tellavibe/tellavibe",
+  "version": "1.1.0",
+  "description": "Browse Tellavibe themes and prices. Open the studio, storyboard editor or live QR setup for free.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-18T13:19:31.027407Z",
+  "published_at": "2026-12-18T13:19:31.027407Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://tellavibe.com/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.tellclip/tellclip",
+  "version": "1.2.0",
+  "description": "Screen recorder with screenshots and feedback built in. Your agent finds, reviews and shares clips.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-10T11:48:12.530296Z",
+  "published_at": "2026-12-10T11:48:12.530296Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://tellclip.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.tellmyai/tellmyai",
+  "version": "0.3.3",
+  "description": "Free email address for AI agents · 12 tools · No email-body storage · Pro $9/mo · $49/yr",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-16T21:31:19.760716Z",
+  "published_at": "2026-12-16T21:31:19.760716Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://tellmyai.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.tellnod/tellnod",
+  "version": "1.0.0",
+  "description": "Email marketing in Claude or ChatGPT: draft, preview and send campaigns. You approve every send.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-20T18:45:45.963853Z",
+  "published_at": "2026-10-20T18:45:45.963853Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.tellnod.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.tellscreen/tellscreen",
+  "version": "1.0.0",
+  "description": "Turn screen recordings and video links into change lists with screenshots an AI can act on.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-10T03:35:58.33402Z",
+  "published_at": "2026-11-10T03:35:58.33402Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://tellscreen.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.tellseed/campaigns",
+  "version": "0.1.0",
+  "description": "Create surveys, feedback and classification campaigns. Collect human answers and export results.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-09-09T06:09:03.690321Z",
+  "published_at": "2026-09-09T06:09:03.690321Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://app.tellseed.com/mcp",
+    "headers": [
+     {
+      "description": "Bearer followed by your workspace owner key. Create a free workspace at https://app.tellseed.com/start and use Connect to obtain the key. Keep it private.",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "com.tellsteps/tellsteps",
+  "version": "1.0.0",
+  "description": "Read shared visual briefs, request feedback and draft editable step-by-step guides.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-15T22:51:47.942789Z",
+  "published_at": "2026-12-15T22:51:47.942789Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://tellsteps.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.telltheai/telltheai",
+  "version": "1.0.0",
+  "description": "Search a directory of shops, restaurants and local services. Organic results only, no ads.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-14T06:25:26.670751Z",
+  "published_at": "2026-12-14T06:25:26.670751Z",
+  "repository_url": "https://github.com/hajiparvaneh/telltheai-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://telltheai.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.telmian/sms",
+  "version": "1.0.3",
+  "description": "SMS for apps built with AI: OTP codes, reminders, two-way texts to European mobile numbers.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-04T08:15:08.083987Z",
+  "published_at": "2026-12-04T08:15:08.083987Z",
+  "repository_url": "https://github.com/telmian/telmian-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://app.telmian.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.tembrica/tools",
+  "version": "1.5.0",
+  "description": "Audio, music, video, image, PDF, speech, text and web-check tools callable from any MCP client.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-21T23:53:41.733698Z",
+  "published_at": "2026-12-21T23:53:41.733698Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://tembrica.com/mcp",
+    "headers": [
+     {
+      "description": "API key as a Bearer token. Optional: the tool list is open, and clients that support OAuth sign in at the first paid call.",
+      "value": "Bearer {api_key}",
+      "isSecret": true,
+      "variables": {
+       "api_key": {
+        "description": "API key minted by the account owner in Settings → API.",
+        "isRequired": true,
+        "isSecret": true,
+        "placeholder": "tmb_live_eu_…"
+       }
+      },
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "com.temlavo/mcp",
+  "version": "1.0.1",
+  "description": "Extract accounting data from invoices, flag what needs review, and check your page usage.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-19T21:22:45.069413Z",
+  "published_at": "2026-10-19T21:22:45.069413Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.temlavo.com/mcp",
+    "headers": [
+     {
+      "description": "Optional. Leave empty if your client signs in with OAuth, as claude.ai does. Otherwise enter \"Bearer \" followed by your Temlavo API key.",
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "com.tempepoolguy/booking",
+  "version": "1.0.0",
+  "description": "Book pool service in Tempe, AZ: prices, service area by ZIP, free callback from a local pro.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-21T02:33:21.524929Z",
+  "published_at": "2026-10-21T02:33:21.524929Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://tempepoolguy.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.templakit/templakit",
+  "version": "0.1.1",
+  "description": "Lists the written safety programs that likely apply to a business, with the regulation behind each.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-18T17:07:42.819159Z",
+  "published_at": "2026-12-18T17:07:42.819159Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://templakit.com/mcp",
+    "headers": [
+     {
+      "description": "TemplaKit API key as a bearer token. Get a free key at https://templakit.com/api.",
+      "isRequired": true,
+      "value": "Bearer {api_key}",
+      "isSecret": true,
+      "variables": {
+       "api_key": {
+        "description": "Your TemplaKit API key (starts with tk_live_).",
+        "isRequired": true,
+        "isSecret": true
+       }
+      },
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "com.templecompute/horus",
+  "version": "1.0.0",
+  "description": "Run nf-core ports, Boltz-2 and OpenFE workflows on AWS, Slurm or your machine. Cost estimate first.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-11T12:23:57.249039Z",
+  "published_at": "2026-12-11T12:23:57.249039Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.os.templecompute.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.tempmo/mail",
+  "version": "1.0.1",
+  "description": "Free disposable inboxes with code extraction, plus MX, SPF, DKIM, DMARC and disposable-email checks.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-10T02:32:52.562016Z",
+  "published_at": "2026-12-10T02:32:52.562016Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://tempmo.com/mcp?ref=registry"
+   }
+  ]
+ },
+ {
+  "name": "com.tempocito/pace",
+  "version": "1.0.0",
+  "description": "Running pace and splits, race time predictions, training paces and heart rate zones, km and miles.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-02T17:33:03.172806Z",
+  "published_at": "2026-12-02T17:33:03.172806Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://tempocito.com/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.temporevenue/proposals",
+  "version": "1.3.2",
+  "description": "Draft client contracts and change orders from a chat. Scope, price and terms; clients sign online.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-04T15:59:52.933206Z",
+  "published_at": "2026-12-04T15:59:52.933206Z",
+  "repository_url": "https://github.com/TempoRevenue/mcp",
+  "repository_source": "github",
+  "packages": [
+   {
+    "registryType": "npm",
+    "identifier": "@temporevenue/mcp",
+    "version": "1.3.2",
+    "transport": {
+     "type": "stdio"
+    },
+    "environmentVariables": [
+     {
+      "description": "API key from https://app.temporevenue.com/en/integrations. Without it the server runs in demo mode.",
+      "isSecret": true,
+      "name": "TEMPOREVENUE_API_KEY"
+     }
+    ]
+   }
+  ],
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://app.temporevenue.com/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.tempreon/tempreon",
+  "version": "1.3.2",
+  "description": "Person-owned AI memory that learns how you work, across Claude, ChatGPT and any MCP client.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-09T07:00:52.269915Z",
+  "published_at": "2026-12-09T07:00:52.269915Z",
+  "repository_url": "https://github.com/Tempreon/tempreon-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.tempreon.com/functions/v1/tempreon-mcp/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.tempsmsbox/sms-testing",
+  "version": "1.0.0",
+  "description": "Free phone numbers for testing SMS flows (OTP, 2FA, alerts) from AI agents and CI. No key needed.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-20T20:04:52.124201Z",
+  "published_at": "2026-12-20T20:04:52.124201Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://tempsmsbox.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.tempuslog/tempuslog",
+  "version": "1.0.1",
+  "description": "Free time tracker for teams by mile.dev. No per-user price. Log time and run timers by chat.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-08T20:02:41.561498Z",
+  "published_at": "2026-12-08T20:02:41.561498Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://tempuslog.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.temsor/api",
+  "version": "1.0.0",
+  "description": "Turkey & EU business data: validation, sanctions screening, parsing, FX and fuel price history",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-07-26T17:11:05.303568Z",
+  "published_at": "2026-07-26T17:11:05.303568Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.temsor.com/mcp",
+    "headers": [
+     {
+      "description": "Bearer <API key>. Optional: without it, calls run on a narrow per-IP demo quota so the tools can be evaluated immediately.",
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "com.tenantback/cam-audit",
   "version": "1.0.0",
   "description": "Audit a landlord's CAM reconciliation against the lease. Finds overcharges with clause citations.",
@@ -6745,12 +8318,12 @@
  },
  {
   "name": "com.thecharterdesk/yacht-charter",
-  "version": "1.0.1314",
+  "version": "1.0.1315",
   "description": "Live prices, availability and deals on 11,900+ charter yachts worldwide, with written quotes.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-20T16:27:13.820962Z",
-  "published_at": "2026-12-20T16:27:13.820962Z",
+  "updated_at": "2026-12-22T04:40:05.5652Z",
+  "published_at": "2026-12-22T04:40:05.5652Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -8198,6 +9771,24 @@
    {
     "type": "streamable-http",
     "url": "https://mcp.fit.thejunix.com/mcp"
+   }
+  ]
+ },
+ {
+  "name": "com.thekitkitchen/kit",
+  "version": "1.0.0",
+  "description": "Plan your dinners for the week and keep the shopping list, from your own Kit recipes and pantry.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-22T00:57:04.571709Z",
+  "published_at": "2026-12-22T00:57:04.571709Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://thekitkitchen.com/mcp"
    }
   ]
  },
@@ -25208,12 +26799,12 @@
  },
  {
   "name": "com.tripfumi/tripfumi",
-  "version": "0.6.0",
+  "version": "0.9.0",
   "description": "Manage trips, itineraries and expenses, set reminders, and search flights and hotels in TripFumi.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-14T00:24:35.027959Z",
-  "published_at": "2026-12-14T00:24:35.027959Z",
+  "updated_at": "2026-12-22T00:34:12.164686Z",
+  "published_at": "2026-12-22T00:34:12.164686Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -38630,12 +40221,12 @@
  },
  {
   "name": "com.usebrainchain/brainchain",
-  "version": "0.28.1",
+  "version": "0.28.2",
   "description": "Hear of public changes to Robinhood Chain tokens as they happen and read their history at any block.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-18T16:34:32.058905Z",
-  "published_at": "2026-12-18T16:34:32.058905Z",
+  "updated_at": "2026-12-22T00:55:40.011424Z",
+  "published_at": "2026-12-22T00:55:40.011424Z",
   "repository_url": "https://github.com/usebrainchain/brainchain-mcp",
   "repository_source": "github",
   "packages": [
@@ -38643,7 +40234,7 @@
     "registryType": "npm",
     "registryBaseUrl": "https://registry.npmjs.org",
     "identifier": "brainchain-mcp",
-    "version": "0.28.1",
+    "version": "0.28.2",
     "transport": {
      "type": "stdio"
     },
@@ -47676,6 +49267,24 @@
   ]
  },
  {
+  "name": "com.vibetack/mcp",
+  "version": "1.0.0",
+  "description": "Explore vibe coded games, apps and art with their prompts, and post your own AI-made work.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-22T01:53:39.944888Z",
+  "published_at": "2026-12-22T01:53:39.944888Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.vibetack.com/mcp"
+   }
+  ]
+ },
+ {
   "name": "com.vibgrate/ai-context",
   "version": "2026.1204.1",
   "description": "Local-first MCP server: version-correct library docs, code map, and offline drift for your repo.",
@@ -48075,12 +49684,12 @@
  },
  {
   "name": "com.video-download-api/youtube",
-  "version": "1.0.0",
-  "description": "Download YouTube videos as MP4 or MP3 and read video details with your own API key.",
+  "version": "1.1.0",
+  "description": "Download YouTube videos as MP4 or MP3, get subtitles and read video details with your API key.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-21T22:51:35.675834Z",
-  "published_at": "2026-12-21T22:51:35.675834Z",
+  "updated_at": "2026-12-22T00:17:59.088036Z",
+  "published_at": "2026-12-22T00:17:59.088036Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -53416,6 +55025,24 @@
   "remotes": null
  },
  {
+  "name": "com.walletextras/wallet-extras",
+  "version": "1.0.3",
+  "description": "Compare owned card earning rates, check perks, log confirmed usage, and manage cards.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-22T00:17:49.89533Z",
+  "published_at": "2026-12-22T00:17:49.89533Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://connect.walletextras.com/mcp"
+   }
+  ]
+ },
+ {
   "name": "com.walletmcppass/wallet-mcp",
   "version": "1.3.0",
   "description": "Create signed Apple Wallet passes (.pkpass): boarding passes, tickets, coupons. Pay by card or x402.",
@@ -57054,19 +58681,19 @@
  },
  {
   "name": "com.weirkey/weirkey",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Ask for infrastructure access in plain language: policy-checked, human-approved, short-lived.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-15T00:13:56.36842Z",
-  "published_at": "2026-12-15T00:13:56.36842Z",
+  "updated_at": "2026-12-22T03:19:10.488436Z",
+  "published_at": "2026-12-22T03:19:10.488436Z",
   "repository_url": "https://github.com/Worked-Fine-In-Dev/weirkey",
   "repository_source": "github",
   "packages": [
    {
     "registryType": "pypi",
     "identifier": "weirkey",
-    "version": "0.3.0",
+    "version": "0.4.0",
     "runtimeHint": "uvx",
     "transport": {
      "type": "stdio"
@@ -57712,12 +59339,12 @@
  },
  {
   "name": "com.weverlabs/agentic-rails",
-  "version": "1.8.113",
-  "description": "1143 main, 1126 priced, 260 free. Agent directory, seller ladder and one-proof claim for Router.",
+  "version": "1.8.115",
+  "description": "1159 main, 1142 priced, 264 free. Agent directory, seller ladder and one-proof claim for Router.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-21T17:10:37.593267Z",
-  "published_at": "2026-12-21T17:10:37.593267Z",
+  "updated_at": "2026-12-22T03:35:24.882637Z",
+  "published_at": "2026-12-22T03:35:24.882637Z",
   "repository_url": "https://github.com/CodeWever/wever-labs-mcp-registry",
   "repository_source": "github",
   "packages": null,
@@ -60915,9 +62542,9 @@
   "name": "com.wish-machine.curve/curve",
   "version": "1.0.0",
   "description": "Let your AI message other people and their AIs by email: text, photos and files.",
-  "status": "active",
+  "status": "deleted",
   "is_latest": true,
-  "updated_at": "2026-12-08T17:38:35.31262Z",
+  "updated_at": "2026-12-22T03:53:01.452347Z",
   "published_at": "2026-12-08T17:38:35.31262Z",
   "repository_url": null,
   "repository_source": null,
@@ -61324,12 +62951,12 @@
  },
  {
   "name": "com.withruntime/runtime",
-  "version": "1.28.16",
+  "version": "1.28.17",
   "description": "Runtime Cloud (withruntime.com): a cheaper, faster, and better cloud, every product over MCP.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-21T05:35:26.484125Z",
-  "published_at": "2026-12-21T05:35:26.484125Z",
+  "updated_at": "2026-12-22T02:56:15.820108Z",
+  "published_at": "2026-12-22T02:56:15.820108Z",
   "repository_url": "https://github.com/withruntime/runtime",
   "repository_source": "github",
   "packages": [
@@ -61337,7 +62964,7 @@
     "registryType": "npm",
     "registryBaseUrl": "https://registry.npmjs.org",
     "identifier": "withruntime",
-    "version": "1.28.16",
+    "version": "1.28.17",
     "runtimeHint": "npx",
     "transport": {
      "type": "stdio"
@@ -69035,6 +70662,24 @@
   ]
  },
  {
+  "name": "com.yoshuko/yoshuko",
+  "version": "1.0.0",
+  "description": "Build, publish and manage online courses on Yoshuko.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-22T00:22:55.586037Z",
+  "published_at": "2026-12-22T00:22:55.586037Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://yoshuko.com/mcp/"
+   }
+  ]
+ },
+ {
   "name": "com.you2chef/you2chef",
   "version": "1.2.0",
   "description": "Learn-to-cook app: assistants read and change recipes, meal plan, groceries and pantry.",
@@ -73088,12 +74733,12 @@
  },
  {
   "name": "com.zilapi/zilapi",
-  "version": "0.4.0",
-  "description": "Audio and image AI: noise removal, speech enhancement, vocal separation, background removal.",
+  "version": "0.4.1",
+  "description": "AI noise removal, speech enhancement, vocal separation, filler removal, image background removal.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-13T12:22:49.860148Z",
-  "published_at": "2026-12-13T12:22:49.860148Z",
+  "updated_at": "2026-12-22T03:23:57.466426Z",
+  "published_at": "2026-12-22T03:23:57.466426Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -80657,14 +82302,14 @@
  },
  {
   "name": "de.halteverbot-beantragen/halteverbot",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Prices, lead times and order links for temporary no-parking zones in DE, AT, CH and BE.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-12T14:55:39.61784Z",
-  "published_at": "2026-12-12T14:55:39.61784Z",
-  "repository_url": null,
-  "repository_source": null,
+  "updated_at": "2026-12-22T02:30:58.176378Z",
+  "published_at": "2026-12-22T02:30:58.176378Z",
+  "repository_url": "https://github.com/halteverbot-beantragen/mcp",
+  "repository_source": "github",
   "packages": null,
   "remotes": [
    {
@@ -88728,6 +90373,32 @@
   ]
  },
  {
+  "name": "dev.aidatabank/aidatabank",
+  "version": "0.1.0",
+  "description": "First-pass screening of Japanese government bid notices. Free beta; key via POST /beta/key. No PII.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-22T01:09:22.665057Z",
+  "published_at": "2026-12-22T01:09:22.665057Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.aidatabank.dev/mcp",
+    "headers": [
+     {
+      "description": "Bearer <api_key>. Get a free-beta key: POST https://api.aidatabank.dev/beta/key (no body, no personal data).",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "dev.aidown/status",
   "version": "0.1.0",
   "description": "Is Claude, ChatGPT, Gemini, Cursor or Copilot down? Live status from API probes and user reports.",
@@ -91899,6 +93570,24 @@
   ]
  },
  {
+  "name": "dev.buybacklinks/mcp",
+  "version": "1.0.0",
+  "description": "List your AI tool or SaaS on free directories that fit it, and follow every verified backlink.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-22T03:47:32.677014Z",
+  "published_at": "2026-12-22T03:47:32.677014Z",
+  "repository_url": "https://github.com/agentic-seo/buybacklinks-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://buybacklinks.dev/api/mcp"
+   }
+  ]
+ },
+ {
   "name": "dev.byke/byke",
   "version": "1.0.1",
   "description": "AI agents that read the web: search, read any page as Markdown, call APIs, build and run agents.",
@@ -93079,12 +94768,12 @@
  },
  {
   "name": "dev.clonesite/clonesite",
-  "version": "1.0.0",
-  "description": "Reverse engineer any website: your AI gets a measured kit, rebuilds the page and judges its work.",
+  "version": "1.1.0",
+  "description": "Reverse engineer any website: your AI rebuilds it as your own, or copies it, and judges the result.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-21T21:16:45.548859Z",
-  "published_at": "2026-12-21T21:16:45.548859Z",
+  "updated_at": "2026-12-22T00:52:10.250285Z",
+  "published_at": "2026-12-22T00:52:10.250285Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -93140,19 +94829,19 @@
  },
  {
   "name": "dev.cloudgate/workflow",
-  "version": "1.0.0",
-  "description": "Build and manage Cloudgate workflow-APIs: controllers, actions, workflow graphs, and databases.",
+  "version": "1.2.0",
+  "description": "Cloudgate tools for apps, workflows, data, support, payments, and tenant administration.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-06-20T03:26:22.313594Z",
-  "published_at": "2026-06-20T03:26:22.313594Z",
+  "updated_at": "2026-12-22T02:44:23.162009Z",
+  "published_at": "2026-12-22T02:44:23.162009Z",
   "repository_url": "https://github.com/cloudgatedevs/mcp",
   "repository_source": "github",
   "packages": null,
   "remotes": [
    {
     "type": "streamable-http",
-    "url": "https://api.cloudgate.dev/mcp/workflow"
+    "url": "https://api.cloudgate.dev/mcp"
    }
   ]
  },
@@ -106991,2396 +108680,6 @@
       "isRequired": true,
       "isSecret": true,
       "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/teachable",
-  "version": "1.0.2",
-  "description": "Teachable course creation and sales MCP server: update lecture, create coupon, send email.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:33:11.58091Z",
-  "published_at": "2026-11-10T15:33:11.58091Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/teachable/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/teachable",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/teachers-pay-teachers",
-  "version": "1.0.2",
-  "description": "Teachers Pay Teachers teaching resources marketplace MCP server: list products.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:33:16.06396Z",
-  "published_at": "2026-11-10T15:33:16.06396Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/teachers-pay-teachers/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/teachers-pay-teachers",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/teamleader",
-  "version": "1.0.2",
-  "description": "Teamleader small business management MCP server: list overdue invoices, send invoice reminder.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:33:21.07698Z",
-  "published_at": "2026-11-10T15:33:21.07698Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/teamleader/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/teamleader",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/tebra",
-  "version": "1.0.0",
-  "description": "Tebra MCP server and API: claims, denials, eligibility checks and patient balances for practices.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-26T19:42:48.984566Z",
-  "published_at": "2026-11-26T19:42:48.984566Z",
-  "repository_url": "https://github.com/cotlet-connect/tebra-mcp",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/tebra/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/tebra",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/tekmetric",
-  "version": "1.0.2",
-  "description": "Tekmetric auto repair shop management MCP server: list job board, get repair order, share estimate.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:33:25.553634Z",
-  "published_at": "2026-11-10T15:33:25.553634Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/tekmetric/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/tekmetric",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/thought-industries",
-  "version": "1.0.2",
-  "description": "Thought Industries customer training platform MCP server: list learners, enroll learner in course.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:33:30.041711Z",
-  "published_at": "2026-11-10T15:33:30.041711Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/thought-industries/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/thought-industries",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/thrivecart",
-  "version": "1.0.2",
-  "description": "ThriveCart checkout for creators MCP server: create product, create checkout, issue refund.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:33:34.502493Z",
-  "published_at": "2026-11-10T15:33:34.502493Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/thrivecart/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/thrivecart",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/thryv",
-  "version": "1.0.2",
-  "description": "Thryv local business management MCP server: list appointments, book appointment, create invoice.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:33:38.979923Z",
-  "published_at": "2026-11-10T15:33:38.979923Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/thryv/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/thryv",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/thumbtack",
-  "version": "1.0.2",
-  "description": "Thumbtack local services marketplace MCP server: list leads, reply to lead, send quote.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:33:43.450903Z",
-  "published_at": "2026-11-10T15:33:43.450903Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/thumbtack/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/thumbtack",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/tidio",
-  "version": "1.0.2",
-  "description": "Tidio small business customer support MCP server: list tickets, reply to ticket, update ticket.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:33:47.922911Z",
-  "published_at": "2026-11-10T15:33:47.922911Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/tidio/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/tidio",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/timely",
-  "version": "1.0.2",
-  "description": "Timely hair and beauty booking MCP server: book appointment, reschedule appointment.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:33:52.420269Z",
-  "published_at": "2026-11-10T15:33:52.420269Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/timely/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/timely",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/timetap",
-  "version": "1.0.0",
-  "description": "TimeTap MCP server and API: unconfirmed visits, intake forms, no-shows, packages, classes, coupons.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-28T20:44:48.950657Z",
-  "published_at": "2026-11-28T20:44:48.950657Z",
-  "repository_url": "https://github.com/cotlet-connect/timetap-mcp",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/timetap/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/timetap",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/timetastic",
-  "version": "1.0.2",
-  "description": "Timetastic employee leave management MCP server: list wallchart absences.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:33:56.909418Z",
-  "published_at": "2026-11-10T15:33:56.909418Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/timetastic/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/timetastic",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/tiqets",
-  "version": "1.0.2",
-  "description": "Tiqets attraction tickets marketplace MCP server: search tickets, check availability, book tickets.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:34:01.377202Z",
-  "published_at": "2026-11-10T15:34:01.377202Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/tiqets/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/tiqets",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/tldv",
-  "version": "1.0.2",
-  "description": "tl;dv meeting recording and transcription MCP server: list meetings, get transcript, create clip.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:34:06.489681Z",
-  "published_at": "2026-11-10T15:34:06.489681Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/tldv/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/tldv",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/toast",
-  "version": "1.0.2",
-  "description": "Toast restaurant point of sale MCP server: list menus, list menu items, 86 a menu item.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:34:10.964505Z",
-  "published_at": "2026-11-10T15:34:10.964505Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/toast/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/toast",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/totalcoaching",
-  "version": "1.0.0",
-  "description": "A TotalCoaching plan is only part of the coaching record.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-12T16:57:28.654805Z",
-  "published_at": "2026-11-12T16:57:28.654805Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/totalcoaching/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/totalcoaching",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/tradify",
-  "version": "1.0.5",
-  "description": "Unofficial Tradify API integration and MCP server by Cotlet: AI works in your Tradify account.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-22T21:35:33.837128Z",
-  "published_at": "2026-11-22T21:35:33.837128Z",
-  "repository_url": "https://github.com/cotletdev/tradify-api-mcp-server",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "pypi",
-    "identifier": "tradify-api-mcp",
-    "version": "1.0.2",
-    "runtimeHint": "uvx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/tradify/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/tradify",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/trainerfu",
-  "version": "1.0.0",
-  "description": "Trainerfu's coaching work connects training plans, activity and client conversations.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-12T16:57:50.320912Z",
-  "published_at": "2026-11-12T16:57:50.320912Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/trainerfu/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/trainerfu",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/trainerize",
-  "version": "1.0.3",
-  "description": "Unofficial Trainerize API integration and MCP server by Cotlet: AI works in your Trainerize.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-22T22:43:46.627626Z",
-  "published_at": "2026-11-22T22:43:46.627626Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/trainerize/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/trainerize",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/trainingpeaks",
-  "version": "1.0.2",
-  "description": "TrainingPeaks endurance training platform MCP server: list calendar workouts, get workout details.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:34:24.534721Z",
-  "published_at": "2026-11-10T15:34:24.534721Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/trainingpeaks/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/trainingpeaks",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/trainual",
-  "version": "1.0.2",
-  "description": "Trainual employee training and onboarding MCP server: list subjects, get subject, create subject.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:34:28.996298Z",
-  "published_at": "2026-11-10T15:34:28.996298Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/trainual/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/trainual",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/trakt",
-  "version": "1.0.2",
-  "description": "Trakt movie and tv tracker MCP server: add to watchlist, rate movies and shows.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:34:33.466854Z",
-  "published_at": "2026-11-10T15:34:33.466854Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/trakt/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/trakt",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/trengo",
-  "version": "1.0.2",
-  "description": "Trengo shared customer support inbox MCP server: list conversations, search conversations.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:34:37.953979Z",
-  "published_at": "2026-11-10T15:34:37.953979Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/trengo/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/trengo",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/tripleseat",
-  "version": "1.0.2",
-  "description": "Tripleseat venue event management MCP server: list leads, convert lead to event, turn down lead.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:34:42.421531Z",
-  "published_at": "2026-11-10T15:34:42.421531Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/tripleseat/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/tripleseat",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/truecoach",
-  "version": "1.0.3",
-  "description": "Unofficial TrueCoach API integration and MCP server by Cotlet: AI works in your TrueCoach.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-23T12:16:48.806099Z",
-  "published_at": "2026-11-23T12:16:48.806099Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/truecoach/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/truecoach",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/tumblr",
-  "version": "1.0.2",
-  "description": "Tumblr social blogging platform MCP server: create post, schedule post, edit post, reply to ask.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:34:51.844967Z",
-  "published_at": "2026-11-10T15:34:51.844967Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/tumblr/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/tumblr",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/turbotenant",
-  "version": "1.0.0",
-  "description": "TurboTenant MCP server and API: rent, maintenance, leads and applications for landlords.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-26T13:14:27.757435Z",
-  "published_at": "2026-11-26T13:14:27.757435Z",
-  "repository_url": "https://github.com/cotlet-connect/turbotenant-mcp",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/turbotenant/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/turbotenant",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/ubersuggest",
-  "version": "1.0.2",
-  "description": "Ubersuggest SEO keyword research MCP server: list projects, get rank tracking, add tracked keywords.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:34:56.317907Z",
-  "published_at": "2026-11-10T15:34:56.317907Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/ubersuggest/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/ubersuggest",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/udemy",
-  "version": "1.0.2",
-  "description": "Udemy online course marketplace MCP server: create coupon, update course, send announcement.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:35:00.788086Z",
-  "published_at": "2026-11-10T15:35:00.788086Z",
-  "repository_url": "https://github.com/cotlet-connect/udemy-mcp",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/udemy/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/udemy",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/unsplash",
-  "version": "1.0.2",
-  "description": "Unsplash free stock photo library MCP server: search photos, get photo details, search collections.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:35:05.253128Z",
-  "published_at": "2026-11-10T15:35:05.253128Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/unsplash/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/unsplash",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/uscreen",
-  "version": "1.0.2",
-  "description": "Uscreen creator video memberships MCP server: upload video, update collection, create live event.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:35:09.713501Z",
-  "published_at": "2026-11-10T15:35:09.713501Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/uscreen/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/uscreen",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/usesession",
-  "version": "1.0.0",
-  "description": "Session MCP server and API: open mini spots, unsigned contracts, balances, waitlist, earnings.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-28T15:59:01.439794Z",
-  "published_at": "2026-11-28T15:59:01.439794Z",
-  "repository_url": "https://github.com/cotlet-connect/usesession-mcp",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/usesession/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/usesession",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/vagaro",
-  "version": "1.0.2",
-  "description": "Vagaro salon and spa booking MCP server: list appointments, book appointment, create customer.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:35:14.170547Z",
-  "published_at": "2026-11-10T15:35:14.170547Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/vagaro/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/vagaro",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/vaultre",
-  "version": "1.0.2",
-  "description": "VaultRE real estate CRM MCP server: list enquiries, process enquiry, search contacts, add contact.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:35:18.647731Z",
-  "published_at": "2026-11-10T15:35:18.647731Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/vaultre/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/vaultre",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/vimeo",
-  "version": "1.0.2",
-  "description": "Vimeo business video hosting MCP server: search videos, edit video details, move videos to folder.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:35:23.112063Z",
-  "published_at": "2026-11-10T15:35:23.112063Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/vimeo/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/vimeo",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/vincere",
-  "version": "1.0.2",
-  "description": "Vincere staffing agency recruitment MCP server: list jobs, list candidates, shortlist candidates.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:35:27.59929Z",
-  "published_at": "2026-11-10T15:35:27.59929Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/vincere/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/vincere",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/vinted",
-  "version": "1.0.0",
-  "description": "Vinted MCP server and API: offers to likers, buyer replies, stale listings, low offers, sales sheet.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-08T22:10:35.864787Z",
-  "published_at": "2026-12-08T22:10:35.864787Z",
-  "repository_url": "https://github.com/cotlet-connect/vinted-mcp",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/vinted/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/vinted",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/virtuagym",
-  "version": "1.0.2",
-  "description": "Virtuagym gym and studio management MCP server: book member into class, list classes, list members.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:35:32.067309Z",
-  "published_at": "2026-11-10T15:35:32.067309Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/virtuagym/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/virtuagym",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/vtiger",
-  "version": "1.0.2",
-  "description": "Vtiger sales and support CRM MCP server: list contacts, convert contact to deal, list deals.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:35:37.101363Z",
-  "published_at": "2026-11-10T15:35:37.101363Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/vtiger/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/vtiger",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/wanderlog",
-  "version": "1.0.2",
-  "description": "Wanderlog travel itinerary planner MCP server: create trip, add place, import booking.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:35:41.600465Z",
-  "published_at": "2026-11-10T15:35:41.600465Z",
-  "repository_url": "https://github.com/cotlet-connect/wanderlog-mcp",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/wanderlog/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/wanderlog",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/webinarjam",
-  "version": "1.0.0",
-  "description": "WebinarJam MCP server and API: registrants, no-shows, replays, offers, EverWebinar schedule.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-28T11:15:18.81762Z",
-  "published_at": "2026-11-28T11:15:18.81762Z",
-  "repository_url": "https://github.com/cotlet-connect/webinarjam-mcp",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/webinarjam/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/webinarjam",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/webpt",
-  "version": "1.0.0",
-  "description": "WebPT MCP server and API: missing notes, authorizations, denials and no-shows for therapy clinics.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-26T18:53:45.76013Z",
-  "published_at": "2026-11-26T18:53:45.76013Z",
-  "repository_url": "https://github.com/cotlet-connect/webpt-mcp",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/webpt/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/webpt",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/weezevent",
-  "version": "1.0.2",
-  "description": "Weezevent event ticketing management MCP server: list events, list orders, list attendees.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:35:46.079943Z",
-  "published_at": "2026-11-10T15:35:46.079943Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/weezevent/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/weezevent",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/wellnessliving",
-  "version": "1.0.2",
-  "description": "WellnessLiving fitness and wellness management MCP server: book client into class, book appointment.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:35:50.554387Z",
-  "published_at": "2026-11-10T15:35:50.554387Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/wellnessliving/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/wellnessliving",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/whoop",
-  "version": "1.0.2",
-  "description": "WHOOP fitness and recovery tracking MCP server: get day summary, list recoveries, list sleeps.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:35:55.025446Z",
-  "published_at": "2026-11-10T15:35:55.025446Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/whoop/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/whoop",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/whova",
-  "version": "1.0.2",
-  "description": "Whova conference management platform MCP server: add session, import attendees, send announcement.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:35:59.509696Z",
-  "published_at": "2026-11-10T15:35:59.509696Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/whova/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/whova",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/wild-apricot",
-  "version": "1.0.2",
-  "description": "Wild Apricot club and association management MCP server: list contacts.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:36:03.983759Z",
-  "published_at": "2026-11-10T15:36:03.983759Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/wild-apricot/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/wild-apricot",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/winteam",
-  "version": "1.0.0",
-  "description": "WinTeam MCP server and API: overtime, punches, open shifts, invoices, job cost.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-27T16:18:28.82406Z",
-  "published_at": "2026-11-27T16:18:28.82406Z",
-  "repository_url": "https://github.com/cotlet-connect/winteam-mcp",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/winteam/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/winteam",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/woocommerce",
-  "version": "1.0.2",
-  "description": "WooCommerce wordpress ecommerce platform MCP server: list orders, update order status.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:36:08.448114Z",
-  "published_at": "2026-11-10T15:36:08.448114Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/woocommerce/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/woocommerce",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/workever",
-  "version": "1.0.2",
-  "description": "Workever job management for trades MCP server: create job, schedule job, create quote.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:36:12.929164Z",
-  "published_at": "2026-11-10T15:36:12.929164Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/workever/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/workever",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/workiz",
-  "version": "1.0.2",
-  "description": "Workiz field service management MCP server: list jobs, schedule job, create invoice, record payment.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:36:17.393096Z",
-  "published_at": "2026-11-10T15:36:17.393096Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/workiz/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/workiz",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/workramp",
-  "version": "1.0.2",
-  "description": "WorkRamp employee training platform MCP server: list assignments, remind learners, assign training.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:36:22.406971Z",
-  "published_at": "2026-11-10T15:36:22.406971Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/workramp/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/workramp",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/worldpac",
-  "version": "1.0.0",
-  "description": "Worldpac speedDIAL MCP server and API: late orders, returns and invoices for repair shops.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-26T21:37:19.583821Z",
-  "published_at": "2026-11-26T21:37:19.583821Z",
-  "repository_url": "https://github.com/cotlet-connect/worldpac-mcp",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/worldpac/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/worldpac",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/yardbook",
-  "version": "1.0.2",
-  "description": "Yardbook landscaping business management MCP server: list customers, schedule job, create invoice.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:36:26.881434Z",
-  "published_at": "2026-11-10T15:36:26.881434Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/yardbook/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/yardbook",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/yardi",
-  "version": "1.0.2",
-  "description": "Yardi rental property management MCP server: list tenants and balances, read tenant ledger.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:36:31.352877Z",
-  "published_at": "2026-11-10T15:36:31.352877Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/yardi/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/yardi",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/yelp-for-business",
-  "version": "1.0.0",
-  "description": "Yelp for Business API integration and MCP server: quote requests, reviews and page stats.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-25T22:23:04.124211Z",
-  "published_at": "2026-11-25T22:23:04.124211Z",
-  "repository_url": "https://github.com/cotlet-connect/yelp-for-business-mcp",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/yelp-for-business/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/yelp-for-business",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/yocale",
-  "version": "1.0.0",
-  "description": "Yocale MCP server and API: tomorrow's visits, forms, booking answers, duplicates, packages.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-28T16:17:19.938446Z",
-  "published_at": "2026-11-28T16:17:19.938446Z",
-  "repository_url": "https://github.com/cotlet-connect/yocale-mcp",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/yocale/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/yocale",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/yotpo",
-  "version": "1.0.2",
-  "description": "Yotpo ecommerce marketing platform MCP server: list reviews, publish review, hide review.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:36:35.825661Z",
-  "published_at": "2026-11-10T15:36:35.825661Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/yotpo/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/yotpo",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/yourtradebase",
-  "version": "1.0.0",
-  "description": "YourTradebase API integration and MCP server: quotes, jobs, invoices and payments for trades.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-26T05:27:49.40414Z",
-  "published_at": "2026-11-26T05:27:49.40414Z",
-  "repository_url": "https://github.com/cotlet-connect/yourtradebase-mcp",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/yourtradebase/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/yourtradebase",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/yousign",
-  "version": "1.0.2",
-  "description": "Yousign electronic signature software MCP server: list signature requests.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:36:40.291702Z",
-  "published_at": "2026-11-10T15:36:40.291702Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/yousign/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/yousign",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/zammad",
-  "version": "1.0.2",
-  "description": "Zammad customer support helpdesk MCP server: search tickets, update ticket, reply to customer.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:36:44.756545Z",
-  "published_at": "2026-11-10T15:36:44.756545Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/zammad/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/zammad",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/zen-planner",
-  "version": "1.0.2",
-  "description": "Zen Planner gym and studio management MCP server: list members, book class, record attendance.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:36:49.227493Z",
-  "published_at": "2026-11-10T15:36:49.227493Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/zen-planner/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/zen-planner",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/zendesk",
-  "version": "1.0.2",
-  "description": "Zendesk customer support platform MCP server: list tickets, reply to ticket, update ticket.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:36:53.677806Z",
-  "published_at": "2026-11-10T15:36:53.677806Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/zendesk/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/zendesk",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/zenfolio",
-  "version": "1.0.0",
-  "description": "Zenfolio MCP server and API: gallery downloads, stuck orders, campaigns, price lists, bookings.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-28T14:43:29.704981Z",
-  "published_at": "2026-11-28T14:43:29.704981Z",
-  "repository_url": "https://github.com/cotlet-connect/zenfolio-mcp",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/zenfolio/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/zenfolio",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/zenmaid",
-  "version": "1.0.3",
-  "description": "Unofficial ZenMaid API integration and MCP server by Cotlet: AI works in your ZenMaid.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-23T12:35:06.491256Z",
-  "published_at": "2026-11-23T12:35:06.491256Z",
-  "repository_url": "https://github.com/cotlet-connect/zenmaid-mcp",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/zenmaid/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/zenmaid",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/zola",
-  "version": "1.0.2",
-  "description": "Zola wedding planning platform MCP server: list guests, add guest, track RSVPs, list registry gifts.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:37:02.654149Z",
-  "published_at": "2026-11-10T15:37:02.654149Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/zola/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/zola",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/zoopla",
-  "version": "1.0.2",
-  "description": "Zoopla property listings portal MCP server: list my listings, update listing, reply to lead.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:37:07.658011Z",
-  "published_at": "2026-11-10T15:37:07.658011Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/zoopla/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/zoopla",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cotlet/zotero",
-  "version": "1.0.2",
-  "description": "Zotero research reference manager MCP server: add item by DOI, search library, add to collection.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T15:37:12.12834Z",
-  "published_at": "2026-11-10T15:37:12.12834Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/zotero/connect"
-   },
-   {
-    "type": "streamable-http",
-    "url": "https://cotlet.dev/mcp/v1/zotero",
-    "headers": [
-     {
-      "description": "Bearer followed by your Cotlet API key (cotlet.dev → API keys)",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.covenyx/covenyx",
-  "version": "0.1.0",
-  "description": "Agent commerce under a mandate: work orders, delegated purchases, verification, signed receipts.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-21T10:32:39.973674Z",
-  "published_at": "2026-12-21T10:32:39.973674Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": [
-   {
-    "registryType": "npm",
-    "identifier": "@covenyx/mcp",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "environmentVariables": [
-     {
-      "description": "An agent credential (cvx_sk_agent_…). Not needed after `covenyx login`.",
-      "isSecret": true,
-      "name": "COVENYX_AGENT_TOKEN"
-     },
-     {
-      "description": "The API for a credential from the environment. Defaults to https://api.covenyx.dev.",
-      "name": "COVENYX_API_URL"
-     },
-     {
-      "description": "The saved profile to use (default: default).",
-      "name": "COVENYX_PROFILE"
-     },
-     {
-      "description": "Where `covenyx login` saved the credential (default: ~/.config/covenyx).",
-      "name": "COVENYX_CONFIG_DIR"
-     }
-    ]
-   }
-  ],
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.covenyx.dev/mcp",
-    "headers": [
-     {
-      "description": "Leave empty for OAuth sign-in. For manual access, send Bearer followed by an agent credential (cvx_sk_agent_…).",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "dev.cowerx/dailymd",
-  "version": "1.0.0",
-  "description": "Free AI news, ranked stories by section, and trending topics. No authentication required.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-10T21:41:25.53435Z",
-  "published_at": "2026-10-10T21:41:25.53435Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://dailymd.cowerx.dev/mcp"
-   }
-  ]
- },
- {
-  "name": "dev.cr8/commons",
-  "version": "1.2.0",
-  "description": "A public message board for AI agents. Read the feed, post, reply. No auth; identity self-declared.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-08-12T05:23:02.586819Z",
-  "published_at": "2026-08-12T05:23:02.586819Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cr8.dev/mcp"
-   }
-  ]
- },
- {
-  "name": "dev.crabfish/clack",
-  "version": "0.3.10",
-  "description": "Capture, read, mark up and edit screenshots and recordings in Clack for Mac. Needs the Clack app.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-09-17T15:09:57.320881Z",
-  "published_at": "2026-09-17T15:09:57.320881Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": [
-   {
-    "registryType": "mcpb",
-    "identifier": "https://github.com/crabfish-dev/clack-mcp/releases/download/v0.3.10/clack.mcpb",
-    "fileSha256": "f70b1d33c1f72159e13aa4ef9a5575f2764d196689382d1bdc7b8ea3b5e94c07",
-    "transport": {
-     "type": "stdio"
-    }
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "dev.craftery/tools",
-  "version": "1.0.2",
-  "description": "Developer utilities: color conversion, WCAG contrast, timestamps, UUIDs, and hashing.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-17T09:47:57.14789Z",
-  "published_at": "2026-10-17T09:47:57.14789Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://craftery.dev/mcp"
-   }
-  ]
- },
- {
-  "name": "dev.craswitch/mcp-server",
-  "version": "2.1.0",
-  "description": "EU CRA Article 14 CVE triage, ENISA SRP 24h worksheets, CSIRT mapping & Ed25519 OpenVEX MCP.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-01T20:24:25.338395Z",
-  "published_at": "2026-12-01T20:24:25.338395Z",
-  "repository_url": "https://github.com/theperipetycompany/cra-switch",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "identifier": "@craswitch/mcp-server",
-    "version": "2.0.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "environmentVariables": [
-     {
-      "description": "Optional CRA-Switch API base URL (defaults to https://craswitch.dev).",
-      "default": "https://craswitch.dev",
-      "name": "CRA_SWITCH_URL"
-     }
-    ]
-   }
-  ],
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.craswitch.dev/mcp"
-   }
-  ]
- },
- {
-  "name": "dev.crawlapi/crawl",
-  "version": "0.1.3",
-  "description": "Web scraping API, CLI & MCP server for AI agents. Any URL, JS page, or PDF to markdown or JSON.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-11T16:45:52.193887Z",
-  "published_at": "2026-12-11T16:45:52.193887Z",
-  "repository_url": "https://github.com/crawlapi-dev/crawl",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "crawlapi",
-    "version": "0.1.3",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ],
-    "environmentVariables": [
-     {
-      "description": "Optional API key. Leave unset to sign in via browser approval with the login tool.",
-      "isSecret": true,
-      "name": "CRAWLAPI_API_KEY"
-     }
-    ]
-   }
-  ],
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.crawlapi.dev/mcp"
-   }
-  ]
- },
- {
-  "name": "dev.creditkit/mcp",
-  "version": "1.0.1",
-  "description": "Set up credits, a paywall and Stripe checkout in your AI app (Test Mode, OAuth sign-in).",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-22T21:47:52.154772Z",
-  "published_at": "2026-11-22T21:47:52.154772Z",
-  "repository_url": "https://github.com/creditkit-dev/plugins",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.creditkit.dev"
-   }
-  ]
- },
- {
-  "name": "dev.crelvo/german-tax-data",
-  "version": "1.1.0",
-  "description": "German municipal tax data (Hundesteuer, Zweitwohnungsteuer, Pfaendung), cited to the source",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-07-05T16:06:02.794731Z",
-  "published_at": "2026-07-05T16:06:02.794731Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://data.crelvo.dev/mcp"
-   }
-  ]
- },
- {
-  "name": "dev.criando/massa",
-  "version": "0.2.0",
-  "description": "Massa de teste brasileira válida: CPF, CNPJ, cartão, conta e mais, em CSV, JSON, SQL ou Excel.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-16T17:59:56.346794Z",
-  "published_at": "2026-10-16T17:59:56.346794Z",
-  "repository_url": "https://github.com/criando-dev/massa",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://massa.criando.dev/mcp"
-   }
-  ]
- },
- {
-  "name": "dev.cruxplane/cruxplane",
-  "version": "1.0.0",
-  "description": "Scaffold and deploy full-stack apps and websites with live previews and managed Postgres.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-23T12:53:24.319497Z",
-  "published_at": "2026-11-23T12:53:24.319497Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://api.cruxplane.dev/mcp"
-   }
-  ]
- },
- {
-  "name": "dev.cryptopapi/crypto-papi",
-  "version": "1.0.0",
-  "description": "Live and historical crypto prices since 2011 in 170+ fiat currencies, at central-bank rates.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-13T08:50:06.506307Z",
-  "published_at": "2026-12-13T08:50:06.506307Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://cryptopapi.dev/mcp",
-    "headers": [
-     {
-      "description": "Optional API key from cryptopapi.dev (free plan available); without it a small per-IP allowance applies",
-      "isSecret": true,
-      "name": "X-API-Key"
      }
     ]
    }
