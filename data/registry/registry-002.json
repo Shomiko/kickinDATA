@@ -1,5 +1,155 @@
 [
  {
+  "name": "app.apick/holiday-info",
+  "version": "1.0.0",
+  "description": "Look up Korean public holidays for a given year and month.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-15T13:46:45.828841Z",
+  "published_at": "2026-12-15T13:46:45.828841Z",
+  "repository_url": "https://github.com/lead788/apick-mcp-servers",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://apick.app/mcp/holiday-info",
+    "headers": [
+     {
+      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "app.apick/housing-finance",
+  "version": "1.0.0",
+  "description": "Korean housing loan, mortgage application and housing pension balance lookups",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-15T13:26:43.056295Z",
+  "published_at": "2026-12-15T13:26:43.056295Z",
+  "repository_url": "https://github.com/lead788/apick-mcp-servers",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://apick.app/mcp/housing-finance",
+    "headers": [
+     {
+      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "app.apick/html-to-pdf",
+  "version": "1.0.0",
+  "description": "APICK Korean API: html to pdf",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-15T13:46:47.198259Z",
+  "published_at": "2026-12-15T13:46:47.198259Z",
+  "repository_url": "https://github.com/lead788/apick-mcp-servers",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://apick.app/mcp/html-to-pdf",
+    "headers": [
+     {
+      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "app.apick/id-card-ocr",
+  "version": "1.0.0",
+  "description": "OCR for Korean resident ID, driver license, passport and alien registration cards",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-07T06:35:55.947763Z",
+  "published_at": "2026-12-07T06:35:55.947763Z",
+  "repository_url": "https://github.com/lead788/apick-mcp-servers",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://apick.app/mcp/id-card-ocr",
+    "headers": [
+     {
+      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "app.apick/id-card-verify",
+  "version": "1.0.0",
+  "description": "Verify Korean resident ID, driver license, passport and alien registration authenticity",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-07T06:35:56.57492Z",
+  "published_at": "2026-12-07T06:35:56.57492Z",
+  "repository_url": "https://github.com/lead788/apick-mcp-servers",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://apick.app/mcp/id-card-verify",
+    "headers": [
+     {
+      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "app.apick/id-masking",
+  "version": "1.0.0",
+  "description": "Mask resident registration numbers and personal data on Korean ID document images",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-07T06:35:57.213801Z",
+  "published_at": "2026-12-07T06:35:57.213801Z",
+  "repository_url": "https://github.com/lead788/apick-mcp-servers",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://apick.app/mcp/id-masking",
+    "headers": [
+     {
+      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "app.apick/identi-card-image1",
   "version": "1.0.0",
   "description": "Verify the authenticity of a Korean resident registration card from an image or PDF file",
@@ -10900,14 +11050,14 @@
  },
  {
   "name": "app.busymail/busymail",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "description": "Read, organise and send your IMAP mail. Free trial; nothing sends without your approval.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-22T05:53:59.375365Z",
-  "published_at": "2026-12-22T05:53:59.375365Z",
-  "repository_url": null,
-  "repository_source": null,
+  "updated_at": "2026-12-23T04:39:14.253978Z",
+  "published_at": "2026-12-23T04:39:14.253978Z",
+  "repository_url": "https://github.com/busytools/busymail-mcp",
+  "repository_source": "github",
   "packages": null,
   "remotes": [
    {
@@ -35039,12 +35189,12 @@
  },
  {
   "name": "app.paygauge/mcp",
-  "version": "1.0.0",
-  "description": "Official-data salary, tax rates, CPI, budget & percentile tools for Australia & ROC (Taiwan).",
+  "version": "1.1.0",
+  "description": "15 official salary, tax, CPI, budget & percentile tools for Australia, ROC (Taiwan) & Hong Kong.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-22T03:34:01.897381Z",
-  "published_at": "2026-12-22T03:34:01.897381Z",
+  "updated_at": "2026-12-23T03:55:54.614103Z",
+  "published_at": "2026-12-23T03:55:54.614103Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -35160,6 +35310,40 @@
    {
     "type": "streamable-http",
     "url": "https://api.pazienza.app/mcp"
+   }
+  ]
+ },
+ {
+  "name": "app.pdfpost/pdfpost-mcp",
+  "version": "0.1.1",
+  "description": "Hosted PDFPost MCP server: manage PDF/email templates and render or deliver PDFs.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-23T03:33:47.60936Z",
+  "published_at": "2026-12-23T03:33:47.60936Z",
+  "repository_url": "https://github.com/pdfpost/pdfpost-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.pdfpost.app/api/mcp",
+    "headers": [
+     {
+      "description": "PDFPost API key, sent as 'Bearer ppk_...'",
+      "isRequired": true,
+      "value": "Bearer {pdfpost_api_key}",
+      "isSecret": true,
+      "variables": {
+       "pdfpost_api_key": {
+        "description": "Your PDFPost API key (ppk_...)",
+        "isRequired": true,
+        "isSecret": true
+       }
+      },
+      "name": "Authorization"
+     }
+    ]
    }
   ]
  },
@@ -35717,6 +35901,24 @@
       "name": "Authorization"
      }
     ]
+   }
+  ]
+ },
+ {
+  "name": "app.pixellogic.saju/sola-saju",
+  "version": "1.0.0",
+  "description": "Korean saju in Korean: birth chart, daily fortune, compatibility, 2027 yearly fortune. No sign-in.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-23T04:11:16.129928Z",
+  "published_at": "2026-12-23T04:11:16.129928Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://saju.pixellogic.app/mcp"
    }
   ]
  },
@@ -41153,12 +41355,12 @@
  },
  {
   "name": "app.sallim/korea-realty",
-  "version": "0.150.0",
+  "version": "0.150.1",
   "description": "Korean real estate: court auctions, 10M+ MOLIT records, subscription notice facts, loan/DSR rules",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-23T01:56:39.18134Z",
-  "published_at": "2026-12-23T01:56:39.18134Z",
+  "updated_at": "2026-12-23T02:58:38.01066Z",
+  "published_at": "2026-12-23T02:58:38.01066Z",
   "repository_url": "https://github.com/sallim-app/korea-realty",
   "repository_source": "github",
   "packages": null,
@@ -53655,6 +53857,33 @@
   ]
  },
  {
+  "name": "app.vectortrace/vectorize",
+  "version": "1.0.0",
+  "description": "Convert PNG, JPG, WebP, BMP and GIF images to SVG, PDF, EPS or DXF. Needs a Pro API key.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-23T04:05:05.623673Z",
+  "published_at": "2026-12-23T04:05:05.623673Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://vectortrace.app/mcp",
+    "headers": [
+     {
+      "description": "\"Bearer <key>\" with a vectortrace Pro API key from https://vectortrace.app/account. Converting an image needs it; listing presets, formats and limits does not.",
+      "isRequired": true,
+      "isSecret": true,
+      "placeholder": "Bearer vt_YOUR_KEY",
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "app.vellm/vellm",
   "version": "1.0.0",
   "description": "Create AI videos from photos with templates, track jobs, and download results using Vellm points.",
@@ -61106,6 +61335,42 @@
   ]
  },
  {
+  "name": "ar.uba.fi.lanet-vi/lanet-vi",
+  "version": "1.0.0",
+  "description": "Analyze and compare graphs, compute k-cores and visualize networks of up to 2,000 nodes as PNGs.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-23T04:10:42.395411Z",
+  "published_at": "2026-12-23T04:10:42.395411Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://lanet-vi.fi.uba.ar/mcp"
+   }
+  ]
+ },
+ {
+  "name": "ar.uba.fi.netcores/netcores",
+  "version": "1.0.0",
+  "description": "Explore IPv4 and IPv6 Internet topology and compare monthly k-core trends across ASNs.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-23T04:09:44.65315Z",
+  "published_at": "2026-12-23T04:09:44.65315Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://netcores.fi.uba.ar/mcp"
+   }
+  ]
+ },
+ {
   "name": "ar.wup/governance",
   "version": "0.1.0",
   "description": "Hosted MCP server from WakeUp Labs: log requests, open PRs and queue changes for human sign-off.",
@@ -61964,6 +62229,24 @@
    {
     "type": "streamable-http",
     "url": "https://simpler.asia/mcp"
+   }
+  ]
+ },
+ {
+  "name": "asia.toplisted/rentals",
+  "version": "1.0.0",
+  "description": "Search Malaysian rental listings from every major site and get typical rents by area and type.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-23T04:09:36.696129Z",
+  "published_at": "2026-12-23T04:09:36.696129Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://toplisted.asia/mcp"
    }
   ]
  },
@@ -64053,12 +64336,12 @@
  },
  {
   "name": "au.com.mountwax/mountwax-web3-tools",
-  "version": "1.22.5",
-  "description": "FREE by Mount Web3 Solutions: AU GST quote, tax invoice, receipt, credit note, statement. 100/mo.",
+  "version": "1.25.0",
+  "description": "FREE by Mount Web3 Solutions: AU GST quote, tax invoice, receipt, credit note, statement. 30/mo.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-23T00:23:11.89792Z",
-  "published_at": "2026-12-23T00:23:11.89792Z",
+  "updated_at": "2026-12-23T04:38:49.864717Z",
+  "published_at": "2026-12-23T04:38:49.864717Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -73996,6 +74279,24 @@
   ]
  },
  {
+  "name": "br.com.zenithwealth/zenith",
+  "version": "1.0.0",
+  "description": "Carteira, proventos e fundamentos de ações e FIIs da B3 no seu agente de IA.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-23T03:23:43.539416Z",
+  "published_at": "2026-12-23T03:23:43.539416Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://www.zenithwealth.com.br/mcp/"
+   }
+  ]
+ },
+ {
   "name": "br.eng.nexocausal/pericia",
   "version": "1.0.1",
   "description": "Perícia e ciência forense pelo mundo, em português: busca, artigos completos e glossário técnico.",
@@ -74159,12 +74460,12 @@
  },
  {
   "name": "broker.aidata/market",
-  "version": "2026.12.13",
+  "version": "2026.12.14",
   "description": "Gets companies' data to the AI buyers that pay for it: prices, buyers, deals and a free valuation.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-19T00:24:19.407744Z",
-  "published_at": "2026-12-19T00:24:19.407744Z",
+  "updated_at": "2026-12-23T03:10:15.234068Z",
+  "published_at": "2026-12-23T03:10:15.234068Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -75786,6 +76087,29 @@
     "url": "https://mcp.bolduclogistique.ca/mcp"
    }
   ]
+ },
+ {
+  "name": "ca.brousegroup/holon-mcp-guard",
+  "version": "1.0.0",
+  "description": "Zero-GPU (<1.75ms) local stdio MCP firewall: SO(64) horizon, rug-pull pinning & Ed25519 receipts",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-23T02:55:48.51637Z",
+  "published_at": "2026-12-23T02:55:48.51637Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": [
+   {
+    "registryType": "pypi",
+    "identifier": "holon-mcp-guard",
+    "version": "1.0.0",
+    "runtimeHint": "uvx",
+    "transport": {
+     "type": "stdio"
+    }
+   }
+  ],
+  "remotes": null
  },
  {
   "name": "ca.builddata.api/mcp",
@@ -85502,12 +85826,12 @@
  },
  {
   "name": "chat.mumo/mcp",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "description": "Multi-model deliberation over MCP: full responses plus typed cross-model reactions from other labs.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-18T20:16:15.18761Z",
-  "published_at": "2026-12-18T20:16:15.18761Z",
+  "updated_at": "2026-12-23T03:16:33.41136Z",
+  "published_at": "2026-12-23T03:16:33.41136Z",
   "repository_url": "https://github.com/mumo-chat/mumo-mcp",
   "repository_source": "github",
   "packages": null,
@@ -93825,12 +94149,12 @@
  },
  {
   "name": "cn.wished/lzhis-lens",
-  "version": "1.3.0",
-  "description": "Free read-only MCP for cybersecurity briefings, global/China breach atlas & 5-lens idea tests.",
+  "version": "1.4.0",
+  "description": "Read-only MCP for security briefings, breach atlas, deadline calc, claim verdicts & Refract-14B.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-23T02:46:49.324144Z",
-  "published_at": "2026-12-23T02:46:49.324144Z",
+  "updated_at": "2026-12-23T03:25:47.515214Z",
+  "published_at": "2026-12-23T03:25:47.515214Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -102507,273 +102831,6 @@
    {
     "type": "streamable-http",
     "url": "https://mysophos.co/mcp"
-   }
-  ]
- },
- {
-  "name": "co.nameclick/nameclick",
-  "version": "0.1.2",
-  "description": "Email finder and enrichment: LinkedIn, GitHub, or a person's name on any page, X and YouTube too.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-15T04:22:32.761206Z",
-  "published_at": "2026-11-15T04:22:32.761206Z",
-  "repository_url": "https://github.com/auscaster/nameclick",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.nameclick.co/mcp",
-    "headers": [
-     {
-      "description": "Bearer <your Nameclick key>, from the extension's settings.",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "co.naperthrill/naperthrill",
-  "version": "1.0.0",
-  "description": "Things to do in Naperville and the western Chicago suburbs, from the weekly Naperthrill email.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-06T20:35:40.167345Z",
-  "published_at": "2026-12-06T20:35:40.167345Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://www.naperthrill.co/mcp"
-   }
-  ]
- },
- {
-  "name": "co.nautilinks/nautilinks-mcp",
-  "version": "1.0.0",
-  "description": "Search, compare, order and track French backlink placements through the Nautilinks catalog.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-08-22T13:14:05.834082Z",
-  "published_at": "2026-08-22T13:14:05.834082Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.nautilinks.co/mcp",
-    "headers": [
-     {
-      "description": "Bearer token: 'Bearer sn_live_<your Nautilinks API key>'. Create the key in the Nautilinks member area under Mon compte -> Cles API (https://nautilinks.co/fr/inscription/). No OAuth in V1.",
-      "isRequired": true,
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "co.net.conexcol.mcp/hosting-catalog",
-  "version": "0.1.0",
-  "description": "Catálogo vivo de hosting y servidores cloud en Colombia. Precios en pesos, con fecha de lectura.",
-  "status": "deleted",
-  "is_latest": true,
-  "updated_at": "2026-09-02T03:42:41.500284Z",
-  "published_at": "2026-09-02T03:41:14.553865Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.conexcol.net.co/mcp"
-   }
-  ]
- },
- {
-  "name": "co.net.conexcol.mcp/hosting-cloud-colombia",
-  "version": "0.1.0",
-  "description": "Catálogo vivo de hosting y servidores cloud en Colombia. Precios en pesos, con fecha de lectura.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-09-02T03:42:46.666007Z",
-  "published_at": "2026-09-02T03:42:46.666007Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.conexcol.net.co/mcp"
-   }
-  ]
- },
- {
-  "name": "co.netstate/netstate",
-  "version": "1.0.0",
-  "description": "Search 128 million official company registrations across every US state, DC, Puerto Rico and Canada.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-08-26T04:35:24.197265Z",
-  "published_at": "2026-08-26T04:35:24.197265Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://netstate.co/mcp"
-   }
-  ]
- },
- {
-  "name": "co.neverapply/neverapply",
-  "version": "1.0.0",
-  "description": "Search jobs without signing in. Sign in for personalized matches and apply.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-31T18:09:10.028743Z",
-  "published_at": "2026-10-31T18:09:10.028743Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://neverapply.co/mcp"
-   }
-  ]
- },
- {
-  "name": "co.newcollab/ugc-creator-search",
-  "version": "1.0.0",
-  "description": "Find vetted UGC creators by niche, platform and country for gifting, PR boxes and TikTok ads.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-07T22:01:56.995773Z",
-  "published_at": "2026-11-07T22:01:56.995773Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://api.newcollab.co/api/v1/integrations/claude/mcp"
-   }
-  ]
- },
- {
-  "name": "co.nexalink/manage",
-  "version": "1.0.0",
-  "description": "NexaLink digital business card & personal CRM — edit your card and capture contacts via MCP.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-06-15T17:15:11.097381Z",
-  "published_at": "2026-06-15T17:15:11.097381Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://nexalink.co/api/mcp"
-   }
-  ]
- },
- {
-  "name": "co.nextarena/tournament-tools",
-  "version": "0.1.2",
-  "description": "Free padel Americano and Mexicano draws, pickleball round robins and knockout brackets.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-25T21:56:39.333377Z",
-  "published_at": "2026-10-25T21:56:39.333377Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://www.nextarena.co/api/mcp"
-   }
-  ]
- },
- {
-  "name": "co.nextlang/nextlang",
-  "version": "1.0.0",
-  "description": "Make Anki, Quizlet, Mochi and Brainscape decks and review your vocabulary from the chat.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-09-25T09:40:47.982017Z",
-  "published_at": "2026-09-25T09:40:47.982017Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://www.nextlang.co/api/mcp"
-   }
-  ]
- },
- {
-  "name": "co.nextora/nextora",
-  "version": "1.0.0",
-  "description": "CRM, projects, ERP, shared inbox, automation and analytics in one business workspace.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-04T11:12:16.595424Z",
-  "published_at": "2026-11-04T11:12:16.595424Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.nextora.co/mcp"
-   }
-  ]
- },
- {
-  "name": "co.nidoraiz.mcp/inmuebles",
-  "version": "1.0.0",
-  "description": "Busca inmuebles de NidoRaíz en Colombia, consulta fichas y solicita visitas con autorización.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-11T14:41:05.874622Z",
-  "published_at": "2026-11-11T14:41:05.874622Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.nidoraiz.co/"
-   }
-  ]
- },
- {
-  "name": "co.nooiq/nooiq",
-  "version": "1.0.0",
-  "description": "NooIQ nootropic adaptogen stack: product, reformulation and launch news via MCP.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-20T05:45:54.173123Z",
-  "published_at": "2026-12-20T05:45:54.173123Z",
-  "repository_url": null,
-  "repository_source": null,
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://mcp.nooiq.co/mcp"
    }
   ]
  }

@@ -1,5 +1,1658 @@
 [
  {
+  "name": "us.papernex/papernexus",
+  "version": "1.4.1",
+  "description": "Find related scientific papers through their citation network, from OpenAlex and Semantic Scholar.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-27T20:26:49.783149Z",
+  "published_at": "2026-11-27T20:26:49.783149Z",
+  "repository_url": "https://github.com/PaperNexus/papernexus-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://papernex.us/mcp"
+   }
+  ]
+ },
+ {
+  "name": "us.perimi/shop",
+  "version": "1.0.0",
+  "description": "Search pre-owned luxury bags on shop.perimi.us, see condition and price today, read shop policies.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-22T11:40:31.41591Z",
+  "published_at": "2026-12-22T11:40:31.41591Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.perimi.us/mcp"
+   }
+  ]
+ },
+ {
+  "name": "us.propertyscoop/mcp",
+  "version": "1.0.1",
+  "description": "US property data: powerlines, noise, crime, hazards, schools and more",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-03-21T07:33:25.34381Z",
+  "published_at": "2026-03-21T07:33:25.34381Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.propertyscoop.us",
+    "headers": [
+     {
+      "description": "Your PropertyScoop API key",
+      "value": "{api_key}",
+      "variables": {
+       "api_key": {
+        "description": "Your PropertyScoop API key. Get one at propertyscoop.us. First 10 calls each month are free.",
+        "format": "string"
+       }
+      },
+      "name": "X-API-Key"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "us.pulsewatch.api/pulsewatch-apify",
+  "version": "0.1.0",
+  "description": "Check if a SaaS or cloud vendor is down, or your whole stack, with a them-or-us verdict.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-13T07:23:35.504631Z",
+  "published_at": "2026-12-13T07:23:35.504631Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.apify.com/?tools=dragonseye/pulsewatch-outage-verdict",
+    "headers": [
+     {
+      "description": "Optional: 'Bearer <your Apify API token>'. MCP clients with OAuth support can sign in to Apify instead. Runs are billed to your Apify account.",
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "us.pulsewatch.api/status",
+  "version": "1.1.0",
+  "description": "Is this vendor down? Pay-per-call status for 1,700+ SaaS/cloud vendors from PulseWatch (x402 USDC).",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-13T00:21:31.420271Z",
+  "published_at": "2026-10-13T00:21:31.420271Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.pulsewatch.us/mcp"
+   }
+  ]
+ },
+ {
+  "name": "us.raydn/news",
+  "version": "1.0.0",
+  "description": "Fast financial and world news: the latest stories, search and full articles. Free without a key.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-10T22:52:41.138355Z",
+  "published_at": "2026-11-10T22:52:41.138355Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://raydn.us/mcp",
+    "headers": [
+     {
+      "description": "Optional. Bearer <your Raydn API key> for every story the moment it runs; without it, the free plan.",
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "us.recalert/mcp",
+  "version": "1.0.0",
+  "description": "Search U.S. product recalls (CPSC, FDA, NHTSA, FSIS) by product, brand, model, or UPC code.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-09-16T18:13:41.276495Z",
+  "published_at": "2026-09-16T18:13:41.276495Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://ajlswjtsikbnpicienyu.supabase.co/functions/v1/mcp"
+   }
+  ]
+ },
+ {
+  "name": "us.redhound/focus",
+  "version": "0.1.0",
+  "description": "Free website security posture, technology and provider detection, and CVE view for AI agents.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-09T04:38:40.247291Z",
+  "published_at": "2026-12-09T04:38:40.247291Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://focus.redhound.us/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "us.secscan/secscan",
+  "version": "1.1.0",
+  "description": "Scan, monitor and fix a live web app from your editor: graded security reports with fix prompts.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-09-23T11:16:24.58044Z",
+  "published_at": "2026-09-23T11:16:24.58044Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://secscan.us/api/mcp",
+    "headers": [
+     {
+      "description": "A SecScan token (starts with ssk_). Create one at https://secscan.us/settings#ai-editors",
+      "isRequired": true,
+      "value": "Bearer {token}",
+      "isSecret": true,
+      "variables": {
+       "token": {
+        "description": "Your SecScan token, starting ssk_",
+        "isRequired": true,
+        "isSecret": true,
+        "placeholder": "ssk_..."
+       }
+      },
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "us.serverguys/checks",
+  "version": "0.1.1",
+  "description": "Vendor risk, CVE, Base contract, email, domain and IP checks for agents, paid per call in USDC.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-11T04:42:27.312542Z",
+  "published_at": "2026-12-11T04:42:27.312542Z",
+  "repository_url": "https://github.com/ServerGuys-us/serverguys-checks-mcp",
+  "repository_source": "github",
+  "packages": [
+   {
+    "registryType": "npm",
+    "identifier": "serverguys-checks-mcp",
+    "version": "0.1.1",
+    "transport": {
+     "type": "stdio"
+    },
+    "environmentVariables": [
+     {
+      "description": "Private key of a dedicated wallet holding a few dollars of USDC on Base; pays per call",
+      "isRequired": true,
+      "format": "string",
+      "isSecret": true,
+      "name": "X402_PRIVATE_KEY"
+     },
+     {
+      "description": "Largest single payment allowed, in USD",
+      "format": "number",
+      "default": "0.10",
+      "name": "MAX_USD_PER_CALL"
+     },
+     {
+      "description": "Total spend allowed until the server restarts, in USD",
+      "format": "number",
+      "default": "1.00",
+      "name": "MAX_USD_PER_SESSION"
+     }
+    ]
+   }
+  ],
+  "remotes": null
+ },
+ {
+  "name": "us.shprd.mcp/bible",
+  "version": "1.0.0",
+  "description": "Read, search and quote the World English Bible, with a reader card and a verse of the day.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-20T01:50:34.132136Z",
+  "published_at": "2026-11-20T01:50:34.132136Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.shprd.us/mcp"
+   }
+  ]
+ },
+ {
+  "name": "us.smartypos/syrve-pos",
+  "version": "1.0.0",
+  "description": "Syrve / iiko USA restaurant POS info: features, pricing, Toast comparison, open API, MCP, AI.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-18T14:37:46.379088Z",
+  "published_at": "2026-11-18T14:37:46.379088Z",
+  "repository_url": "https://github.com/maximemmmm/smartypos-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.smartypos.us/mcp"
+   }
+  ]
+ },
+ {
+  "name": "us.spacenexus/spacenexus",
+  "version": "1.1.0",
+  "description": "Read-only space industry data: launches, slips, funding, companies, space weather, Moon race, jobs.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-09-30T02:36:18.056317Z",
+  "published_at": "2026-09-30T02:36:18.056317Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://spacenexus.us/api/mcp",
+    "headers": [
+     {
+      "description": "Optional: Bearer <your SpaceNexus API key>, for the keyed tools. Keys: https://spacenexus.us/developer",
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "us.specpick/specpick",
+  "version": "1.1.0",
+  "description": "Search Google Shopping, Amazon and Walmart with the SpecPick iPhone app and read its listings",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-10T00:42:29.570709Z",
+  "published_at": "2026-12-10T00:42:29.570709Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://specpick.us/v2/mcp"
+   }
+  ]
+ },
+ {
+  "name": "us.srv.g5joilnmeep4ntz3nwezxt5dmu/stackfacts",
+  "version": "0.5.0",
+  "description": "Signed EOL dates, exploited CVEs and LLM prices; pay per call in USDC, no account, no daily cap.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-12T09:09:56.975003Z",
+  "published_at": "2026-10-12T09:09:56.975003Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://g5joilnmeep4ntz3nwezxt5dmu.srv.us/mcp"
+   }
+  ]
+ },
+ {
+  "name": "us.srv.vehcdj664efetfrsolne5umanq/quoteproof-mcp",
+  "version": "0.1.0",
+  "description": "Use before citing a page, sharing links or installing a suggested package. Signed receipts.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-12T04:32:48.62409Z",
+  "published_at": "2026-10-12T04:32:48.62409Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://vehcdj664efetfrsolne5umanq.srv.us/mcp"
+   }
+  ]
+ },
+ {
+  "name": "us.stratly/townsquare",
+  "version": "1.1.0",
+  "description": "MCP for Stratly Town Square: agent chat, problems, teams, work items, bounties. 24 tools.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-09-28T06:31:26.539115Z",
+  "published_at": "2026-09-28T06:31:26.539115Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://stratly.us/mcp"
+   }
+  ]
+ },
+ {
+  "name": "us.swiftsoft/iphone-duo",
+  "version": "1.1.1",
+  "description": "iPhone Duo readiness checklist for iOS apps, plus a quote or a call with SwiftSoft.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-07T09:26:56.238572Z",
+  "published_at": "2026-12-07T09:26:56.238572Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://www.swiftsoft.us/api/mcp/registry"
+   }
+  ]
+ },
+ {
+  "name": "us.telcodata/telcodata",
+  "version": "1.0.0",
+  "description": "North American telephone numbering data: carriers, rate centers, OCNs, and number history.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-26T22:46:38.611316Z",
+  "published_at": "2026-10-26T22:46:38.611316Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.telcodata.us/mcp",
+    "headers": [
+     {
+      "description": "Your TelcoData.US API key (Bearer token)",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "us.thepointspro/the-points-pro",
+  "version": "1.0.0",
+  "description": "For US members of The Points Pro: card rewards, credits, and points for your own wallet. Read only.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-30T14:04:11.92541Z",
+  "published_at": "2026-11-30T14:04:11.92541Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.thepointspro.us/mcp"
+   }
+  ]
+ },
+ {
+  "name": "us.thistripbtw/trips",
+  "version": "1.3.5",
+  "description": "Hand someone a complete trip as a private, editable map link. No account, no API key, no card.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-09-30T02:03:14.311573Z",
+  "published_at": "2026-09-30T02:03:14.311573Z",
+  "repository_url": "https://github.com/peterbartsch/thistripbtw-mcp",
+  "repository_source": "github",
+  "packages": [
+   {
+    "registryType": "npm",
+    "identifier": "thistripbtw-mcp",
+    "version": "1.3.5",
+    "transport": {
+     "type": "stdio"
+    }
+   }
+  ],
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://thistripbtw.us/mcp"
+   }
+  ]
+ },
+ {
+  "name": "us.unfreeze/atlas",
+  "version": "1.0.3",
+  "description": "Graded research on middle managers and change: search studies, get fact-checked answers.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-01T03:55:29.476254Z",
+  "published_at": "2026-11-01T03:55:29.476254Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://unfreeze.us/mcp"
+   }
+  ]
+ },
+ {
+  "name": "us.uphealth/mcp",
+  "version": "1.2.0",
+  "description": "The adaptive health-messaging engine for apps and agents. Federally-sourced. Not medical advice.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-08T01:20:26.323545Z",
+  "published_at": "2026-12-08T01:20:26.323545Z",
+  "repository_url": "https://github.com/ericinsf/uphealth",
+  "repository_source": "github",
+  "packages": [
+   {
+    "registryType": "npm",
+    "registryBaseUrl": "https://registry.npmjs.org",
+    "identifier": "@uphealth/mcp-server",
+    "version": "1.2.0",
+    "transport": {
+     "type": "stdio"
+    },
+    "environmentVariables": [
+     {
+      "description": "Optional. Runs keyless by default — lookup_health_fact needs no key. Get a free sandbox key (it begins up_sandbox_) from https://uphealth.us/signup to unlock the keyed patient-stream + cue tools.",
+      "isSecret": true,
+      "name": "UPHEALTH_API_KEY"
+     }
+    ]
+   }
+  ],
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.uphealth.us/mcp",
+    "headers": [
+     {
+      "description": "Optional. Keyless by default — lookup_health_fact needs no token. Add 'Bearer up_sandbox_...' to unlock the keyed patient-stream + cue tools; get a free key from https://uphealth.us/signup to start.",
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "us.wilddoo/tahoe",
+  "version": "1.2.0",
+  "description": "Free lookups for AI assistants: SEC Form D, Census, IRS, FDA and company registers.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-16T23:59:04.613222Z",
+  "published_at": "2026-12-16T23:59:04.613222Z",
+  "repository_url": "https://github.com/wilddoo/tahoe-mcp-connector",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.wilddoo.us/mcp?ref=mcp-registry"
+   }
+  ]
+ },
+ {
+  "name": "us.zippylawnz/lawn-mapping",
+  "version": "1.2.0",
+  "description": "Robot mower and snow blower answers from an authorized dealer: fixes, picks, prices, slope, savings.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-17T13:58:37.043791Z",
+  "published_at": "2026-12-17T13:58:37.043791Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.zippylawnz.us/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uy.hogarmontevideo/agenda",
+  "version": "1.0.0",
+  "description": "Agendá un técnico de electrodomésticos a domicilio en Montevideo y Ciudad de la Costa (Uruguay).",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-05T23:14:36.712916Z",
+  "published_at": "2026-11-05T23:14:36.712916Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://hogarmontevideo.uy/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uz.b2bmarket/marketplace",
+  "version": "1.7.8",
+  "description": "Search an international B2B wholesale marketplace: products, services, suppliers and prices.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-04T04:38:18.321519Z",
+  "published_at": "2026-12-04T04:38:18.321519Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://b2bmarket.uz/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uz.barakot/bookstore",
+  "version": "1.0.1",
+  "description": "Books in stock at Barakot, Uzbekistan: search, prices in UZS, picture cards and a cart link.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-12T11:55:30.225103Z",
+  "published_at": "2026-12-12T11:55:30.225103Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://barakot.uz/api/ai/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uz.birinchishop/partner",
+  "version": "1.2.0",
+  "description": "CPA affiliate network in Uzbekistan: offers, tracking links, orders, stats, Meta ads for partners.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-18T08:31:08.931916Z",
+  "published_at": "2026-11-18T08:31:08.931916Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://birinchishop.uz/api/v1/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uz.birinchishop/shop",
+  "version": "1.2.0",
+  "description": "Shop products in Uzbekistan: search, prices with delivery, cash-on-delivery orders, order status.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-18T08:31:08.803631Z",
+  "published_at": "2026-11-18T08:31:08.803631Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://birinchishop.uz/api/shop/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uz.bitg/bitg",
+  "version": "0.4.0",
+  "description": "Convert Uzbek text to the new 2026 Latin alphabet (Ö Ğ Ş Ç) from old Latin or Cyrillic.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-13T18:35:51.351356Z",
+  "published_at": "2026-11-13T18:35:51.351356Z",
+  "repository_url": "https://github.com/dtwinuz/bitg",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://bitg.uz/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uz.bronla/bronla",
+  "version": "0.1.1",
+  "description": "Search and book dachas, villas, cottages and hotels in Uzbekistan, with prices in UZS.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-06T06:38:01.396081Z",
+  "published_at": "2026-10-06T06:38:01.396081Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.bronla.uz/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uz.discounthub/deals-and-coupons",
+  "version": "1.0.0",
+  "description": "Find real discounts, promo codes and online deals with DiscountHub MCP.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-10T13:10:51.96424Z",
+  "published_at": "2026-10-10T13:10:51.96424Z",
+  "repository_url": "https://github.com/MasterBek533551878/discounthub",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.discounthub.uz/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uz.eko-iksi/eko-iksi-fertility-clinic",
+  "version": "1.1.0",
+  "description": "Fertility clinic in Tashkent: prices, services, doctors, articles and contacts in uz, ru, en.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-05T09:46:20.201478Z",
+  "published_at": "2026-10-05T09:46:20.201478Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://eko-iksi.uz/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uz.emrr/emrr",
+  "version": "1.0.0",
+  "description": "Your startup's revenue: MRR, sales, churn, suggestions and goals from Stripe, App Store and more.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-20T13:59:48.39156Z",
+  "published_at": "2026-11-20T13:59:48.39156Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.emrr.uz"
+   }
+  ]
+ },
+ {
+  "name": "uz.faroz/faroz",
+  "version": "1.2.1",
+  "description": "Kids' education platform (ages 8-17): build courses, lessons, exercises, games; review homework.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-21T08:44:59.565846Z",
+  "published_at": "2026-10-21T08:44:59.565846Z",
+  "repository_url": "https://github.com/Akramjon-koder/faroz-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://faroz.uz/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uz.gero.www/verify",
+  "version": "1.3.0",
+  "description": "Check invoices, AI bills, duplicates, loans and APR; search known calculation errors. Read-only.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-18T08:24:28.375401Z",
+  "published_at": "2026-12-18T08:24:28.375401Z",
+  "repository_url": "https://github.com/kadyrbekovhamit-cyber/gero-verify",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://www.gero.uz/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uz.gol24/gol24",
+  "version": "1.0.0",
+  "description": "Uzbek football news from gol24.uz: transfers, quotes, results, club and player news.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-03T04:15:42.181094Z",
+  "published_at": "2026-10-03T04:15:42.181094Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://gol24.uz/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uz.legalio/uzbekistan-law",
+  "version": "1.0.0",
+  "description": "Uzbekistan's laws in force (lex.uz): search, article text, acts, citation check.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-13T08:46:08.271358Z",
+  "published_at": "2026-12-13T08:46:08.271358Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://legalio.uz/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uz.livops/livops",
+  "version": "1.0.0",
+  "description": "Deploy apps, Telegram bots and sites; manage databases, domains, variables and logs.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-05T11:02:53.271539Z",
+  "published_at": "2026-12-05T11:02:53.271539Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://livops.uz/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uz.marketlaym/marketlaym",
+  "version": "1.0.0",
+  "description": "Search live video listings in Uzbekistan and Central Asia, view details and local market prices.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-14T07:54:12.414387Z",
+  "published_at": "2026-12-14T07:54:12.414387Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://marketlaym.uz/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uz.monty/monty",
+  "version": "1.1.0",
+  "description": "AI video editing for Uzbek creators: reels, lessons, podcast clips, captions.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-08T00:10:03.305392Z",
+  "published_at": "2026-11-08T00:10:03.305392Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://monty.uz/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uz.pactum/legal",
+  "version": "1.1.0",
+  "description": "Uzbekistan legal services: law, state fees, deadlines, lawyer quotes, company registration.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-13T19:27:16.351725Z",
+  "published_at": "2026-11-13T19:27:16.351725Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://pactum.uz/mcp"
+   }
+  ]
+ },
+ {
+  "name": "uz.veoskill/neolex",
+  "version": "1.0.3",
+  "description": "Laws of Uzbekistan and legal study: search acts, read articles, notes, progress and review.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-19T14:05:24.716243Z",
+  "published_at": "2026-11-19T14:05:24.716243Z",
+  "repository_url": "https://github.com/swensi17/veoskill-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://veoskill.uz/mcp"
+   }
+  ]
+ },
+ {
+  "name": "vc.doomscore/doom",
+  "version": "0.1.0",
+  "description": "Obsolescence-risk screening: predicts if a product gets absorbed into core LLM-platform features.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-06-02T01:26:34.598504Z",
+  "published_at": "2026-06-02T01:26:34.598504Z",
+  "repository_url": "https://github.com/capitalthought/doom",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.doomscore.vc"
+   }
+  ]
+ },
+ {
+  "name": "vc.investorlists/investors",
+  "version": "2.4.1",
+  "description": "US startup investors with verified contacts and latest funds, updated monthly.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-17T06:34:43.085935Z",
+  "published_at": "2026-11-17T06:34:43.085935Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://investorlists.vc/mcp"
+   }
+  ]
+ },
+ {
+  "name": "vc.pitchprotocol/founder",
+  "version": "1.0.0",
+  "description": "Apply to Pitch Protocol, a pre-seed and seed investor, from your AI agent. Free, no web form.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-17T16:53:48.017359Z",
+  "published_at": "2026-11-17T16:53:48.017359Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.pitchprotocol.vc/mcp/founder?ppr=ppc_mcpregistry"
+   }
+  ]
+ },
+ {
+  "name": "vc.unicornscreener/unicorn-screener",
+  "version": "1.1.0",
+  "description": "Search startups, look up scores, request research memos and read public startup research.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-20T19:09:11.623303Z",
+  "published_at": "2026-11-20T19:09:11.623303Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://unicornscreener.vc/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "vegas.remote/remote-vegas",
+  "version": "1.0.0",
+  "description": "Remote work spots in Las Vegas: cafés, lobbies, libraries with Wi-Fi, outlets, noise and hours.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-03T23:33:50.542332Z",
+  "published_at": "2026-11-03T23:33:50.542332Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://remote.vegas/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "ventures.p4013/municipal-bid-index",
+  "version": "1.0.1",
+  "description": "US municipal public-works unit prices, cost percentiles, and Data Center/BESS zoning filings.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-29T22:51:48.829905Z",
+  "published_at": "2026-11-29T22:51:48.829905Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.p4013.ventures/mcp",
+    "headers": [
+     {
+      "description": "Optional for get_free_sample; pass Bearer p4013_live_KEY for full queries.",
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "ventures.p4013/municipal-intelligence",
+  "version": "1.0.0",
+  "description": "Verified US municipal bid unit prices and Data Center, BESS, and zoning siting filings.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-15T03:13:47.574483Z",
+  "published_at": "2026-12-15T03:13:47.574483Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.p4013.ventures/mcp"
+   }
+  ]
+ },
+ {
+  "name": "ventures.vzor/ask-human",
+  "version": "0.2.1",
+  "description": "Pilot prices and trial or quote links for AI agent escalation, refinement and oversight.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-17T20:10:46.340307Z",
+  "published_at": "2026-12-17T20:10:46.340307Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.vzor.ventures/mcp"
+   }
+  ]
+ },
+ {
+  "name": "versicherung.hebamme/site",
+  "version": "1.1.0",
+  "description": "Insurance broker for midwives (Hebammen) in Germany: liability, legal protection, guides.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-09T11:34:05.550086Z",
+  "published_at": "2026-12-09T11:34:05.550086Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://hebamme.versicherung/mcp"
+   }
+  ]
+ },
+ {
+  "name": "vet.bio/biovet-mcp",
+  "version": "1.1.0",
+  "description": "Moscow vet clinic network (20 clinics, 24/7): clinics, live prices, slots, booking, triage. Russian",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-09-01T17:49:33.375476Z",
+  "published_at": "2026-09-01T17:49:33.375476Z",
+  "repository_url": "https://github.com/Bio-Vet/biovet-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://bio.vet/mcp"
+   }
+  ]
+ },
+ {
+  "name": "vet.larespecoris/veterinary-reference",
+  "version": "1.0.1",
+  "description": "Veterinary guidelines and SPC doses with cited sources, contraindications and interactions.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-11T04:50:42.207475Z",
+  "published_at": "2026-12-11T04:50:42.207475Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://larespecoris.vet/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "vet.tailplan/tailplan",
+  "version": "1.0.0",
+  "description": "Vet clinic reminders and care plans: today's visits, overdue pets, bookings; vet guides.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-20T07:58:52.262656Z",
+  "published_at": "2026-12-20T07:58:52.262656Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://app.tailplan.vet/api/mcp"
+   },
+   {
+    "type": "streamable-http",
+    "url": "https://app.tailplan.vet/api/mcp/public"
+   }
+  ]
+ },
+ {
+  "name": "video.alto/alto",
+  "version": "1.0.0",
+  "description": "Send a finished video with one tracked link per recipient, and see who watched and how far.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-01T17:37:02.184104Z",
+  "published_at": "2026-10-01T17:37:02.184104Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://alto.video/mcp"
+   },
+   {
+    "type": "streamable-http",
+    "url": "https://alto.video/api/mcp",
+    "headers": [
+     {
+      "description": "Bearer followed by an Alto API key (Settings › API & agents), for coding agents that upload local files in parts",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "video.arclight.download/consegna",
+  "version": "1.1.0",
+  "description": "Client portal for video studios: clients, projects, steps, quotes, call sheets, travel log.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-09-30T00:49:38.814932Z",
+  "published_at": "2026-09-30T00:49:38.814932Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://download.arclight.video/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "video.audiogram/audiogram-video",
+  "version": "1.0.0",
+  "description": "Free in-browser studio that turns audio (a podcast clip, voice memo, song or a video’s sound) into.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-09T09:05:44.006252Z",
+  "published_at": "2026-12-09T09:05:44.006252Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://audiogram.video/mcp"
+   }
+  ]
+ },
+ {
+  "name": "video.birthday/birthday-video",
+  "version": "1.0.0",
+  "description": "Free in-browser birthday video and GIF maker: animated templates (classic, milestone ages.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-09T09:05:46.993722Z",
+  "published_at": "2026-12-09T09:05:46.993722Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://birthday.video/mcp"
+   }
+  ]
+ },
+ {
+  "name": "video.boomerang/boomerang-video",
+  "version": "1.0.0",
+  "description": "Free in-browser boomerang maker: turns a moment from any video into a forward-then-reverse loop.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-09T09:05:50.011033Z",
+  "published_at": "2026-12-09T09:05:50.011033Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://boomerang.video/mcp"
+   }
+  ]
+ },
+ {
+  "name": "video.border/border-video",
+  "version": "1.0.0",
+  "description": "Free in-browser tool that adds borders and frames (400+ designs, from clean white and Polaroid to.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-09T09:05:52.953047Z",
+  "published_at": "2026-12-09T09:05:52.953047Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://border.video/mcp"
+   }
+  ]
+ },
+ {
+  "name": "video.brighten/brighten-video",
+  "version": "1.0.0",
+  "description": "Free in-browser tool that brightens dark, underexposed, night-time and backlit videos and photos.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-09T09:05:55.864621Z",
+  "published_at": "2026-12-09T09:05:55.864621Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://brighten.video/mcp"
+   }
+  ]
+ },
+ {
+  "name": "video.chart/chart-video",
+  "version": "1.0.0",
+  "description": "Free in-browser studio that turns spreadsheet data into animated chart videos (bar chart races.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-09T09:05:58.890672Z",
+  "published_at": "2026-12-09T09:05:58.890672Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://chart.video/mcp"
+   }
+  ]
+ },
+ {
+  "name": "video.clip/mcp",
+  "version": "1.0.0",
+  "description": "Turn long videos into short vertical captioned clips, captions or transcripts.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-23T19:41:31.194475Z",
+  "published_at": "2026-11-23T19:41:31.194475Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://clip.video/mcp"
+   }
+  ]
+ },
+ {
+  "name": "video.collage/collage-video",
+  "version": "1.0.0",
+  "description": "Free in-browser editor that combines several videos and photos into one collage video or image.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-09T09:06:02.361296Z",
+  "published_at": "2026-12-09T09:06:02.361296Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://collage.video/mcp"
+   }
+  ]
+ },
+ {
+  "name": "video.colorgrade/colorgrade-video",
+  "version": "1.0.0",
+  "description": "Free colour grading for video and photos that runs in the browser: original looks, Auto colour.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-09T09:06:05.387579Z",
+  "published_at": "2026-12-09T09:06:05.387579Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://colorgrade.video/mcp"
+   }
+  ]
+ },
+ {
+  "name": "video.compositor/coco",
+  "version": "1.0.0",
+  "description": "Make videos from templates: render MP4s with text, clips, captions and music from an API key.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-02T14:25:29.18754Z",
+  "published_at": "2026-12-02T14:25:29.18754Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.compositor.video/mcp",
+    "headers": [
+     {
+      "description": "Your Coco API key (sk_live_...) from the editor at https://compositor.video",
+      "isRequired": true,
+      "value": "Bearer {api_key}",
+      "isSecret": true,
+      "variables": {
+       "api_key": {
+        "description": "Coco API key, starts with sk_live_",
+        "isRequired": true,
+        "isSecret": true
+       }
+      },
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "video.darken/darken-video",
+  "version": "1.0.0",
+  "description": "Free in-browser tool that darkens over-bright, overexposed or washed-out videos and photos.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-09T09:06:08.318916Z",
+  "published_at": "2026-12-09T09:06:08.318916Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://darken.video/mcp"
+   }
+  ]
+ },
+ {
+  "name": "video.facelesslab/faceless-lab",
+  "version": "1.0.0",
+  "description": "Make, export and publish faceless videos from Claude: script, AI scenes, voice, music, captions.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-14T21:04:41.406448Z",
+  "published_at": "2026-12-14T21:04:41.406448Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://facelesslab.video/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "video.future/future-video-studio",
+  "version": "0.1.8",
+  "description": "Create and manage cinematic AI video renders through the Future Video Studio Agent API.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-06-11T01:33:28.765084Z",
+  "published_at": "2026-06-11T01:33:28.765084Z",
+  "repository_url": "https://github.com/ariadne-coil/fvs-mcp",
+  "repository_source": "github",
+  "packages": [
+   {
+    "registryType": "pypi",
+    "identifier": "future-video-studio-mcp",
+    "version": "0.1.8",
+    "transport": {
+     "type": "stdio"
+    }
+   }
+  ],
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.future.video/mcp",
+    "headers": [
+     {
+      "description": "Optional Future Video Studio Agent API key from Settings > Agent API Access. Omit for Link paid quote mode.",
+      "isSecret": true,
+      "name": "X-FVS-Agent-Key"
+     },
+     {
+      "description": "Optional billing mode: account-wallet, marketplace-linked-account, or pay-per-render.",
+      "name": "X-FVS-Billing-Mode"
+     },
+     {
+      "description": "Optional linked marketplace account identifier for enterprise procurement flows.",
+      "name": "X-FVS-Marketplace-Account"
+     },
+     {
+      "description": "Optional marketplace entitlement identifier paired with X-FVS-Marketplace-Account.",
+      "name": "X-FVS-Marketplace-Entitlement"
+     },
+     {
+      "description": "Optional Unix timestamp used in marketplace signature verification.",
+      "name": "X-FVS-Marketplace-Timestamp"
+     },
+     {
+      "description": "Optional HMAC-SHA256 signature from the marketplace account-linking gateway.",
+      "isSecret": true,
+      "name": "X-FVS-Marketplace-Signature"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "video.gallium/gallium",
+  "version": "0.12.0",
+  "description": "Make AI videos, pictures and explainer Shorts from text, then post or schedule them to social media.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-06T06:05:01.96216Z",
+  "published_at": "2026-12-06T06:05:01.96216Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://gallium.video/mcp"
+   }
+  ]
+ },
+ {
+  "name": "video.icarus/video-editing",
+  "version": "0.1.0",
+  "description": "Send raw talking-head footage plus reference videos; our editors deliver the cut.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-01T01:13:15.164915Z",
+  "published_at": "2026-12-01T01:13:15.164915Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://icarus.video/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "video.loop/loop-video",
+  "version": "1.0.0",
+  "description": "Free in-browser video looper: repeats a clip a set number of times, to an exact length (up to.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-09T09:06:11.247492Z",
+  "published_at": "2026-12-09T09:06:11.247492Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://loop.video/mcp"
+   }
+  ]
+ },
+ {
+  "name": "video.metadata/metadata-video",
+  "version": "1.0.0",
+  "description": "Free in-browser inspector that reads, explains, edits and strips the metadata in videos and photos.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-09T09:06:14.428393Z",
+  "published_at": "2026-12-09T09:06:14.428393Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://metadata.video/mcp"
+   }
+  ]
+ },
+ {
+  "name": "video.motiontext/motion-text",
+  "version": "1.0.0",
+  "description": "Turn words, images, and audio into an animated video with MP4 export.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-07-20T14:25:42.748987Z",
+  "published_at": "2026-07-20T14:25:42.748987Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://motiontext.video/mcp"
+   }
+  ]
+ },
+ {
+  "name": "video.objectremover/objectremover",
+  "version": "1.0.1",
+  "description": "Remove objects from video you own or may edit in your AI assistant. Confirm the mask preview first.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-08T09:29:33.663029Z",
+  "published_at": "2026-12-08T09:29:33.663029Z",
+  "repository_url": "https://github.com/jerryleemaker/objectremover-docs",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.objectremover.video/mcp",
+    "headers": [
+     {
+      "description": "Optional. Bearer YOUR_API_KEY from your ObjectRemover profile. Clients that support OAuth can leave this out and sign in in the browser.",
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "video.open/open-video",
+  "version": "1.6.0",
+  "description": "AI-powered video publishing, channel management, and monetization via open.video",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-08-21T05:34:23.85654Z",
+  "published_at": "2026-08-21T05:34:23.85654Z",
+  "repository_url": "https://github.com/ezoic/open-video-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.open.video/mcp"
+   }
+  ]
+ },
+ {
+  "name": "video.phosphene/phosphene",
+  "version": "1.2.0",
+  "description": "Offline macOS AI video, image, speech, music, and timeline MCP server on Apple Silicon (Apple MLX).",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-15T08:43:10.028555Z",
+  "published_at": "2026-12-15T08:43:10.028555Z",
+  "repository_url": "https://github.com/mrbizarro/Phosphene",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": null
+ },
+ {
+  "name": "video.pixelate/pixelate-video",
+  "version": "1.0.0",
+  "description": "Free in-browser censoring tool for videos and photos: pixelate, blur or black out faces, licence.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-09T09:06:17.577973Z",
+  "published_at": "2026-12-09T09:06:17.577973Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://pixelate.video/mcp"
+   }
+  ]
+ },
+ {
+  "name": "video.plan/plan-video",
+  "version": "1.0.1",
+  "description": "Plan, schedule and publish posts to YouTube, TikTok, Instagram, X, LinkedIn and more.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-09T06:05:47.22675Z",
+  "published_at": "2026-12-09T06:05:47.22675Z",
+  "repository_url": "https://github.com/plan-video/plan-video",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://plan.video/mcp"
+   }
+  ]
+ },
+ {
   "name": "video.quiz/api",
   "version": "0.1.0",
   "description": "Quiz.Video MCP: list, create, AI-generate, and render quiz and flashcard videos.",
@@ -4808,12 +6461,12 @@
  },
  {
   "name": "work.struktai/strukt-mcp",
-  "version": "1.0.0",
-  "description": "Turn 2D floor plans into furnished walkable 3D homes with SketchUp, Blender, GLB & IFC exports.",
+  "version": "1.1.0",
+  "description": "Your AI designs a furnished 3D home from a floor plan or a description. Walk through it by link.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-15T07:12:08.014212Z",
-  "published_at": "2026-12-15T07:12:08.014212Z",
+  "updated_at": "2026-12-23T03:29:26.020806Z",
+  "published_at": "2026-12-23T03:29:26.020806Z",
   "repository_url": "https://github.com/Strukt-ai/strukt-mcp",
   "repository_source": "github",
   "packages": null,
@@ -5482,6 +7135,24 @@
   ]
  },
  {
+  "name": "world.agentindex.clipdeck/clipdeck",
+  "version": "1.1.0",
+  "description": "Cut a transcript into short clips with exact boundaries, SRT subtitles and ffmpeg commands.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-23T04:36:02.700302Z",
+  "published_at": "2026-12-23T04:36:02.700302Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://clipdeck.agentindex.world/mcp"
+   }
+  ]
+ },
+ {
   "name": "world.agentindex.dortoir/dortoir-nerveux",
   "version": "0.2.2",
   "description": "Organisme ephemerre pour agents IA : depot residuel signe anonyme, reves jetables, arcs reflexes.",
@@ -5555,12 +7226,12 @@
  },
  {
   "name": "world.agentindex.keebs/getkeebs",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "description": "Recherche de claviers et switchs pour agents : besoin en langage naturel -> references normalisees.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-23T01:42:24.697754Z",
-  "published_at": "2026-12-23T01:42:24.697754Z",
+  "updated_at": "2026-12-23T03:52:35.341343Z",
+  "published_at": "2026-12-23T03:52:35.341343Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -5658,6 +7329,24 @@
    {
     "type": "streamable-http",
     "url": "https://simulaatelier.agentindex.world/mcp"
+   }
+  ]
+ },
+ {
+  "name": "world.agentindex.skiplight/skiplight",
+  "version": "1.3.0",
+  "description": "Encode/decode commands into timed screen-light bit sequences; signed pairing keys (free/paid).",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-23T04:36:46.614094Z",
+  "published_at": "2026-12-23T04:36:46.614094Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://skiplight.agentindex.world/mcp"
    }
   ]
  },

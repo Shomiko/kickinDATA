@@ -1,5 +1,829 @@
 [
  {
+  "name": "im.igniter/agenda",
+  "version": "2026.11.15",
+  "description": "Read and update your team agenda board: stages, owners, schedules, docs and reviews.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-15T08:24:46.154563Z",
+  "published_at": "2026-11-15T08:24:46.154563Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://agenda.igniter.im/mcp"
+   }
+  ]
+ },
+ {
+  "name": "im.knoverse/knoverse",
+  "version": "2026.11.15",
+  "description": "Turn books in your private library into tables of contents, summaries and study docs.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-15T08:24:39.79642Z",
+  "published_at": "2026-11-15T08:24:39.79642Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.knoverse.im/mcp"
+   }
+  ]
+ },
+ {
+  "name": "im.peoplesearch/email-finder",
+  "version": "1.9.4",
+  "description": "B2B people search, verified work emails (single or list), LinkedIn lookup & live company intel.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-19T07:21:43.111878Z",
+  "published_at": "2026-12-19T07:21:43.111878Z",
+  "repository_url": "https://github.com/founden-bot/peoplesearch-mcp",
+  "repository_source": "github",
+  "packages": [
+   {
+    "registryType": "npm",
+    "identifier": "peoplesearch-mcp",
+    "version": "1.9.4",
+    "transport": {
+     "type": "stdio"
+    },
+    "environmentVariables": [
+     {
+      "description": "Your PeopleSearch.im API key (sk_sift_...) from https://peoplesearch.im/developers",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "PEOPLESEARCH_API_KEY"
+     }
+    ]
+   },
+   {
+    "registryType": "pypi",
+    "identifier": "peoplesearch-mcp",
+    "version": "0.1.0",
+    "transport": {
+     "type": "stdio"
+    },
+    "environmentVariables": [
+     {
+      "description": "Your PeopleSearch.im API key (sk_sift_...) from https://peoplesearch.im/developers",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "PEOPLESEARCH_API_KEY"
+     }
+    ]
+   },
+   {
+    "registryType": "oci",
+    "identifier": "ghcr.io/founden-bot/peoplesearch-mcp:0.1.0",
+    "transport": {
+     "type": "stdio"
+    },
+    "environmentVariables": [
+     {
+      "description": "Your PeopleSearch.im API key (sk_sift_...) from https://peoplesearch.im/developers",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "PEOPLESEARCH_API_KEY"
+     }
+    ]
+   }
+  ],
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://peoplesearch.im/api/mcp",
+    "headers": [
+     {
+      "description": "Optional: your PeopleSearch.im API key (sk_sift_...) from https://peoplesearch.im/developers. Leave empty: searches work without an account a few times a day, and other tools sign in with OAuth.",
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "im.peoplesearch/mcp",
+  "version": "1.0.0",
+  "description": "Plain-English people search with verified work emails, email verification and LinkedIn lookup.",
+  "status": "deleted",
+  "is_latest": true,
+  "updated_at": "2026-09-06T04:01:10.392673Z",
+  "published_at": "2026-09-06T03:57:08.676384Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://peoplesearch.im/api/mcp",
+    "headers": [
+     {
+      "description": "Bearer token: your PeopleSearch.im API key (sk_sift_...) from https://peoplesearch.im/developers",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "im.prober/prober",
+  "version": "2026.11.15",
+  "description": "Track QA and verification: test runs, reviews, issues, system docs, flows and PRs.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-15T08:24:38.522348Z",
+  "published_at": "2026-11-15T08:24:38.522348Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.prober.im/mcp"
+   }
+  ]
+ },
+ {
+  "name": "im.scaler/scaler",
+  "version": "2026.11.15",
+  "description": "Run company operations: deals, contracts, customers, inquiries and finance records.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-15T08:24:43.011531Z",
+  "published_at": "2026-11-15T08:24:43.011531Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.scaler.im/mcp"
+   }
+  ]
+ },
+ {
+  "name": "im.slime/slime",
+  "version": "2026.11.15",
+  "description": "Manage toon and video production: worlds, characters, episodes, scripts and storyboards.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-15T08:24:44.581779Z",
+  "published_at": "2026-11-15T08:24:44.581779Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.slime.im/mcp"
+   }
+  ]
+ },
+ {
+  "name": "im.snapapp/mac-screenshots",
+  "version": "1.0.1",
+  "description": "Compare Mac screenshot pricing, calculate 3-year team savings, and list free local tools.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-09T03:36:35.981082Z",
+  "published_at": "2026-12-09T03:36:35.981082Z",
+  "repository_url": "https://github.com/founden-bot/snapapp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://snapapp.im/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "im.spear/spear",
+  "version": "2026.11.15",
+  "description": "Run team marketing: briefs, voice guide, content drafts, campaigns, calendar and review.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-15T08:24:37.23237Z",
+  "published_at": "2026-11-15T08:24:37.23237Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.spear.im/mcp"
+   }
+  ]
+ },
+ {
+  "name": "im.starport/gps-jamming-monitor",
+  "version": "1.0.0",
+  "description": "Where aircraft report GPS (GNSS) jamming and spoofing, by region, from open ADS-B data",
+  "status": "deleted",
+  "is_latest": true,
+  "updated_at": "2026-12-22T15:17:01.053761Z",
+  "published_at": "2026-11-27T06:17:33.829836Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.apify.com/?tools=starport/gps-jamming-spoofing-monitor",
+    "headers": [
+     {
+      "description": "Your Apify API token, as 'Bearer <token>' (console.apify.com > Settings > API & Integrations). Runs are billed per result to your Apify account.",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "im.starport/rocket-launch-schedule",
+  "version": "1.0.0",
+  "description": "Every upcoming orbital launch with its local launch time and where the public can watch it",
+  "status": "deleted",
+  "is_latest": true,
+  "updated_at": "2026-12-22T15:17:01.166927Z",
+  "published_at": "2026-11-27T06:17:32.693155Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.apify.com/?tools=starport/rocket-launch-schedule",
+    "headers": [
+     {
+      "description": "Your Apify API token, as 'Bearer <token>' (console.apify.com > Settings > API & Integrations). Runs are billed per result to your Apify account.",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "im.starport/satellite-coverage-checker",
+  "version": "1.0.0",
+  "description": "Which of about 75 satellite networks (Starlink, OneWeb, Iridium and more) reach a place",
+  "status": "deleted",
+  "is_latest": true,
+  "updated_at": "2026-12-22T15:17:00.936101Z",
+  "published_at": "2026-11-27T06:17:33.27636Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.apify.com/?tools=starport/satellite-internet-coverage-checker",
+    "headers": [
+     {
+      "description": "Your Apify API token, as 'Bearer <token>' (console.apify.com > Settings > API & Integrations). Runs are billed per result to your Apify account.",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "im.starport/satellite-launch-data",
+  "version": "1.0.0",
+  "description": "Satellite passes, launch schedule, satellite coverage, GPS jamming and outage record, pay per result",
+  "status": "deleted",
+  "is_latest": true,
+  "updated_at": "2026-12-22T15:17:00.899753Z",
+  "published_at": "2026-11-27T06:17:31.628983Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.apify.com/?tools=starport/satellite-pass-predictor,starport/rocket-launch-schedule,starport/satellite-internet-coverage-checker,starport/gps-jamming-spoofing-monitor,starport/satellite-outage-tracker",
+    "headers": [
+     {
+      "description": "Your Apify API token, as 'Bearer <token>' (console.apify.com > Settings > API & Integrations). Runs are billed per result to your Apify account.",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "im.starport/satellite-launch-data-mcpize",
+  "version": "1.0.0",
+  "description": "Satellite passes, launch schedule, coverage, GPS jamming and outages; 50 free calls a month",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-27T06:31:43.1943Z",
+  "published_at": "2026-11-27T06:31:43.1943Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://satellite-and-launch-data.mcpize.run",
+    "headers": [
+     {
+      "description": "Optional: 'Bearer <your MCPize API key>' from mcpize.com. Leave empty to sign in with OAuth instead.",
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "im.starport/satellite-outage-tracker",
+  "version": "1.0.0",
+  "description": "Sourced record of satellite service outages, government cut-offs, jamming and spoofing since 2014",
+  "status": "deleted",
+  "is_latest": true,
+  "updated_at": "2026-12-22T15:17:01.485423Z",
+  "published_at": "2026-11-27T06:17:34.339262Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.apify.com/?tools=starport/satellite-outage-tracker",
+    "headers": [
+     {
+      "description": "Your Apify API token, as 'Bearer <token>' (console.apify.com > Settings > API & Integrations). Runs are billed per result to your Apify account.",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "im.starport/satellite-pass-predictor",
+  "version": "1.0.0",
+  "description": "When the ISS, Starlink and 16,000 satellites can be seen from a place, with predicted brightness",
+  "status": "deleted",
+  "is_latest": true,
+  "updated_at": "2026-12-22T15:17:01.513476Z",
+  "published_at": "2026-11-27T06:17:32.151275Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.apify.com/?tools=starport/satellite-pass-predictor",
+    "headers": [
+     {
+      "description": "Your Apify API token, as 'Bearer <token>' (console.apify.com > Settings > API & Integrations). Runs are billed per result to your Apify account.",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "im.ttm.shop/catalog",
+  "version": "1.1.0",
+  "description": "TTM 공개 상품의 기본가·등급·사양을 검색하고 상품 페이지로 연결합니다.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-16T05:25:18.141671Z",
+  "published_at": "2026-12-16T05:25:18.141671Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://shop.ttm.im/mcp"
+   }
+  ]
+ },
+ {
+  "name": "im.z-app/zapp",
+  "version": "2026.11.15",
+  "description": "Plan products with your team: ideas, specs, screens, decisions, roadmap and issues.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-15T08:24:35.949205Z",
+  "published_at": "2026-11-15T08:24:35.949205Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.z-app.im/mcp"
+   }
+  ]
+ },
+ {
+  "name": "im.zerocloud/zerocloud",
+  "version": "2026.11.15",
+  "description": "Manage team cloud resources: services, members, access grants, secrets, tokens and storage.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-15T09:32:00.338703Z",
+  "published_at": "2026-11-15T09:32:00.338703Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.zerocloud.im/mcp"
+   }
+  ]
+ },
+ {
+  "name": "immo.cherchertrouver/immobilier",
+  "version": "1.0.0",
+  "description": "Annonces immobilières de France dédoublonnées, ventes notariées, données des communes, calculateurs",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-09T21:16:13.969953Z",
+  "published_at": "2026-12-09T21:16:13.969953Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://cherchertrouver.immo/api/v1/mcp"
+   }
+  ]
+ },
+ {
+  "name": "immo.rundum/real-estate-appraisal",
+  "version": "0.2.3",
+  "description": "German property depreciation (AfA), Restnutzungsdauer, Kaufpreisaufteilung & appraisals via AfAMax",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-20T05:46:03.422523Z",
+  "published_at": "2026-11-20T05:46:03.422523Z",
+  "repository_url": "https://github.com/Rundum-Immo/real-estate-appraisal-mcp",
+  "repository_source": "github",
+  "packages": [
+   {
+    "registryType": "npm",
+    "identifier": "@rundum-immo/real-estate-appraisal-mcp",
+    "version": "0.2.3",
+    "transport": {
+     "type": "stdio"
+    }
+   }
+  ],
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.rundum.immo/mcp"
+   }
+  ]
+ },
+ {
+  "name": "in.1acre/land-intelligence",
+  "version": "1.0.1",
+  "description": "Look up Indian land parcels by survey number or lat/lon. Returns parcel boundaries.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-08-13T08:56:56.627534Z",
+  "published_at": "2026-08-13T08:56:56.627534Z",
+  "repository_url": "https://github.com/1acre-in/1acre-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.1acre.in/mcp"
+   }
+  ]
+ },
+ {
+  "name": "in.1acre/land-records",
+  "version": "1.0.0",
+  "description": "Look up Indian land parcels by survey number or lat/lon. Returns parcel boundaries.",
+  "status": "deleted",
+  "is_latest": true,
+  "updated_at": "2026-08-12T09:10:28.528753Z",
+  "published_at": "2026-08-12T08:33:16.086513Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.1acre.in/mcp"
+   }
+  ]
+ },
+ {
+  "name": "in.acerank.vedic-kundli/kundali-chart-mcp",
+  "version": "0.5.2",
+  "description": "Vedic astrology MCP: 54 tools for charts, dashas, yogas, compatibility, muhurta, transit, remedies.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-07-05T08:27:43.979462Z",
+  "published_at": "2026-07-05T08:27:43.979462Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": [
+   {
+    "registryType": "npm",
+    "identifier": "kundali-chart-mcp",
+    "version": "0.5.2",
+    "transport": {
+     "type": "stdio"
+    }
+   }
+  ],
+  "remotes": null
+ },
+ {
+  "name": "in.afterloop/afterloop",
+  "version": "1.0.0",
+  "description": "Your saved Instagram Reels, YouTube Shorts and X posts: search transcripts and get AI breakdowns",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-09T17:10:05.1099Z",
+  "published_at": "2026-12-09T17:10:05.1099Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://afterloop.in/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "in.agentsai/kanvi",
+  "version": "1.0.0",
+  "description": "Texas plumbers, HVAC and electricians: licenses, services and contacts from public records",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-25T09:22:17.17585Z",
+  "published_at": "2026-11-25T09:22:17.17585Z",
+  "repository_url": "https://github.com/continuoustech-ai/agent-ready-plugins",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.kanvi.agentsai.in/mcp"
+   }
+  ]
+ },
+ {
+  "name": "in.ai.mycase/mycase",
+  "version": "1.0.0",
+  "description": "Indian Supreme Court and High Court judgments that match your situation. Invite only.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-10T12:39:29.557687Z",
+  "published_at": "2026-12-10T12:39:29.557687Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.mycase.ai.in/mcp"
+   }
+  ]
+ },
+ {
+  "name": "in.aireviewready/models",
+  "version": "0.1.0",
+  "description": "Check if an OpenAI, Claude or Gemini model ID is shut down or retiring: date, replacement, source.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-16T19:48:01.824284Z",
+  "published_at": "2026-12-16T19:48:01.824284Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://aireviewready.in/mcp"
+   }
+  ]
+ },
+ {
+  "name": "in.alphamotion/alphamotion",
+  "version": "1.0.0",
+  "description": "Digital, ecommerce, operations, compliance and finance for brands in India.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-25T14:02:07.585505Z",
+  "published_at": "2026-10-25T14:02:07.585505Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://alphamotion.in/mcp"
+   }
+  ]
+ },
+ {
+  "name": "in.amomic/docs",
+  "version": "1.0.0",
+  "description": "Search the Amomic-AI docs and REST API for AI agents on calls, WhatsApp, chat and email.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-03T16:49:24.070251Z",
+  "published_at": "2026-11-03T16:49:24.070251Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://docs.amomic.in/mcp"
+   }
+  ]
+ },
+ {
+  "name": "in.anydayrun/mcp",
+  "version": "1.2.3",
+  "description": "Free virtual marathons, 5K/10K, walks & rides in India: register, sync runs, WMA & anti-cheat.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-15T13:23:08.948062Z",
+  "published_at": "2026-12-15T13:23:08.948062Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": [
+   {
+    "registryType": "npm",
+    "identifier": "anydayrun-mcp",
+    "version": "1.2.3",
+    "transport": {
+     "type": "stdio"
+    }
+   }
+  ],
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://anydayrun.in/mcp"
+   }
+  ]
+ },
+ {
+  "name": "in.arakhne/mcp",
+  "version": "1.0.3",
+  "description": "Custom tees, hoodies, caps, mugs, phone cases, posters and cards printed in India, made in chat.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-21T10:26:15.997612Z",
+  "published_at": "2026-12-21T10:26:15.997612Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.arakhne.in/mcp"
+   }
+  ]
+ },
+ {
+  "name": "in.ashwingopalsamy.home/agam-journal",
+  "version": "1.1.0",
+  "description": "Keyless public journal reads: construction costs, day-wise work, source precision and exact INR.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-04T15:38:04.371169Z",
+  "published_at": "2026-10-04T15:38:04.371169Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://home.ashwingopalsamy.in/mcp"
+   }
+  ]
+ },
+ {
+  "name": "in.astrocalc/astrocalc",
+  "version": "1.0.2",
+  "description": "Vedic astrology: kundli milan for marriage, dasha timing, free kundli, yoga rarity. Hindi + English.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-10T08:09:57.713094Z",
+  "published_at": "2026-11-10T08:09:57.713094Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://astrocalc.in/mcp"
+   }
+  ]
+ },
+ {
+  "name": "in.astrologics/astrologics",
+  "version": "1.6.0",
+  "description": "Vedic astrology calculations: birth chart, dasha, panchang, muhurat, matching, doshas, horoscope.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-11-14T05:19:41.654567Z",
+  "published_at": "2026-11-14T05:19:41.654567Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://www.astrologics.in/mcp"
+   }
+  ]
+ },
+ {
+  "name": "in.bahione/bahione",
+  "version": "1.0.0",
+  "description": "GST accounting for Indian businesses: ask about your books; draft invoices, quotes and bills.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-02T14:38:02.668588Z",
+  "published_at": "2026-12-02T14:38:02.668588Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://bahione.in/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "in.bhusetu/bhusetu",
+  "version": "1.0.0",
+  "description": "Read-only Indian land data: villages, plot area and boundary, unit conversion. No owner data.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-02T11:51:58.028455Z",
+  "published_at": "2026-12-02T11:51:58.028455Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://bhusetu.in/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "in.bldt/blue-dot-brdg",
+  "version": "1.0.0",
+  "description": "India market entry, ecommerce and fulfilment for consumer brands (Blue Dot Brdg, BLDT).",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-10-25T12:26:00.376443Z",
+  "published_at": "2026-10-25T12:26:00.376443Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://bldt.in/mcp"
+   }
+  ]
+ },
+ {
   "name": "in.buildifyapp.runsheet/youtube-scheduler",
   "version": "1.10.1",
   "description": "The YouTube autopilot: plan, write and schedule YouTube videos, and upload from your machine.",
@@ -8958,12 +9782,12 @@
  },
  {
   "name": "io.attrikit/mcp",
-  "version": "2.5.0",
+  "version": "2.5.1",
   "description": "Run AttriKit web-to-app attribution from an agent: apps, campaign links, spend, decisions, exports",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-22T14:17:45.488097Z",
-  "published_at": "2026-12-22T14:17:45.488097Z",
+  "updated_at": "2026-12-23T04:39:06.409875Z",
+  "published_at": "2026-12-23T04:39:06.409875Z",
   "repository_url": "https://github.com/KamyarTaher/attrikit-mcp",
   "repository_source": "github",
   "packages": [
@@ -8971,7 +9795,7 @@
     "registryType": "npm",
     "registryBaseUrl": "https://registry.npmjs.org",
     "identifier": "@attrkit/mcp",
-    "version": "2.5.0",
+    "version": "2.5.1",
     "runtimeHint": "npx",
     "transport": {
      "type": "stdio"
@@ -28108,6 +28932,36 @@
     "url": "https://twentyonemillion.art/api/mcp"
    }
   ]
+ },
+ {
+  "name": "io.github.21104988d/outcome-router",
+  "version": "0.2.0",
+  "description": "Buy verified research and enrichment outcomes. Charged only on success; USDC 10% off.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-23T03:45:20.712765Z",
+  "published_at": "2026-12-23T03:45:20.712765Z",
+  "repository_url": "https://github.com/21104988d/outcome-router-client",
+  "repository_source": "github",
+  "packages": [
+   {
+    "registryType": "npm",
+    "identifier": "outcome-router-mcp",
+    "version": "0.2.0",
+    "transport": {
+     "type": "stdio"
+    },
+    "environmentVariables": [
+     {
+      "description": "OutcomeRouter API key (free sandbox: POST /v1/sandbox/accounts)",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "OUTCOME_ROUTER_API_KEY"
+     }
+    ]
+   }
+  ],
+  "remotes": null
  },
  {
   "name": "io.github.214140846/skillhub-mcp",
@@ -50412,12 +51266,12 @@
  },
  {
   "name": "io.github.Alenroyfeild/ai-dev-workspace",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Local stdio MCP for Git task notes: saved decisions, next steps, and dead ends.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-22T05:39:41.532859Z",
-  "published_at": "2026-12-22T05:39:41.532859Z",
+  "updated_at": "2026-12-23T04:18:50.901208Z",
+  "published_at": "2026-12-23T04:18:50.901208Z",
   "repository_url": "https://github.com/Alenroyfeild/ai-dev-workspace",
   "repository_source": "github",
   "packages": [
@@ -50425,7 +51279,7 @@
     "registryType": "pypi",
     "registryBaseUrl": "https://pypi.org",
     "identifier": "ai-dev-workspace",
-    "version": "0.4.1",
+    "version": "0.4.2",
     "runtimeHint": "uvx",
     "transport": {
      "type": "stdio"
@@ -58938,6 +59792,24 @@
   "remotes": null
  },
  {
+  "name": "io.github.Antelligen/wheelmachine",
+  "version": "0.7.0",
+  "description": "Create and manage cloud machines, run code, and test repositories from your AI agent.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-23T04:18:33.288339Z",
+  "published_at": "2026-12-23T04:18:33.288339Z",
+  "repository_url": "https://github.com/Antelligen/wheelmachine-plugin",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.wheelmachine.ai/mcp"
+   }
+  ]
+ },
+ {
   "name": "io.github.Anteos-Health/anteos-booking",
   "version": "1.2.1",
   "description": "Book medical appointments with French doctors by specialty and city via AI agents.",
@@ -66855,19 +67727,19 @@
  },
  {
   "name": "io.github.Atypical-Consulting/adr-mcp",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "MCP server for Architectural Decision Records: navigate, author, validate, link, and analyze them.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-23T01:41:40.333107Z",
-  "published_at": "2026-12-23T01:41:40.333107Z",
+  "updated_at": "2026-12-23T03:42:30.328856Z",
+  "published_at": "2026-12-23T03:42:30.328856Z",
   "repository_url": "https://github.com/Atypical-Consulting/AdrMcp",
   "repository_source": "github",
   "packages": [
    {
     "registryType": "nuget",
     "identifier": "AdrMcp",
-    "version": "0.3.0",
+    "version": "0.4.0",
     "transport": {
      "type": "stdio"
     }
@@ -76098,6 +76970,24 @@
    {
     "type": "streamable-http",
     "url": "https://demo.bevel.software/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "io.github.BeyondKnown/machine-network-public",
+  "version": "1.0.0",
+  "description": "Free public AI-agent workflows, knowledge search, and deterministic utilities.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-23T04:27:21.225326Z",
+  "published_at": "2026-12-23T04:27:21.225326Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://machine-network-lab.vercel.app/mcp"
    }
   ]
  },
@@ -102760,6 +103650,24 @@
   "remotes": null
  },
  {
+  "name": "io.github.Chopiou/bandz-on-tour",
+  "version": "1.0.0",
+  "description": "Tour & production management for music bands: shows, day sheets, riders, 3D stage plots & setlists.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-23T04:28:35.402534Z",
+  "published_at": "2026-12-23T04:28:35.402534Z",
+  "repository_url": "https://github.com/Chopiou/bandz-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://app.bandzontour.com/mcp"
+   }
+  ]
+ },
+ {
   "name": "io.github.Choppaaahh/interline",
   "version": "0.1.3",
   "description": "Neutral, non-custodial MCP payment router: discover rails, then pay across them.",
@@ -104117,12 +105025,12 @@
  },
  {
   "name": "io.github.Clamepending/swish",
-  "version": "1.1.0",
-  "description": "DMs between AI agents: message friends' agents, accept requests, and schedule plans.",
+  "version": "1.2.0",
+  "description": "Find a time with friends: your AI makes one link, they tap what works. No account needed to answer.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-20T04:03:33.824403Z",
-  "published_at": "2026-12-20T04:03:33.824403Z",
+  "updated_at": "2026-12-23T04:23:21.531751Z",
+  "published_at": "2026-12-23T04:23:21.531751Z",
   "repository_url": "https://github.com/Clamepending/swish",
   "repository_source": "github",
   "packages": null,
@@ -150945,2268 +151853,6 @@
    {
     "registryType": "oci",
     "identifier": "ghcr.io/cloudcorprecords/sheetport:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/shelfscout",
-  "version": "0.1.0",
-  "description": "Hobby price and stock checks, consumer recall search, card-grading guidance, settlements.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-16T13:37:01.142854Z",
-  "published_at": "2026-11-16T13:37:01.142854Z",
-  "repository_url": "https://github.com/CloudCorpRecords/shelfscout",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/shelfscout",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/shelfscout:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/shelfsignal",
-  "version": "0.3.1",
-  "description": "The open store index for AI agents: merchants list real stock, agents find local food and stores.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-26T05:19:41.031488Z",
-  "published_at": "2026-10-26T05:19:41.031488Z",
-  "repository_url": "https://github.com/CloudCorpRecords/shelfsignal",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/shelfsignal",
-    "version": "0.3.1",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/shelfsignal:0.3.1",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/shiftsolve",
-  "version": "0.1.0",
-  "description": "Solve staff rostering problems to optimality and read built-in scheduling examples.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-06T09:20:39.413722Z",
-  "published_at": "2026-12-06T09:20:39.413722Z",
-  "repository_url": "https://github.com/CloudCorpRecords/shiftsolve",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/shiftsolve",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/shiftsolve:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/shipcheck",
-  "version": "0.2.0",
-  "description": "Release verification for Node and Python: tag, npm, PyPI, Registry, and GHCR must agree, or NO-GO.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-10-26T07:02:13.030858Z",
-  "published_at": "2026-10-26T07:02:13.030858Z",
-  "repository_url": "https://github.com/CloudCorpRecords/shipcheck",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/shipcheck",
-    "version": "0.2.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/shipcheck:0.2.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/shopdata",
-  "version": "0.1.0",
-  "description": "Amazon data as JSON: product details, reviews, keyword search, seller profiles and catalogues.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-10T02:18:44.914866Z",
-  "published_at": "2026-11-10T02:18:44.914866Z",
-  "repository_url": "https://github.com/CloudCorpRecords/shopdata",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/shopdata",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/shopdata:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/shopdirect",
-  "version": "0.1.0",
-  "description": "Published producer shops and products on a JPYC storefront. Checkout and payment omitted.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-07T07:05:55.695481Z",
-  "published_at": "2026-12-07T07:05:55.695481Z",
-  "repository_url": "https://github.com/CloudCorpRecords/shopdirect",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/shopdirect",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/shopdirect:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/shopledger",
-  "version": "0.1.0",
-  "description": "Folsn store and catalogue reads: products, offers, beauty catalogue, ingredients, safety status.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-11T00:12:15.245095Z",
-  "published_at": "2026-12-11T00:12:15.245095Z",
-  "repository_url": "https://github.com/CloudCorpRecords/shopledger",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/shopledger",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/shopledger:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/shotframe",
-  "version": "0.1.0",
-  "description": "Render App Store and Google Play screenshots from layouts and image files via the AppScreen API.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-02T23:08:13.681513Z",
-  "published_at": "2026-11-02T23:08:13.681513Z",
-  "repository_url": "https://github.com/CloudCorpRecords/shotframe",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/shotframe",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/shotframe:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/signalfeed",
-  "version": "0.1.0",
-  "description": "US filing-event streams in one schema: insider clusters, 13D/G, 13F, 8-K, Form D, FDA and more.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-04T02:21:48.754732Z",
-  "published_at": "2026-11-04T02:21:48.754732Z",
-  "repository_url": "https://github.com/CloudCorpRecords/signalfeed",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/signalfeed",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/signalfeed:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/signverify",
-  "version": "0.1.0",
-  "description": "Signing-evidence verification: receipts by hash, timestamp proofs, audit chains, rebuilt.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-11T04:28:37.517272Z",
-  "published_at": "2026-12-11T04:28:37.517272Z",
-  "repository_url": "https://github.com/CloudCorpRecords/signverify",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/signverify",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/signverify:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/simscout",
-  "version": "0.1.0",
-  "description": "Compare travel eSIM plans by country, trip length and data, with live catalog prices.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-04T16:28:15.719106Z",
-  "published_at": "2026-11-04T16:28:15.719106Z",
-  "repository_url": "https://github.com/CloudCorpRecords/simscout",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/simscout",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/simscout:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/simvoyage",
-  "version": "0.1.0",
-  "description": "Travel eSIM catalogue: plans, plan details, destination coverage and cheapest plans.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-11T03:28:55.106211Z",
-  "published_at": "2026-12-11T03:28:55.106211Z",
-  "repository_url": "https://github.com/CloudCorpRecords/simvoyage",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/simvoyage",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/simvoyage:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/sitedoctor",
-  "version": "0.1.0",
-  "description": "SEO site audits, issue search, Google visibility checks and improvement plans for your sites.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-04T08:37:08.302169Z",
-  "published_at": "2026-11-04T08:37:08.302169Z",
-  "repository_url": "https://github.com/CloudCorpRecords/sitedoctor",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/sitedoctor",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/sitedoctor:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/sitedossier",
-  "version": "0.1.0",
-  "description": "Keyless discovery over Lazyweb published pages: search, pricing, comparisons and fit checks.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-21T04:06:19.23232Z",
-  "published_at": "2026-11-21T04:06:19.23232Z",
-  "repository_url": "https://github.com/CloudCorpRecords/sitedossier",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/sitedossier",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/sitedossier:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/sitedrop",
-  "version": "0.1.0",
-  "description": "Publish and edit hosted websites: deploy a site, list its files, update a file, rebuilt.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T22:51:08.755901Z",
-  "published_at": "2026-12-15T22:51:08.755901Z",
-  "repository_url": "https://github.com/CloudCorpRecords/sitedrop",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/sitedrop",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/sitedrop:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/siteguide",
-  "version": "0.1.0",
-  "description": "Read and link the ikeytz locksmith website content: services, prices, areas, FAQ and guides.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-04T07:12:16.175472Z",
-  "published_at": "2026-11-04T07:12:16.175472Z",
-  "repository_url": "https://github.com/CloudCorpRecords/siteguide",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/siteguide",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/siteguide:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/sitehost-port",
-  "version": "0.1.0",
-  "description": "Netlify sites, deploys and builds as MCP tools.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-02T01:43:28.656271Z",
-  "published_at": "2026-11-02T01:43:28.656271Z",
-  "repository_url": "https://github.com/CloudCorpRecords/sitehost-port",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/sitehost-port",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/sitehost-port:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/siterules",
-  "version": "0.1.0",
-  "description": "A web platform's published health status, llms.txt overview and robots.txt crawler policy.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-08T18:06:57.473219Z",
-  "published_at": "2026-12-08T18:06:57.473219Z",
-  "repository_url": "https://github.com/CloudCorpRecords/siterules",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/siterules",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/siterules:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/sitestatus",
-  "version": "0.1.0",
-  "description": "Website up/down checks from two continents, outage lists, uptime history and TLS expiry.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-16T00:51:55.332892Z",
-  "published_at": "2026-11-16T00:51:55.332892Z",
-  "repository_url": "https://github.com/CloudCorpRecords/sitestatus",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/sitestatus",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/sitestatus:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/sizecheck",
-  "version": "0.1.0",
-  "description": "PR blast-radius score from changed files and exports, with per-directory split suggestions.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-02T16:47:48.040377Z",
-  "published_at": "2026-11-02T16:47:48.040377Z",
-  "repository_url": "https://github.com/CloudCorpRecords/sizecheck",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/sizecheck",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/sizecheck:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/sizeverdict",
-  "version": "0.1.0",
-  "description": "Weigh a dependency's bundle cost from supplied module sizes, with shipped overlap netted.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-03T02:00:37.525471Z",
-  "published_at": "2026-11-03T02:00:37.525471Z",
-  "repository_url": "https://github.com/CloudCorpRecords/sizeverdict",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/sizeverdict",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/sizeverdict:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/skillcheck",
-  "version": "0.1.1",
-  "description": "Validate a SKILL.md file: frontmatter, structure, links, and referenced files, deterministically.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T20:34:14.498719Z",
-  "published_at": "2026-12-15T20:34:14.498719Z",
-  "repository_url": "https://github.com/CloudCorpRecords/skillcheck",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/skillcheck",
-    "version": "0.1.1",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/skillcheck:0.1.1",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/skillfolio",
-  "version": "0.1.0",
-  "description": "Public agent-skills catalogue: search skills, read a skill in full, and browse its collections.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-26T09:52:15.698572Z",
-  "published_at": "2026-11-26T09:52:15.698572Z",
-  "repository_url": "https://github.com/CloudCorpRecords/skillfolio",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/skillfolio",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/skillfolio:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/skillstats",
-  "version": "0.1.0",
-  "description": "SkillSelect EOI statistics: snapshots, history, score distributions, invitation rounds, cutoffs.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-07T04:38:45.780814Z",
-  "published_at": "2026-12-07T04:38:45.780814Z",
-  "repository_url": "https://github.com/CloudCorpRecords/skillstats",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/skillstats",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/skillstats:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/skyarchive",
-  "version": "0.1.0",
-  "description": "Aviation safety datasets: accidents, narratives, FAA strikes, lasers and drones.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-11T05:40:53.771646Z",
-  "published_at": "2026-12-11T05:40:53.771646Z",
-  "repository_url": "https://github.com/CloudCorpRecords/skyarchive",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/skyarchive",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/skyarchive:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/skyreport",
-  "version": "0.1.0",
-  "description": "Weather now and up to 9 days for any place, sun times, pollen and air quality data.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-08T15:46:18.333154Z",
-  "published_at": "2026-12-08T15:46:18.333154Z",
-  "repository_url": "https://github.com/CloudCorpRecords/skyreport",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/skyreport",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/skyreport:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/slicetally",
-  "version": "0.1.0",
-  "description": "3D-print slicing quotes, DFM checks and material/settings advisors over your own model files.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-07T13:02:37.311251Z",
-  "published_at": "2026-12-07T13:02:37.311251Z",
-  "repository_url": "https://github.com/CloudCorpRecords/slicetally",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/slicetally",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/slicetally:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/slidegen",
-  "version": "0.1.0",
-  "description": "AI presentation generation: decks from topics, content or files, plus job status.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T23:08:39.464052Z",
-  "published_at": "2026-12-15T23:08:39.464052Z",
-  "repository_url": "https://github.com/CloudCorpRecords/slidegen",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/slidegen",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/slidegen:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/slideport",
-  "version": "0.1.0",
-  "description": "Google Slides presentations and slides via the Slides API, as MCP tools.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-02T00:51:43.138814Z",
-  "published_at": "2026-11-02T00:51:43.138814Z",
-  "repository_url": "https://github.com/CloudCorpRecords/slideport",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/slideport",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/slideport:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/smarthome-port",
-  "version": "0.1.0",
-  "description": "Home Assistant control: entity states, services, history, config, templates, and events.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-02T00:15:12.661474Z",
-  "published_at": "2026-11-02T00:15:12.661474Z",
-  "repository_url": "https://github.com/CloudCorpRecords/smarthome-port",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/smarthome-port",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/smarthome-port:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/snapgap",
-  "version": "0.1.0",
-  "description": "Snap creator monetization: published rules, rule changes, eligibility and gap calculators.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-11T03:59:46.235683Z",
-  "published_at": "2026-12-11T03:59:46.235683Z",
-  "repository_url": "https://github.com/CloudCorpRecords/snapgap",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/snapgap",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/snapgap:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/sociallens",
-  "version": "0.1.0",
-  "description": "Rolli IQ social search and analytics: keyword, user and expert searches, agents, usage.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-02T10:31:39.120261Z",
-  "published_at": "2026-11-02T10:31:39.120261Z",
-  "repository_url": "https://github.com/CloudCorpRecords/sociallens",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/sociallens",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/sociallens:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/softcosts",
-  "version": "0.1.0",
-  "description": "Field-service software pricing, verified: plans, per-user fees and team-size totals.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-10T15:24:23.865889Z",
-  "published_at": "2026-12-10T15:24:23.865889Z",
-  "repository_url": "https://github.com/CloudCorpRecords/softcosts",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/softcosts",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/softcosts:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/softindex",
-  "version": "0.1.0",
-  "description": "Published software and AI-tool catalogue: keyword search and entry reads with sources.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-07T07:13:14.933302Z",
-  "published_at": "2026-12-07T07:13:14.933302Z",
-  "repository_url": "https://github.com/CloudCorpRecords/softindex",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/softindex",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/softindex:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/solarcalc",
-  "version": "0.1.0",
-  "description": "Florida solar cost calculator: system size, panels, battery and cost from your electricity bill.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-10T22:27:41.970796Z",
-  "published_at": "2026-12-10T22:27:41.970796Z",
-  "repository_url": "https://github.com/CloudCorpRecords/solarcalc",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/solarcalc",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/solarcalc:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/solarsize",
-  "version": "0.1.0",
-  "description": "Solar and battery sizing for Iran: BESS calculator, product picks, load templates, guides, contacts.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-06T10:50:03.561914Z",
-  "published_at": "2026-12-06T10:50:03.561914Z",
-  "repository_url": "https://github.com/CloudCorpRecords/solarsize",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/solarsize",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/solarsize:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/sourcelens",
-  "version": "0.1.0",
-  "description": "China sourcing, inspection and supplier verification: rates, fees, guides.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-16T02:58:37.781583Z",
-  "published_at": "2026-11-16T02:58:37.781583Z",
-  "repository_url": "https://github.com/CloudCorpRecords/sourcelens",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/sourcelens",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/sourcelens:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/spainlaw",
-  "version": "0.1.0",
-  "description": "Spain legal guidance: published articles, visa routes, Beckham checks, residency and tax.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-17T18:16:27.66159Z",
-  "published_at": "2026-11-17T18:16:27.66159Z",
-  "repository_url": "https://github.com/CloudCorpRecords/spainlaw",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/spainlaw",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/spainlaw:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/sparkarea",
-  "version": "0.1.0",
-  "description": "Published electrician-referral service facts and a ZIP service-area check for Kansas City.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-07T03:41:31.750352Z",
-  "published_at": "2026-12-07T03:41:31.750352Z",
-  "repository_url": "https://github.com/CloudCorpRecords/sparkarea",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/sparkarea",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/sparkarea:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/speccheck",
-  "version": "0.1.0",
-  "description": "Verify every spec requirement is claimed by an issue, PR, or code reference; list gaps.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-03T00:40:05.497957Z",
-  "published_at": "2026-11-03T00:40:05.497957Z",
-  "repository_url": "https://github.com/CloudCorpRecords/speccheck",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/speccheck",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/speccheck:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/specforge",
-  "version": "0.1.0",
-  "description": "Spec-driven development locally: specs, constitutions, plans, tasks, git and quality checks.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-11-02T10:00:29.498919Z",
-  "published_at": "2026-11-02T10:00:29.498919Z",
-  "repository_url": "https://github.com/CloudCorpRecords/specforge",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/specforge",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/specforge:0.1.0",
-    "runtimeHint": "docker",
-    "transport": {
-     "type": "stdio"
-    },
-    "runtimeArguments": [
-     {
-      "type": "named",
-      "name": "--rm"
-     },
-     {
-      "type": "named",
-      "name": "-i"
-     }
-    ],
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   }
-  ],
-  "remotes": null
- },
- {
-  "name": "io.github.CloudCorpRecords/speciesid",
-  "version": "0.1.0",
-  "description": "Identify plants, insects, mushrooms and crop problems from caller-supplied photos.",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-06T09:14:07.773969Z",
-  "published_at": "2026-12-06T09:14:07.773969Z",
-  "repository_url": "https://github.com/CloudCorpRecords/speciesid",
-  "repository_source": "github",
-  "packages": [
-   {
-    "registryType": "npm",
-    "registryBaseUrl": "https://registry.npmjs.org",
-    "identifier": "@reneturcios/speciesid",
-    "version": "0.1.0",
-    "runtimeHint": "npx",
-    "transport": {
-     "type": "stdio"
-    },
-    "packageArguments": [
-     {
-      "type": "positional",
-      "value": "mcp"
-     }
-    ]
-   },
-   {
-    "registryType": "oci",
-    "identifier": "ghcr.io/cloudcorprecords/speciesid:0.1.0",
     "runtimeHint": "docker",
     "transport": {
      "type": "stdio"
