@@ -30,6 +30,7 @@ The check applies no other rule and assigns no grade. An accepted submission is 
 | `data/registry/registry-NNN.json` | Every server in the Official MCP Registry (latest version), 5,000 per file, sorted by name, e-mail addresses replaced by `[email]` |
 | `data/submissions.json` | Accepted submissions: `repo`, `type`, `issue`, `by_owner`, `submitted_at` |
 | `data/known-repos.txt` | Every GitHub repo any harvest has fetched in full. They are in `repos` of every harvest; their facts are fetched again on `full` and `refresh` runs and carried over from the previous harvest on `new` runs |
+| `data/bundles/link-lists.json` | Link lists (format `kickindata-link-lists/1`): each repository of the Kickinpon library whose root README links at least 20 GitHub repositories, the commit that was read, and the `owner/repo` names it links (`linked`). No README text is stored. Every linked repository was added to `data/known-repos.txt` on 2026-12-23, so the harvest fetches its facts, whatever its stars. `not_added` lists the linked repositories left out because their name contains a term from `config/ban-risk.json`, with the rule id and the term |
 | `data/known-registry-names.txt` | Every Official MCP Registry server name any harvest has published |
 | `data/prices/api-prices.json` | Prices of model APIs copied from two open-licensed public price tables (format below) |
 
