@@ -9,7 +9,7 @@ Helps agents improve how their users use AI: AI use review, tool library, ready-
 <!-- /kickinpon:about_short -->
 
 <!-- kickinpon:counts -->
-Kickinpon lists 7,000+ components, 7,000+ of them with a prepared card, and 160 ready-made workflows.
+Kickinpon lists 17,000+ components, 7,000+ of them with a prepared card, and 160 ready-made workflows.
 <!-- /kickinpon:counts -->
 
 ## Submit your component
