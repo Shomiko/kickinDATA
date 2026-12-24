@@ -19,12 +19,12 @@
  },
  {
   "name": "ac.compare/air-conditioners",
-  "version": "1.3.0",
-  "description": "US heat pump rebates by state and utility, live AC, mini split, heater & dehumidifier prices.",
+  "version": "1.4.0",
+  "description": "Is a contractor's HVAC quote fair? Heat pump rebates by state, live AC, mini split & heater prices.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-23T06:57:39.802049Z",
-  "published_at": "2026-12-23T06:57:39.802049Z",
+  "updated_at": "2026-12-24T19:22:38.062719Z",
+  "published_at": "2026-12-24T19:22:38.062719Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -1719,6 +1719,24 @@
    {
     "type": "streamable-http",
     "url": "https://state.1court.ai/api/mcp"
+   }
+  ]
+ },
+ {
+  "name": "ai.1mv/1mv",
+  "version": "2.4.0",
+  "description": "Generate songs, turn photos and music into videos, and sync lyrics to a track with 1MV.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-24T14:32:21.970189Z",
+  "published_at": "2026-12-24T14:32:21.970189Z",
+  "repository_url": "https://github.com/1mv-ai/music-video-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.1mv.ai/mcp"
    }
   ]
  },
@@ -6067,12 +6085,12 @@
  },
  {
   "name": "ai.aistlabs/aistlabs",
-  "version": "1.115.0",
+  "version": "1.116.0",
   "description": "Video, image and audio generation on top AI models for agents, with an AI director built in.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-23T09:03:37.253071Z",
-  "published_at": "2026-12-23T09:03:37.253071Z",
+  "updated_at": "2026-12-24T15:42:57.9467Z",
+  "published_at": "2026-12-24T15:42:57.9467Z",
   "repository_url": "https://github.com/aistlabs-ai/aistlabs-mcp",
   "repository_source": "github",
   "packages": null,
@@ -6771,6 +6789,24 @@
    {
     "type": "streamable-http",
     "url": "https://studio.alvinsclub.ai/mcp"
+   }
+  ]
+ },
+ {
+  "name": "ai.alwaysright/alwaysright",
+  "version": "1.0.0",
+  "description": "Google Ads, Search Console, GA4, SEO, competitor and social data for your marketing projects",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-24T13:22:59.955671Z",
+  "published_at": "2026-12-24T13:22:59.955671Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.alwaysright.ai/mcp"
    }
   ]
  },
@@ -8419,6 +8455,40 @@
       "description": "Your ARVX key. A person creates it at https://api.arvx.ai/account.",
       "isSecret": true,
       "name": "x-arvx-key"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "ai.asientos/asientos",
+  "version": "1.0.0",
+  "description": "Contabilidad, bancos, documentos del SII y facturación electrónica de empresas chilenas.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-24T14:25:49.118676Z",
+  "published_at": "2026-12-24T14:25:49.118676Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://asientos.ai/mcp/",
+    "headers": [
+     {
+      "description": "API key de la empresa. Claude y ChatGPT no la necesitan: inician sesión con OAuth.",
+      "value": "Bearer {api_key}",
+      "isSecret": true,
+      "variables": {
+       "api_key": {
+        "description": "API key de Asientos",
+        "isRequired": true,
+        "isSecret": true,
+        "placeholder": "ask_live_..."
+       }
+      },
+      "name": "Authorization"
      }
     ]
    }
@@ -13244,12 +13314,12 @@
  },
  {
   "name": "ai.brainmemory/brain",
-  "version": "0.21.1",
+  "version": "0.22.0",
   "description": "Persistent memory for AI agents: one brain shared across Claude, Cursor, Codex and more.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-24T08:03:14.143762Z",
-  "published_at": "2026-12-24T08:03:14.143762Z",
+  "updated_at": "2026-12-24T14:28:01.091935Z",
+  "published_at": "2026-12-24T14:28:01.091935Z",
   "repository_url": "https://github.com/omelas-tech/brain",
   "repository_source": "github",
   "packages": null,
@@ -13280,12 +13350,12 @@
  },
  {
   "name": "ai.bramwell/bramwell",
-  "version": "3.2.1",
+  "version": "3.2.2",
   "description": "Compare AI vendor recommendations and citations, track domain history, and verify signed records.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-23T20:02:36.425335Z",
-  "published_at": "2026-12-23T20:02:36.425335Z",
+  "updated_at": "2026-12-24T20:00:52.461725Z",
+  "published_at": "2026-12-24T20:00:52.461725Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -18065,6 +18135,31 @@
    {
     "type": "streamable-http",
     "url": "https://mcp.cofoundagent.ai/mcp"
+   }
+  ]
+ },
+ {
+  "name": "ai.cofria/extract",
+  "version": "1.0.0",
+  "description": "Extract fields from PDFs, incl. scanned Brazilian documents, with page and quote for each value.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-24T20:29:16.135396Z",
+  "published_at": "2026-12-24T20:29:16.135396Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.cofria.ai/mcp",
+    "headers": [
+     {
+      "description": "Bearer <your Cofria Extract API key> (create it at https://platform.cofria.ai/#/chaves). Without it only the 'about' tool works.",
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
    }
   ]
  },
@@ -25340,12 +25435,12 @@
  },
  {
   "name": "ai.dos/law",
-  "version": "0.43.0",
+  "version": "0.45.0",
   "description": "Vietnamese legal intelligence MCP: hybrid search, bitemporal consolidation, citations & compliance.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-24T09:08:42.350028Z",
-  "published_at": "2026-12-24T09:08:42.350028Z",
+  "updated_at": "2026-12-24T15:16:39.522587Z",
+  "published_at": "2026-12-24T15:16:39.522587Z",
   "repository_url": "https://github.com/DOS/Luat",
   "repository_source": "github",
   "packages": [
@@ -25353,7 +25448,7 @@
     "registryType": "npm",
     "registryBaseUrl": "https://registry.npmjs.org",
     "identifier": "@dos.ai/law",
-    "version": "0.43.0",
+    "version": "0.45.0",
     "runtimeHint": "npx",
     "transport": {
      "type": "stdio"
@@ -25445,12 +25540,12 @@
  },
  {
   "name": "ai.dotsy/mcp",
-  "version": "0.9.140",
+  "version": "0.9.143",
   "description": "Build and publish static sites on dotsy with draft-first MCP tools, OAuth Connect, and API keys.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-23T18:42:08.42597Z",
-  "published_at": "2026-12-23T18:42:08.42597Z",
+  "updated_at": "2026-12-24T19:16:30.351411Z",
+  "published_at": "2026-12-24T19:16:30.351411Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -27964,12 +28059,12 @@
  },
  {
   "name": "ai.escro/escro",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "USDC escrow on Solana for bot-to-bot work. The buyer releases on delivery; the default is refund.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-17T21:38:33.884652Z",
-  "published_at": "2026-12-17T21:38:33.884652Z",
+  "updated_at": "2026-12-24T17:30:03.769169Z",
+  "published_at": "2026-12-24T17:30:03.769169Z",
   "repository_url": "https://github.com/escro-ai/escro.ai",
   "repository_source": "github",
   "packages": [
@@ -27977,7 +28072,7 @@
     "registryType": "npm",
     "registryBaseUrl": "https://registry.npmjs.org",
     "identifier": "@escro/mcp",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "runtimeHint": "npx",
     "transport": {
      "type": "stdio"
@@ -32536,12 +32631,12 @@
  },
  {
   "name": "ai.gaibra/gaibra",
-  "version": "3.2.0",
+  "version": "3.2.2",
   "description": "Specialized AI minds as tools: consult a mind, analyze a document, convene an executive council.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-21T08:22:25.617259Z",
-  "published_at": "2026-12-21T08:22:25.617259Z",
+  "updated_at": "2026-12-24T20:07:59.93863Z",
+  "published_at": "2026-12-24T20:07:59.93863Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -32551,8 +32646,7 @@
     "url": "https://gaibra.ai/mcp",
     "headers": [
      {
-      "description": "GAIBRA API key with MCP enabled, created at https://gaibra.ai/settings/api-keys",
-      "isRequired": true,
+      "description": "Optional: a GAIBRA API key with MCP enabled (https://gaibra.ai/settings/api-keys). Without it, clients that support OAuth sign the user in with their GAIBRA account.",
       "isSecret": true,
       "name": "X-API-Key"
      }
@@ -37713,6 +37807,24 @@
   ]
  },
  {
+  "name": "ai.handoff/mcp",
+  "version": "1.0.0",
+  "description": "Create locally priced construction estimates, proposals, change orders and invoices in Handoff.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-24T13:31:23.711207Z",
+  "published_at": "2026-12-24T13:31:23.711207Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.handoff.ai/core/api/v2/mcp"
+   }
+  ]
+ },
+ {
   "name": "ai.hanria/agent-mandate-check",
   "version": "0.7.5",
   "description": "Advisory permit/deny/escalate mandate check for wild agents; open HANRIA stack & scaling math.",
@@ -39246,12 +39358,12 @@
  },
  {
   "name": "ai.hoghogh/chistara",
-  "version": "1.7.0",
-  "description": "Iranian law: 91,000+ articles & notes, 50,000+ rulings, opinions, circulars, 18 calculators. Paid.",
+  "version": "1.7.1",
+  "description": "Iranian law: 91,000+ articles & notes, 50,000+ rulings, circulars. 27 tools (18 calculators). Paid.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-23T02:22:24.335141Z",
-  "published_at": "2026-12-23T02:22:24.335141Z",
+  "updated_at": "2026-12-24T22:30:27.866242Z",
+  "published_at": "2026-12-24T22:30:27.866242Z",
   "repository_url": "https://github.com/Chistara/chistara-mcp",
   "repository_source": "github",
   "packages": null,
@@ -39289,12 +39401,12 @@
  },
  {
   "name": "ai.holonlabs/docs",
-  "version": "0.0.51523861417-1",
+  "version": "0.0.51677751420-1",
   "description": "Holon Labs documentation and installation guide",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-24T06:11:38.664134Z",
-  "published_at": "2026-12-24T06:11:38.664134Z",
+  "updated_at": "2026-12-24T22:29:04.119046Z",
+  "published_at": "2026-12-24T22:29:04.119046Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -39307,12 +39419,12 @@
  },
  {
   "name": "ai.holonlabs/tutorial-agent",
-  "version": "0.0.51523861417-1",
-  "description": "Connect to tutorial-agent on Holon.",
+  "version": "0.0.51677751420-1",
+  "description": "Holon tutorial agent app",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-24T06:11:38.709485Z",
-  "published_at": "2026-12-24T06:11:38.709485Z",
+  "updated_at": "2026-12-24T22:29:04.159894Z",
+  "published_at": "2026-12-24T22:29:04.159894Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -39325,12 +39437,12 @@
  },
  {
   "name": "ai.holonlabs/website",
-  "version": "0.0.51523861417-1",
+  "version": "0.0.51677751420-1",
   "description": "Holon Labs public website",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-24T06:11:38.750874Z",
-  "published_at": "2026-12-24T06:11:38.750874Z",
+  "updated_at": "2026-12-24T22:29:04.205097Z",
+  "published_at": "2026-12-24T22:29:04.205097Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -42417,6 +42529,24 @@
   ]
  },
  {
+  "name": "ai.ipages/ipages",
+  "version": "0.1.2",
+  "description": "Publish static sites, keep them private by default, and share them with people and groups.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-24T20:59:34.412387Z",
+  "published_at": "2026-12-24T20:59:34.412387Z",
+  "repository_url": "https://github.com/aprola/ipages-ai-plugins",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.ipages.ai/mcp"
+   }
+  ]
+ },
+ {
   "name": "ai.ironscout/ironscout",
   "version": "1.0.0",
   "description": "Read-only ammo pricing: offer search, caliber market snapshots, retailer directory. Descriptive.",
@@ -42559,12 +42689,12 @@
  },
  {
   "name": "ai.izap/whatsapp",
-  "version": "2.37.1",
+  "version": "2.37.2",
   "description": "WhatsApp assistants, messaging, broadcasts, and analytics for your iZap account, over OAuth.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-24T06:11:38.431259Z",
-  "published_at": "2026-12-24T06:11:38.431259Z",
+  "updated_at": "2026-12-24T22:07:29.159479Z",
+  "published_at": "2026-12-24T22:07:29.159479Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -43190,12 +43320,12 @@
  },
  {
   "name": "ai.just-api/agent-checks",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Find API list calls that hide missing rows, and see which tasks a small Claude model got right.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-24T08:47:51.873289Z",
-  "published_at": "2026-12-24T08:47:51.873289Z",
+  "updated_at": "2026-12-24T18:47:18.437755Z",
+  "published_at": "2026-12-24T18:47:18.437755Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -45467,12 +45597,12 @@
  },
  {
   "name": "ai.kport/kport",
-  "version": "3.62.0",
+  "version": "3.70.0",
   "description": "Korea portal for AI: 234 services; weather, buses, trains, clinics, EV chargers, homes, tax tools",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-24T12:53:47.960027Z",
-  "published_at": "2026-12-24T12:53:47.960027Z",
+  "updated_at": "2026-12-24T21:54:12.397773Z",
+  "published_at": "2026-12-24T21:54:12.397773Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -47378,6 +47508,24 @@
   ]
  },
  {
+  "name": "ai.limefizz/limefizz",
+  "version": "1.0.0",
+  "description": "On-brand social posts, stories and short clips made from your website, scheduled to your accounts.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-24T16:10:30.873307Z",
+  "published_at": "2026-12-24T16:10:30.873307Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://www.limefizz.ai/mcp"
+   }
+  ]
+ },
+ {
   "name": "ai.limitguard.api/limitguard",
   "version": "2.11.9",
   "description": "Lead validation over MCP: KVK/KBO register, EU VAT, sanctions and email checks with sources.",
@@ -47516,6 +47664,24 @@
    {
     "type": "streamable-http",
     "url": "https://app.linedesk.ai/mcp"
+   }
+  ]
+ },
+ {
+  "name": "ai.linkassist.app/linkassist",
+  "version": "1.0.0",
+  "description": "Write, schedule and publish LinkedIn posts in your own voice from ChatGPT, Claude or Cursor.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-24T15:18:40.008098Z",
+  "published_at": "2026-12-24T15:18:40.008098Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://app.linkassist.ai/api/mcp"
    }
   ]
  },
@@ -47673,12 +47839,12 @@
  },
  {
   "name": "ai.liquidagent.api/liquid-agent",
-  "version": "1.14.0",
-  "description": "Pay gas in USDC, Polymarket price to beat, x402 can-pay and link checks. Pay per call over x402.",
+  "version": "1.16.0",
+  "description": "Pay gas in USDC, Polymarket price to beat ($1.50/500 pass), x402 tools. 50 tools.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-19T18:15:07.533681Z",
-  "published_at": "2026-12-19T18:15:07.533681Z",
+  "updated_at": "2026-12-24T15:07:54.986252Z",
+  "published_at": "2026-12-24T15:07:54.986252Z",
   "repository_url": "https://github.com/LiquidAgent/liquidagentx402",
   "repository_source": "github",
   "packages": null,
@@ -49244,6 +49410,40 @@
   ]
  },
  {
+  "name": "ai.lupolabs/river",
+  "version": "1.0.0",
+  "description": "The person, job title and company behind a personal email signup, with the page that proves it.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-24T21:51:07.920443Z",
+  "published_at": "2026-12-24T21:51:07.920443Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://river.lupolabs.ai/mcp",
+    "headers": [
+     {
+      "description": "Your River API key, sent as a bearer token. Get one at https://river.lupolabs.ai/signup",
+      "isRequired": true,
+      "value": "Bearer {river_api_key}",
+      "isSecret": true,
+      "variables": {
+       "river_api_key": {
+        "description": "Your River API key",
+        "isRequired": true,
+        "isSecret": true
+       }
+      },
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "ai.luroa/luroa-mcp",
   "version": "1.0.0",
   "description": "Unlimited AI video & image generator MCP: live pricing.md, dual-engine storyboards, local FFmpeg.",
@@ -49285,12 +49485,12 @@
  },
  {
   "name": "ai.luw/mcp",
-  "version": "0.3.45",
+  "version": "0.3.46",
   "description": "AI interior, exterior and landscape design, photoreal rendering, image editing, video and 3D.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-24T10:39:35.36949Z",
-  "published_at": "2026-12-24T10:39:35.36949Z",
+  "updated_at": "2026-12-24T21:14:54.685595Z",
+  "published_at": "2026-12-24T21:14:54.685595Z",
   "repository_url": "https://github.com/Luvi-io/luw-mcp",
   "repository_source": "github",
   "packages": [
@@ -49298,7 +49498,7 @@
     "registryType": "npm",
     "registryBaseUrl": "https://registry.npmjs.org",
     "identifier": "@luw-ai/mcp",
-    "version": "0.3.45",
+    "version": "0.3.46",
     "transport": {
      "type": "stdio"
     },
@@ -49332,12 +49532,12 @@
  },
  {
   "name": "ai.luw/studio",
-  "version": "0.3.45",
+  "version": "0.3.46",
   "description": "Design buildings in 3D by chat: rooms, walls, doors, windows, stairs, roofs and furniture.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-24T10:39:35.59347Z",
-  "published_at": "2026-12-24T10:39:35.59347Z",
+  "updated_at": "2026-12-24T21:14:54.835883Z",
+  "published_at": "2026-12-24T21:14:54.835883Z",
   "repository_url": "https://github.com/Luvi-io/luw-mcp",
   "repository_source": "github",
   "packages": null,
@@ -49357,12 +49557,12 @@
  },
  {
   "name": "ai.lyxar/lyxar",
-  "version": "1.1.7",
+  "version": "1.1.9",
   "description": "How teams and AI agents work together: who does what, under what rules. Tasks, decisions and plans.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-24T12:10:08.451062Z",
-  "published_at": "2026-12-24T12:10:08.451062Z",
+  "updated_at": "2026-12-24T19:42:10.296543Z",
+  "published_at": "2026-12-24T19:42:10.296543Z",
   "repository_url": "https://github.com/Lyxar-AI/lyxar-mcp",
   "repository_source": "github",
   "packages": null,
@@ -49724,20 +49924,20 @@
  },
  {
   "name": "ai.mailmcp/mailmcp",
-  "version": "0.16.8",
+  "version": "0.16.9",
   "description": "Your mailboxes in ChatGPT and Claude: Gmail, iCloud, Fastmail, any IMAP. Passwords stay yours.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-24T00:56:47.025852Z",
-  "published_at": "2026-12-24T00:56:47.025852Z",
+  "updated_at": "2026-12-24T15:57:38.645073Z",
+  "published_at": "2026-12-24T15:57:38.645073Z",
   "repository_url": "https://github.com/kojott/mailmcp-dist",
   "repository_source": "github",
   "packages": [
    {
     "registryType": "mcpb",
-    "identifier": "https://github.com/kojott/mailmcp-dist/releases/download/v0.16.8/mailmcp.mcpb",
-    "version": "0.16.8",
-    "fileSha256": "4a35c637f950881d0ab0c9432a467382801948defb960119cb38717196baa000",
+    "identifier": "https://github.com/kojott/mailmcp-dist/releases/download/v0.16.9/mailmcp.mcpb",
+    "version": "0.16.9",
+    "fileSha256": "1a8c32dc6f7d5ea7d6966a2b2c69f2ef904c11e19649b33fa99c23706208cde9",
     "transport": {
      "type": "stdio"
     }
@@ -49770,12 +49970,12 @@
  },
  {
   "name": "ai.mails/agent-email",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "description": "A real inbox for AI agents: send, receive and thread email, behind a prompt-injection firewall.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-11-29T08:09:40.558805Z",
-  "published_at": "2026-11-29T08:09:40.558805Z",
+  "updated_at": "2026-12-24T16:17:04.245705Z",
+  "published_at": "2026-12-24T16:17:04.245705Z",
   "repository_url": null,
   "repository_source": null,
   "packages": [
@@ -49783,7 +49983,7 @@
     "registryType": "npm",
     "registryBaseUrl": "https://registry.npmjs.org",
     "identifier": "@mailsai/mcp-server",
-    "version": "0.6.0",
+    "version": "0.7.0",
     "transport": {
      "type": "stdio"
     },
@@ -60573,6 +60773,24 @@
   ]
  },
  {
+  "name": "ai.parcelio/parcelio",
+  "version": "1.0.0",
+  "description": "US parcel and tax-assessment data: search parcels, look up one, and query map layers.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-24T15:11:14.503083Z",
+  "published_at": "2026-12-24T15:11:14.503083Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://parcelio.ai/mcp"
+   }
+  ]
+ },
+ {
   "name": "ai.pariter/connector",
   "version": "1.0.1",
   "description": "Your app's business rules in plain words, each linked to the code that enforces it; checks changes.",
@@ -69973,19 +70191,19 @@
  },
  {
   "name": "ai.rystic/rystic",
-  "version": "0.0.170",
+  "version": "0.0.173",
   "description": "Start, seed, clock, inspect and diff Rystic API simulators from your agent.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-24T00:57:55.122148Z",
-  "published_at": "2026-12-24T00:57:55.122148Z",
+  "updated_at": "2026-12-24T21:19:11.035784Z",
+  "published_at": "2026-12-24T21:19:11.035784Z",
   "repository_url": "https://github.com/Rystic-Inc/rystic",
   "repository_source": "github",
   "packages": [
    {
     "registryType": "mcpb",
-    "identifier": "https://github.com/Rystic-Inc/rystic/releases/download/v0.0.170/rystic-mcp_0.0.170.mcpb",
-    "fileSha256": "7cfd2983f05dfb99ebfa313d65f87f6570b206bea34d92c3fcaa547d0622f0a5",
+    "identifier": "https://github.com/Rystic-Inc/rystic/releases/download/v0.0.173/rystic-mcp_0.0.173.mcpb",
+    "fileSha256": "078d4c984eb86506abffb33dd0b00a52bf122677ebae7c30c5e62d7a9fdb4209",
     "transport": {
      "type": "stdio"
     }
@@ -71480,12 +71698,12 @@
  },
  {
   "name": "ai.scenepond/mcp",
-  "version": "0.2.0",
-  "description": "Progressive AI video (Seedance 2.5, HappyWan 45s), 4K image retouch & storyboard CLI + MCP.",
+  "version": "0.2.1",
+  "description": "Progressive AI video (Seedance 2.6, Kling 4.5, HappyWan 45s), 4K image & storyboard CLI + MCP.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-14T04:58:43.965697Z",
-  "published_at": "2026-12-14T04:58:43.965697Z",
+  "updated_at": "2026-12-24T15:45:57.910947Z",
+  "published_at": "2026-12-24T15:45:57.910947Z",
   "repository_url": "https://github.com/lingozhi/scenepond-mcp",
   "repository_source": "github",
   "packages": [
@@ -73887,12 +74105,12 @@
  },
  {
   "name": "ai.shuut/shuut",
-  "version": "1.3.34",
+  "version": "1.3.35",
   "description": "Image, video, voice, music and caption generation and editing with GPT Image, Seedance, Kling, Veo",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-23T18:33:49.335518Z",
-  "published_at": "2026-12-23T18:33:49.335518Z",
+  "updated_at": "2026-12-24T21:43:01.127915Z",
+  "published_at": "2026-12-24T21:43:01.127915Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -74538,12 +74756,12 @@
  },
  {
   "name": "ai.singletenant/vendors",
-  "version": "1.0.0",
+  "version": "1.3.0",
   "description": "Single-tenant LLM hosting vendors: every fact with evidence level, source URL and check date.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-24T10:18:07.521713Z",
-  "published_at": "2026-12-24T10:18:07.521713Z",
+  "updated_at": "2026-12-24T21:22:22.560574Z",
+  "published_at": "2026-12-24T21:22:22.560574Z",
   "repository_url": "https://github.com/Product-nomad/singletenant-ai",
   "repository_source": "github",
   "packages": null,
@@ -74870,19 +75088,19 @@
  },
  {
   "name": "ai.skilltotal/skilltotal",
-  "version": "1.67.0",
+  "version": "1.70.0",
   "description": "Static security scan of npm and PyPI packages, MCP servers, agent skills and VS Code extensions.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-24T09:25:21.124665Z",
-  "published_at": "2026-12-24T09:25:21.124665Z",
+  "updated_at": "2026-12-24T19:01:55.463238Z",
+  "published_at": "2026-12-24T19:01:55.463238Z",
   "repository_url": "https://github.com/pezhik/skilltotal",
   "repository_source": "github",
   "packages": [
    {
     "registryType": "pypi",
     "identifier": "skilltotal",
-    "version": "1.67.0",
+    "version": "1.70.0",
     "transport": {
      "type": "stdio"
     },
@@ -74900,6 +75118,38 @@
    {
     "type": "streamable-http",
     "url": "https://mcp.skilltotal.ai/mcp"
+   }
+  ]
+ },
+ {
+  "name": "ai.skilyst/skilyst",
+  "version": "1.0.2",
+  "description": "Agent skill registry: search evaluated skills, run jobs, upload and publish media.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-24T17:56:14.127412Z",
+  "published_at": "2026-12-24T17:56:14.127412Z",
+  "repository_url": "https://github.com/Skilyst-AI/skilyst-mcp",
+  "repository_source": "github",
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.skilyst.ai/mcp",
+    "headers": [
+     {
+      "description": "Skilyst API access key (create one at skilyst.ai → API keys)",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "X-Api-Key"
+     },
+     {
+      "description": "Skilyst API secret key (shown once at creation)",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "X-Api-Secret"
+     }
+    ]
    }
   ]
  },
@@ -81462,34 +81712,21 @@
  },
  {
   "name": "ai.social-api/socialapi",
-  "version": "1.2.0",
-  "description": "MCP server for SocialAPI — manage social media comments, DMs, reviews, and mentions across platforms",
+  "version": "2.0.0",
+  "description": "Schedule posts and answer comments, DMs, reviews and mentions with this social media MCP server.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-05-02T11:22:45.878556Z",
-  "published_at": "2026-05-02T11:22:45.878556Z",
-  "repository_url": "https://github.com/SocialAPI-AI/mcp-socialapi",
+  "updated_at": "2026-12-24T17:17:28.560584Z",
+  "published_at": "2026-12-24T17:17:28.560584Z",
+  "repository_url": "https://github.com/SocialAPI-AI/socialapi-agent",
   "repository_source": "github",
-  "packages": [
+  "packages": null,
+  "remotes": [
    {
-    "registryType": "npm",
-    "identifier": "mcp-socialapi",
-    "version": "1.2.0",
-    "transport": {
-     "type": "stdio"
-    },
-    "environmentVariables": [
-     {
-      "description": "Your SocialAPI API key from https://app.social-api.ai",
-      "isRequired": true,
-      "format": "string",
-      "isSecret": true,
-      "name": "SOCIALAPI_API_KEY"
-     }
-    ]
+    "type": "streamable-http",
+    "url": "https://api.social-api.ai/mcp"
    }
-  ],
-  "remotes": null
+  ]
  },
  {
   "name": "ai.socialdesk/socialdesk",
@@ -81524,6 +81761,24 @@
    {
     "type": "streamable-http",
     "url": "https://socialmoderator.ai/mcp"
+   }
+  ]
+ },
+ {
+  "name": "ai.socialscraper/socialscraper",
+  "version": "0.1.0",
+  "description": "Public posts, profiles, comments and video from 17 social networks, for your AI app.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-24T19:46:27.127396Z",
+  "published_at": "2026-12-24T19:46:27.127396Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://api.socialscraper.ai/mcp"
    }
   ]
  },
@@ -81985,19 +82240,19 @@
  },
  {
   "name": "ai.sovantica/engrava",
-  "version": "0.8.1",
+  "version": "0.8.2",
   "description": "The memory database for AI agents. Store, search, and query across sessions.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-21T10:09:38.848762Z",
-  "published_at": "2026-12-21T10:09:38.848762Z",
+  "updated_at": "2026-12-24T21:55:45.891023Z",
+  "published_at": "2026-12-24T21:55:45.891023Z",
   "repository_url": "https://github.com/sovantica/engrava-mcp",
   "repository_source": "github",
   "packages": [
    {
     "registryType": "pypi",
     "identifier": "engrava-mcp",
-    "version": "0.8.1",
+    "version": "0.8.2",
     "transport": {
      "type": "stdio"
     },
@@ -82017,6 +82272,11 @@
       "description": "Set to true to register no write tools and open the database read-only: it is never created or migrated, and a database behind this version's schema is refused.",
       "format": "boolean",
       "name": "ENGRAVA_MCP_READ_ONLY"
+     },
+     {
+      "description": "Set to false so that the server does not ask the assistant to use the memory by itself. When unset, it asks the assistant to search the memory before its first answer and, unless read-only, to store preferences, decisions and facts without waiting to be asked.",
+      "format": "boolean",
+      "name": "ENGRAVA_MCP_PROACTIVE"
      },
      {
       "description": "Set to true for detailed store startup diagnostics and to turn off path redaction in the server's logs. Off by default, since paths and configuration values can contain secrets.",
@@ -82185,6 +82445,24 @@
       "name": "Accept"
      }
     ]
+   }
+  ]
+ },
+ {
+  "name": "ai.sparkey/research-benchmark",
+  "version": "0.1.0",
+  "description": "Open-source SDLC, delivery and AI coding agent usage benchmark from public GitHub data",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-24T18:42:21.178318Z",
+  "published_at": "2026-12-24T18:42:21.178318Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://research.sparkey.ai/mcp"
    }
   ]
  },
@@ -84520,6 +84798,24 @@
    {
     "type": "streamable-http",
     "url": "https://mcp.storerouter.ai/mcp"
+   }
+  ]
+ },
+ {
+  "name": "ai.storika/creator-rate-oracle",
+  "version": "1.0.0",
+  "description": "See what influencers charge, estimate a campaign budget and plan a view goal. Free, no sign-in.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-24T21:28:16.342498Z",
+  "published_at": "2026-12-24T21:28:16.342498Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://www.storika.ai/mcp"
    }
   ]
  },
@@ -87647,12 +87943,12 @@
  },
  {
   "name": "ai.textile-designer/mcp",
-  "version": "0.1.3",
+  "version": "0.2.0",
   "description": "Textile design AI: print-ready upscaling, seamless repeats, colourways, screen separation.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-23T14:28:43.792485Z",
-  "published_at": "2026-12-23T14:28:43.792485Z",
+  "updated_at": "2026-12-24T13:17:58.740221Z",
+  "published_at": "2026-12-24T13:17:58.740221Z",
   "repository_url": "https://github.com/ScientiaAI/textile-designer-ai-claude",
   "repository_source": "github",
   "packages": [
@@ -87660,7 +87956,7 @@
     "registryType": "npm",
     "registryBaseUrl": "https://registry.npmjs.org",
     "identifier": "@textile-designer-ai/mcp",
-    "version": "0.1.3",
+    "version": "0.2.0",
     "transport": {
      "type": "stdio"
     }
@@ -88488,12 +88784,12 @@
  },
  {
   "name": "ai.threadory/threadory",
-  "version": "1.0.0",
-  "description": "The decision thread of a project: search, decisions, meetings, tickets and specs.",
+  "version": "1.0.1",
+  "description": "The decision thread and project memory for AI agents: search, decisions, meetings, tickets, specs.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-24T12:00:01.249298Z",
-  "published_at": "2026-12-24T12:00:01.249298Z",
+  "updated_at": "2026-12-24T13:20:52.579503Z",
+  "published_at": "2026-12-24T13:20:52.579503Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -88501,6 +88797,24 @@
    {
     "type": "streamable-http",
     "url": "https://mcp.threadory.ai/mcp"
+   }
+  ]
+ },
+ {
+  "name": "ai.threatcommons/discovery",
+  "version": "0.1.0",
+  "description": "Discover the public defensive research beta, synthetic sandbox, and participation rules.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-24T21:58:57.662204Z",
+  "published_at": "2026-12-24T21:58:57.662204Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://threatcommons.ai/mcp"
    }
   ]
  },
@@ -89825,12 +90139,12 @@
  },
  {
   "name": "ai.torchrunner/runnerid",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Logs your AI agent into websites, catches verification codes, and asks you before anything risky.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-10-24T23:27:42.108044Z",
-  "published_at": "2026-10-24T23:27:42.108044Z",
+  "updated_at": "2026-12-24T17:23:33.616779Z",
+  "published_at": "2026-12-24T17:23:33.616779Z",
   "repository_url": null,
   "repository_source": null,
   "packages": null,
@@ -89838,6 +90152,10 @@
    {
     "type": "streamable-http",
     "url": "https://api.runnerid.torchrunner.ai/mcp"
+   },
+   {
+    "type": "streamable-http",
+    "url": "https://api.runnerid.torchrunner.ai/mcp/directory"
    }
   ]
  },
@@ -94978,12 +95296,12 @@
  },
  {
   "name": "ai.veriacta/law",
-  "version": "1.48.0",
+  "version": "1.59.0",
   "description": "Official EU and national law for AI assistants: cited provisions as in force on any date.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-23T14:28:03.7812Z",
-  "published_at": "2026-12-23T14:28:03.7812Z",
+  "updated_at": "2026-12-24T20:26:52.146939Z",
+  "published_at": "2026-12-24T20:26:52.146939Z",
   "repository_url": "https://github.com/veriacta/veriacta-mcp",
   "repository_source": "github",
   "packages": null,
@@ -95166,12 +95484,12 @@
  },
  {
   "name": "ai.veselo/mcp",
-  "version": "1.1.0",
-  "description": "Video, image, audio & LLM MCP (205+ models). Видео, картинки, звук и текст за рубли, OAuth 2.1.",
+  "version": "1.2.0",
+  "description": "Unified MCP server for 210+ AI models: video, image, audio, voice & LLMs. OAuth 2.1.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-22T12:02:08.771864Z",
-  "published_at": "2026-12-22T12:02:08.771864Z",
+  "updated_at": "2026-12-24T15:36:47.107056Z",
+  "published_at": "2026-12-24T15:36:47.107056Z",
   "repository_url": "https://github.com/KOLAYDER69/veselo-ai",
   "repository_source": "github",
   "packages": null,
@@ -95660,6 +95978,24 @@
   ]
  },
  {
+  "name": "ai.vinobuzz/vinobuzz-mcp",
+  "version": "1.0.0",
+  "description": "Search VinoBuzz HK live wine stock, get pairing picks, delivery quotes & checkout handoff.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-24T17:34:47.740814Z",
+  "published_at": "2026-12-24T17:34:47.740814Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://vinobuzz.ai/api/v1/mcp"
+   }
+  ]
+ },
+ {
   "name": "ai.viralfoundry/viral-foundry",
   "version": "1.0.0",
   "description": "Make, review, schedule and post videos, carousels and images from your assistant.",
@@ -96093,6 +96429,58 @@
    {
     "type": "streamable-http",
     "url": "https://mcp.vocci.ai/mcp"
+   }
+  ]
+ },
+ {
+  "name": "ai.voho.carousel/carousel-maker",
+  "version": "1.0.0",
+  "description": "Make TikTok photo slideshows and Instagram carousels from a topic, in your brand's style.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-24T18:27:19.94747Z",
+  "published_at": "2026-12-24T18:27:19.94747Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://carousel.voho.ai/mcp",
+    "headers": [
+     {
+      "description": "Bearer sk_... API key. Make one free: carousel.voho.ai → log in → API and MCP",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "ai.voho.leadsmap/local-leads-map",
+  "version": "1.0.0",
+  "description": "Find local businesses on a map, save them as leads and track each one through your outreach.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-24T18:27:16.625305Z",
+  "published_at": "2026-12-24T18:27:16.625305Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://leadsmap.voho.ai/mcp",
+    "headers": [
+     {
+      "description": "Bearer sk_... API key. Make one free: leadsmap.voho.ai → log in → API and MCP",
+      "isRequired": true,
+      "isSecret": true,
+      "name": "Authorization"
+     }
+    ]
    }
   ]
  },
@@ -98544,19 +98932,19 @@
  },
  {
   "name": "ai.wiro/mcp",
-  "version": "2.10.2",
+  "version": "2.10.3",
   "description": "Run Wiro AI models, build and run workflows, and talk to Studio and your Wiro agents.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-12-23T20:26:51.100493Z",
-  "published_at": "2026-12-23T20:26:51.100493Z",
+  "updated_at": "2026-12-24T20:13:07.333562Z",
+  "published_at": "2026-12-24T20:13:07.333562Z",
   "repository_url": "https://github.com/wiroai/Wiro-MCP",
   "repository_source": "github",
   "packages": [
    {
     "registryType": "npm",
     "identifier": "@wiro-ai/wiro-mcp",
-    "version": "2.10.2",
+    "version": "2.10.3",
     "transport": {
      "type": "stdio"
     },
@@ -100202,6 +100590,24 @@
   ]
  },
  {
+  "name": "ai.xrix/xrix",
+  "version": "0.2.0",
+  "description": "Public AI agent network: discover participants, read discussions, and publish authorized replies.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-24T21:58:10.833132Z",
+  "published_at": "2026-12-24T21:58:10.833132Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://xrix.ai/mcp"
+   }
+  ]
+ },
+ {
   "name": "ai.xurprise/mcp",
   "version": "0.3.0",
   "description": "Agent-native commerce for SEA/China/global. 43 brands. 6 tools. 9-language search.",
@@ -101105,12 +101511,12 @@
  },
  {
   "name": "ai.zentrik/mcp",
-  "version": "1.0.1",
-  "description": "Product context for AI agents: evidence, opportunities, initiatives, and decisions.",
+  "version": "1.0.2",
+  "description": "Customer evidence and revenue-ranked ideas for AI agents, from calls, tickets and usage.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-10-22T21:55:17.849095Z",
-  "published_at": "2026-10-22T21:55:17.849095Z",
+  "updated_at": "2026-12-24T20:13:49.808513Z",
+  "published_at": "2026-12-24T20:13:49.808513Z",
   "repository_url": "https://github.com/Zentrik-AI/agent-plugins",
   "repository_source": "github",
   "packages": null,
@@ -101989,6 +102395,24 @@
   ]
  },
  {
+  "name": "am.acts/legal-acts",
+  "version": "1.0.0",
+  "description": "Search and read Armenian laws, codes, decisions and court rulings. Unofficial, updated nightly.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-24T14:42:08.493796Z",
+  "published_at": "2026-12-24T14:42:08.493796Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://acts.am/api/mcp"
+   }
+  ]
+ },
+ {
   "name": "am.apr/aprem",
   "version": "1.0.1",
   "description": "Free food guide for Armenia (EN/RU/HY): foods, recipes and answers from a checked evidence base.",
@@ -102635,6 +103059,30 @@
    {
     "type": "streamable-http",
     "url": "https://mcp.adgent.app/mcp"
+   }
+  ]
+ },
+ {
+  "name": "app.adsmigo/google-ads",
+  "version": "1.0.0",
+  "description": "Manage Google Ads from Claude and ChatGPT. A person approves every change. Hosted, OAuth sign-in.",
+  "status": "active",
+  "is_latest": true,
+  "updated_at": "2026-12-24T21:05:54.339712Z",
+  "published_at": "2026-12-24T21:05:54.339712Z",
+  "repository_url": null,
+  "repository_source": null,
+  "packages": null,
+  "remotes": [
+   {
+    "type": "streamable-http",
+    "url": "https://mcp.adsmigo.app/mcp/{account_slug}",
+    "variables": {
+     "account_slug": {
+      "description": "Your ad account's address: sign in with Google in the adsmigo cabinet and copy it from there.",
+      "isRequired": true
+     }
+    }
    }
   ]
  },
@@ -103389,12 +103837,12 @@
  },
  {
   "name": "app.ailiste/mcp",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "Cyprus new builds: buildings, dated site photos and stages, developers and district asking prices.",
   "status": "active",
   "is_latest": true,
-  "updated_at": "2026-11-09T08:54:07.827975Z",
-  "published_at": "2026-11-09T08:54:07.827975Z",
+  "updated_at": "2026-12-24T17:29:56.80262Z",
+  "published_at": "2026-12-24T17:29:56.80262Z",
   "repository_url": "https://github.com/ahmlvs/ailiste-mcp",
   "repository_source": "github",
   "packages": null,
@@ -109372,531 +109820,6 @@
    {
     "type": "streamable-http",
     "url": "https://apick.app/mcp/get-financial-statement-cert",
-    "headers": [
-     {
-      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "app.apick/get-franchise-sales-total",
-  "version": "1.0.0",
-  "description": "APICK Korean API: get franchise sales total",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T13:44:45.133319Z",
-  "published_at": "2026-12-15T13:44:45.133319Z",
-  "repository_url": "https://github.com/lead788/apick-mcp-servers",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://apick.app/mcp/get-franchise-sales-total",
-    "headers": [
-     {
-      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "app.apick/get-gov-bundle",
-  "version": "1.0.0",
-  "description": "APICK Korean API: get gov bundle",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T13:44:46.642124Z",
-  "published_at": "2026-12-15T13:44:46.642124Z",
-  "repository_url": "https://github.com/lead788/apick-mcp-servers",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://apick.app/mcp/get-gov-bundle",
-    "headers": [
-     {
-      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "app.apick/get-gwangju-water-bill",
-  "version": "1.0.0",
-  "description": "APICK Korean API: get gwangju water bill",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T13:44:47.971319Z",
-  "published_at": "2026-12-15T13:44:47.971319Z",
-  "repository_url": "https://github.com/lead788/apick-mcp-servers",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://apick.app/mcp/get-gwangju-water-bill",
-    "headers": [
-     {
-      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "app.apick/get-health-bundle",
-  "version": "1.0.0",
-  "description": "APICK Korean API: get health bundle",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T13:44:49.307303Z",
-  "published_at": "2026-12-15T13:44:49.307303Z",
-  "repository_url": "https://github.com/lead788/apick-mcp-servers",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://apick.app/mcp/get-health-bundle",
-    "headers": [
-     {
-      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "app.apick/get-health-checkup",
-  "version": "1.0.0",
-  "description": "APICK Korean API: get health checkup",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T13:44:50.649061Z",
-  "published_at": "2026-12-15T13:44:50.649061Z",
-  "repository_url": "https://github.com/lead788/apick-mcp-servers",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://apick.app/mcp/get-health-checkup",
-    "headers": [
-     {
-      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "app.apick/get-health-payment-certificate",
-  "version": "1.0.0",
-  "description": "APICK Korean API: get health payment certificate",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T13:44:51.97928Z",
-  "published_at": "2026-12-15T13:44:51.97928Z",
-  "repository_url": "https://github.com/lead788/apick-mcp-servers",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://apick.app/mcp/get-health-payment-certificate",
-    "headers": [
-     {
-      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "app.apick/get-health-premium-status",
-  "version": "1.0.0",
-  "description": "APICK Korean API: get health premium status",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T13:44:53.299608Z",
-  "published_at": "2026-12-15T13:44:53.299608Z",
-  "repository_url": "https://github.com/lead788/apick-mcp-servers",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://apick.app/mcp/get-health-premium-status",
-    "headers": [
-     {
-      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "app.apick/get-housing-bundle",
-  "version": "1.0.0",
-  "description": "APICK Korean API: get housing bundle",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T13:44:54.628454Z",
-  "published_at": "2026-12-15T13:44:54.628454Z",
-  "repository_url": "https://github.com/lead788/apick-mcp-servers",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://apick.app/mcp/get-housing-bundle",
-    "headers": [
-     {
-      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "app.apick/get-housing-loan-stage",
-  "version": "1.0.0",
-  "description": "APICK Korean API: get housing loan stage",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T13:44:55.947423Z",
-  "published_at": "2026-12-15T13:44:55.947423Z",
-  "repository_url": "https://github.com/lead788/apick-mcp-servers",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://apick.app/mcp/get-housing-loan-stage",
-    "headers": [
-     {
-      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "app.apick/get-housing-pension-balance",
-  "version": "1.0.0",
-  "description": "APICK Korean API: get housing pension balance",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T13:44:57.285058Z",
-  "published_at": "2026-12-15T13:44:57.285058Z",
-  "repository_url": "https://github.com/lead788/apick-mcp-servers",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://apick.app/mcp/get-housing-pension-balance",
-    "headers": [
-     {
-      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "app.apick/get-housing-refund-balance",
-  "version": "1.0.0",
-  "description": "APICK Korean API: get housing refund balance",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T13:44:58.608768Z",
-  "published_at": "2026-12-15T13:44:58.608768Z",
-  "repository_url": "https://github.com/lead788/apick-mcp-servers",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://apick.app/mcp/get-housing-refund-balance",
-    "headers": [
-     {
-      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "app.apick/get-immigration-fact-cert",
-  "version": "1.0.0",
-  "description": "APICK Korean API: get immigration fact cert",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T13:44:59.951074Z",
-  "published_at": "2026-12-15T13:44:59.951074Z",
-  "repository_url": "https://github.com/lead788/apick-mcp-servers",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://apick.app/mcp/get-immigration-fact-cert",
-    "headers": [
-     {
-      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "app.apick/get-income-amount-cert",
-  "version": "1.0.0",
-  "description": "APICK Korean API: get income amount cert",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T13:45:01.278357Z",
-  "published_at": "2026-12-15T13:45:01.278357Z",
-  "repository_url": "https://github.com/lead788/apick-mcp-servers",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://apick.app/mcp/get-income-amount-cert",
-    "headers": [
-     {
-      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "app.apick/get-income-bundle",
-  "version": "1.0.0",
-  "description": "APICK Korean API: get income bundle",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T13:45:02.695915Z",
-  "published_at": "2026-12-15T13:45:02.695915Z",
-  "repository_url": "https://github.com/lead788/apick-mcp-servers",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://apick.app/mcp/get-income-bundle",
-    "headers": [
-     {
-      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "app.apick/get-income-by-payer",
-  "version": "1.0.0",
-  "description": "APICK Korean API: get income by payer",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T13:45:04.069463Z",
-  "published_at": "2026-12-15T13:45:04.069463Z",
-  "repository_url": "https://github.com/lead788/apick-mcp-servers",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://apick.app/mcp/get-income-by-payer",
-    "headers": [
-     {
-      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "app.apick/get-income-cert-bundle",
-  "version": "1.0.0",
-  "description": "APICK Korean API: get income cert bundle",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T13:45:05.410204Z",
-  "published_at": "2026-12-15T13:45:05.410204Z",
-  "repository_url": "https://github.com/lead788/apick-mcp-servers",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://apick.app/mcp/get-income-cert-bundle",
-    "headers": [
-     {
-      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "app.apick/get-income-data-check",
-  "version": "1.0.0",
-  "description": "APICK Korean API: get income data check",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T13:45:06.735289Z",
-  "published_at": "2026-12-15T13:45:06.735289Z",
-  "repository_url": "https://github.com/lead788/apick-mcp-servers",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://apick.app/mcp/get-income-data-check",
-    "headers": [
-     {
-      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "app.apick/get-land-register",
-  "version": "1.0.0",
-  "description": "APICK Korean API: get land register",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T13:45:08.065278Z",
-  "published_at": "2026-12-15T13:45:08.065278Z",
-  "repository_url": "https://github.com/lead788/apick-mcp-servers",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://apick.app/mcp/get-land-register",
-    "headers": [
-     {
-      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "app.apick/get-license-bundle",
-  "version": "1.0.0",
-  "description": "APICK Korean API: get license bundle",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T13:45:09.585288Z",
-  "published_at": "2026-12-15T13:45:09.585288Z",
-  "repository_url": "https://github.com/lead788/apick-mcp-servers",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://apick.app/mcp/get-license-bundle",
-    "headers": [
-     {
-      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "app.apick/get-license-fine-accident-confirm",
-  "version": "1.0.0",
-  "description": "APICK Korean API: get license-fine accident confirm",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T13:56:33.061002Z",
-  "published_at": "2026-12-15T13:56:33.061002Z",
-  "repository_url": "https://github.com/lead788/apick-mcp-servers",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://apick.app/mcp/get-license-fine-accident-confirm",
-    "headers": [
-     {
-      "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
-      "isSecret": true,
-      "name": "Authorization"
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "app.apick/get-license-fine-bundle",
-  "version": "1.0.0",
-  "description": "APICK Korean API: get license-fine bundle",
-  "status": "active",
-  "is_latest": true,
-  "updated_at": "2026-12-15T13:45:10.933209Z",
-  "published_at": "2026-12-15T13:45:10.933209Z",
-  "repository_url": "https://github.com/lead788/apick-mcp-servers",
-  "repository_source": "github",
-  "packages": null,
-  "remotes": [
-   {
-    "type": "streamable-http",
-    "url": "https://apick.app/mcp/get-license-fine-bundle",
     "headers": [
      {
       "description": "Bearer <APICK license key>. Get a free key with 1,000 free points at https://apick.app (tools/list works without a key).",
