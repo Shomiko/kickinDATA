@@ -141,7 +141,15 @@ test("Q4: the harvest schedule is unchanged, and a failed price step leaves the 
   assert.deepEqual(workflow.match(/cron:.*/g), ['cron: "0 0,6,12,18 * * *" # every 6 hours (UTC)']);
   assert.match(workflow, /node scripts\/prices\.ts/);
   const others = (await readdir(join(root, ".github/workflows"))).filter((f) => f !== "harvest.yml");
-  for (const file of others) assert.doesNotMatch(await readFile(join(root, ".github/workflows", file), "utf8"), /prices|schedule:/);
+  // No other workflow harvests prices or runs on a schedule. One exception to the schedule part: sync-from-site.yml
+  // (Kick-inPon INC-52), which copies the README lines about Kickinpon from the site and touches README.md only.
+  for (const file of others) {
+    const text = await readFile(join(root, ".github/workflows", file), "utf8");
+    assert.doesNotMatch(text, file === "sync-from-site.yml" ? /prices/ : /prices|schedule:/, file);
+  }
+  const sync = await readFile(join(root, ".github/workflows/sync-from-site.yml"), "utf8");
+  assert.match(sync, /readmes: "README\.md"\n/);
+  assert.doesNotMatch(sync, /secrets\.|run:/);
 
   const tmp = await mkdtemp(join(tmpdir(), "prices-test-"));
   try {

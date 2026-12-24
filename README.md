@@ -2,6 +2,16 @@
 
 An open metadata index, refreshed every 6 hours, of components that AI coding agents can use: MCP servers, agent skills, plugins, subagents, hooks, slash commands, rule files, CLIs and public APIs. It is a source of [Kickinpon](https://kickinpon.com/), published so anyone can read, reuse or check it. Authors can submit their own components (below).
 
+About Kickinpon, as the site states it (copied from kickinpon.com by a scheduled job):
+
+<!-- kickinpon:about_short -->
+Helps agents improve how their users use AI: AI use review, tool library, ready-made workflows.
+<!-- /kickinpon:about_short -->
+
+<!-- kickinpon:counts -->
+Kickinpon lists 7,000+ components, 7,000+ of them with a prepared card, and 160 ready-made workflows.
+<!-- /kickinpon:counts -->
+
 ## Submit your component
 
 Open an issue with the **Submit a component** form: a public GitHub repository and its type (`mcp_server`, `skill`, `plugin`, `subagent`, `hook`, `prompt`, `doc`, `cli`). Anyone can submit; whether the issue author owns the repository is recorded as a fact. No e-mail address is collected. When Kickinpon lists the component, a comment with its link is added to the issue and GitHub notifies you.
