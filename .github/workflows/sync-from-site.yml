@@ -1,0 +1,18 @@
+# Keeps the lines about Kickinpon in the README in step with kickinpon.com: the text between the
+# <!-- kickinpon:NAME --> markers is copied from the site every 6 hours (Kick-inPon INC-52). The script and the job
+# live in Shomiko/Kick-inPon.skill; this file only calls them. No secret is used. It touches README.md only.
+name: sync-from-site
+
+on:
+  schedule:
+    - cron: "37 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    uses: Shomiko/Kick-inPon.skill/.github/workflows/sync-from-site.yml@main
+    with:
+      readmes: "README.md"
