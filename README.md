@@ -58,7 +58,7 @@ The check applies no other rule and assigns no grade. An accepted submission is 
 `data/prices/api-prices.json` fields (format `kickindata-prices/1`):
 
 - `sources`: for each price table its repository, licence, licence link and the date the licence was checked, the commit that was read, the read time, and counts (`entries`, `priced`, `no_price`, `not_a_model`)
-- `records`: one per priced entry of a table. `source`, `key` (the entry's own key in the table), `vendor`, `model`, `prices` (each number the entry gives: `item` is where it sits in the entry, `amount`, `currency`, `unit`, and for models.dev overrides the table's own `when` condition), `multipliers` (models.dev only, copied as they are), `url` (the source file at the commit that was read), `commit`, `fetched_at`
+- `records`: one per priced entry of a table. `source`, `key` (the entry's own key in the table), `vendor`, `model`, `prices` (each number the entry gives: `item` is where it sits in the entry, `amount`, `currency`, `unit`, and for models.dev overrides the table's own `when` condition), `base_model` (models.dev only, where the entry has one: the maker and the model's own name, copied as it is), `multipliers` (models.dev only, copied as they are), `url` (the source file at the commit that was read), `commit`, `fetched_at`
 - Nothing is filtered by vendor or price, ranked or compared. Entries without a price are counted in `sources[].stats.no_price`. When the two tables price the same model differently, both records are there, each with its own link. The tables are community-maintained second-hand data and can differ from a vendor's own page
 - A table whose content did not change keeps its previous commit and read time, so the file changes only when a price changes
 

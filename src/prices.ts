@@ -38,6 +38,8 @@ export interface PriceRecord {
   key: string;
   vendor: string;
   model: string;
+  /** models.dev base_model, copied as it is: "<maker>/<the model's own name>". Absent when the entry has none */
+  base_model?: string;
   prices: PriceItem[];
   /** models.dev cost.multipliers, copied as they are (factors, not prices) */
   multipliers?: unknown;
@@ -197,6 +199,7 @@ export function fromModelsDev(files: TomlFile[], source: PriceSource, stamp: Sta
       commit: stamp.commit,
       fetched_at: stamp.fetched_at,
     };
+    if (isObject(file.data) && typeof file.data.base_model === "string" && file.data.base_model !== "") record.base_model = file.data.base_model;
     if (isObject(cost) && cost.multipliers !== undefined) record.multipliers = cost.multipliers;
     records.push(record);
   }

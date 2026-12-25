@@ -66,6 +66,9 @@ test("Q1: the sample tables convert to the fixed result, and every record carrie
   assert.deepEqual(large.prices.find((p) => p.item === "web_search"), { item: "web_search", amount: 10, currency: "USD", unit: "1K searches" });
   assert.equal(JSON.stringify(large.prices.find((p) => p.item === "text.input" && p.when !== undefined)?.when), JSON.stringify({ context: { gt: 200000 } }));
   assert.equal(built.records.find((r) => r.key === "acme/models/vision/acme-video")!.prices[0].unit, "second");
+  // the model's own name is copied where the entry has one, and left out where it has none
+  assert.equal(built.records.find((r) => r.key === "budget/models/open-small")!.base_model, "acme/acme-small-2");
+  assert.deepEqual(built.records.filter((r) => "base_model" in r).map((r) => r.key), ["budget/models/open-small"]);
   const litellmLarge = built.records.find((r) => r.source === "litellm" && r.key === "acme-large")!;
   assert.equal(litellmLarge.prices.find((p) => p.item === "cache_read_input_token_cost")!.unit, "token");
   assert.equal(litellmLarge.prices.find((p) => p.item === "search_context_cost_per_query.search_context_size_high")!.amount, 0.02);
